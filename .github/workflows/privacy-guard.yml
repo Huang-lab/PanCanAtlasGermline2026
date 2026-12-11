@@ -1,0 +1,29 @@
+name: privacy-guard
+
+# Runs the case-identifier guard over the whole tree of every push and pull request, then the fast tests of the guard and of the hooks.
+# The cohort list (data/controlled_derived/samples.txt) is controlled-access data and does not exist in CI, so the short-id layer of the
+# guard is inactive here. --no-cohort-list says that this is expected, and the log shows the line "short-id layer inactive".
+# The layer runs on the maintainer's machine, in .githooks/pre-commit and in scripts/zenodo_release.py.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install what the guard needs to open PDFs, parquet files and spreadsheets, and what the tests need to read this file
+        run: python -m pip install --disable-pip-version-check pytest pandas pyarrow pypdf openpyxl pyyaml
+      - name: Case-identifier guard over the whole tree (short-id layer inactive, as expected in CI)
+        run: python -I scripts/check_no_case_identifiers.py --root . --no-cohort-list
+      - name: Tests of the guard and of the hooks
+        run: python -m pytest -q tests/test_case_identifier_guard.py tests/test_release_hooks.py

@@ -1,0 +1,39 @@
+{
+  "genes_tested": 834,
+  "non_panel_genes_tested": 729,
+  "outlier_samples_excluded": 14,
+  "max_patient_plof": 10,
+  "tested_pairs": 183,
+  "tested_pairs_non_panel": 96,
+  "loeuf_cutoff": 0.6,
+  "permutations": 1000,
+  "panel_pairs_fdr_lt_0.05": 4,
+  "non_panel_pairs_fdr_lt_0.05": 1,
+  "non_panel_pairs_fdr_lt_0.15": 1,
+  "dna_only_non_panel_p_lt_0.001": 2,
+  "dna_only_non_panel_tested_pairs": 74,
+  "p_lt_0.001": {
+    "observed": 2,
+    "expected_under_permutation": 1.506,
+    "empirical_fdr": 0.753,
+    "permutation_tail_probability": 0.46053946053946054
+  },
+  "p_lt_0.0001": {
+    "observed": 1,
+    "expected_under_permutation": 0.123,
+    "empirical_fdr": 0.123,
+    "permutation_tail_probability": 0.11688311688311688
+  },
+  "p_lt_1e-05": {
+    "observed": 1,
+    "expected_under_permutation": 0.013,
+    "empirical_fdr": 0.013,
+    "permutation_tail_probability": 0.013986013986013986
+  },
+  "median_p_observed": 0.11256986760273877,
+  "median_p_permuted": 0.1483186945513732,
+  "share_p_lt_0.05_observed": 0.4166666666666667,
+  "share_p_lt_0.05_permuted": 0.30189417562395293,
+  "observed_min_p": 4.355828567419912e-08,
+  "empirical_fwer_of_min_p": 0.000999000999000999
+}

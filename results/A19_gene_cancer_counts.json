@@ -1,0 +1,19 @@
+{
+  "genes": 89,
+  "cancer_types": 33,
+  "cells": 2937,
+  "cells_with_a_carrier": 362,
+  "cells_with_two_or_more": 120,
+  "cells_tested_in_a3": 120,
+  "cancer_types_with_a_carrier": 33,
+  "carrier_gene_cancer_pairs_total": 726,
+  "cancer_types_with_carriers_by_gene": {
+    "BRCA1": 16,
+    "BRCA2": 20,
+    "ATM": 21,
+    "PALB2": 19,
+    "CHEK2": 17
+  },
+  "carriers_in_significant_pairs": 204,
+  "checks": "gene totals and expectations equal A1_gene_excess_main; pair counts equal A3_gene_cancer_main; cases sum to the cohort"
+}

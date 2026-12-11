@@ -1,0 +1,25 @@
+{
+  "upload_type": "dataset",
+  "title": "Pathogenic germline variants in 10,389 TCGA cancers revisited: code, aggregate results and variant-level reclassification tables of the 2026 re-analysis",
+  "creators": [
+    {"name": "Huang, Kuan-lin"}
+  ],
+  "description": "<p>Code, aggregate results and variant-level reclassification tables of the 2026 re-analysis of the TCGA PanCanAtlas germline study (Huang et al., Cell 173:355, 2018): the same 10,389 cases of 33 cancer types and the same germline calls, re-classified with a fastVEP ACMG/AMP engine, ClinVar of 2026-11-22 and gnomAD v4.1 as the population reference, whose exome variants are classified by the same rules.</p><p>The record holds (i) the source archive of the analysis at one git commit, with its unit tests, aggregate result tables, catalogs and interactive portal, (ii) every candidate allele that the 2026 engine evaluated in the cohort (the cancer-predisposition panel genes and the exome-wide loss-of-function and ClinVar P/LP candidates of other genes), with its ACMG/AMP call and criteria, ClinVar status, population frequency, final tier, 2018 class and a binned carrier count, and (iii) the same engine's classification of the gnomAD v4.1 exome variants of the panel windows.</p><p>The TCGA germline genotypes are controlled-access data (dbGaP phs000178). This record contains no genotype, no case identifier and no exact count of carriers below 3 for any allele: the candidate table gives the number of carriers of an allele as a bin (0, 1-2, 3-4, 5+), and the aggregate tables of the source archive give an exact count only from 3 carriers on; the number of those carriers whose tumor shows a feature (for example loss of heterozygosity) can be 1 or 2, because it describes some of the carriers of a group of 3 or more. See README.md and data_dictionary.tsv in the record.</p><p>The manuscript that describes this analysis, with its figures and supplemental tables, is in preparation for bioRxiv and is not part of this record.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "germline variants",
+    "cancer predisposition",
+    "variant classification",
+    "ACMG/AMP",
+    "reclassification",
+    "TCGA",
+    "PanCanAtlas",
+    "ClinVar",
+    "gnomAD"
+  ],
+  "related_identifiers": [
+    {"relation": "isDerivedFrom", "identifier": "10.1016/j.cell.2018.03.039", "resource_type": "publication-article"}
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,171 @@
+{
+  "cptac_tcga_patients_matched": 225,
+  "cptac_ms_panel_proteins_quantified": 157,
+  "cancers_covered": {
+    "BRCA": 105,
+    "OV": 51,
+    "COAD": 44,
+    "READ": 25
+  },
+  "cis_results": [
+    {
+      "scope": "class",
+      "gene": "Primary AD LoF: P/LP truncating",
+      "n_assayed": 8,
+      "mean_ms_z": -0.6654136029955628,
+      "se": 0.2324314026020015,
+      "p": 0.024238968032331148
+    },
+    {
+      "scope": "class",
+      "gene": "Primary AD LoF: P/LP all",
+      "n_assayed": 9,
+      "mean_ms_z": -0.7435709055762367,
+      "se": 0.21937982636132325,
+      "p": 0.009508084250763847
+    },
+    {
+      "scope": "class",
+      "gene": "Recessive AR: P/LP truncating",
+      "n_assayed": 9,
+      "mean_ms_z": -0.6868504493860068,
+      "se": 0.4458931465597325,
+      "p": 0.162031036858547
+    },
+    {
+      "scope": "class",
+      "gene": "Recessive AR: P/LP all",
+      "n_assayed": 14,
+      "mean_ms_z": -0.5036017541877665,
+      "se": 0.3093940008625773,
+      "p": 0.12756971575761364
+    },
+    {
+      "scope": "class",
+      "gene": "Primary AD LoF: VUS_PRI missense",
+      "n_assayed": 8,
+      "mean_ms_z": 0.14564192337476825,
+      "se": 0.33826352349930866,
+      "p": 0.67973617519667
+    },
+    {
+      "scope": "gene",
+      "gene": "NBN",
+      "n_assayed": 3,
+      "mean_ms_z": -1.7152358220416435,
+      "se": 0.5795083594109213,
+      "p": 0.003523377279816497,
+      "p_mwu": 0.012783573866470442,
+      "carrier_median_total_cn": 3.0,
+      "carrier_min_total_cn": 3.0,
+      "fdr": 0.014093509119265988
+    },
+    {
+      "scope": "gene",
+      "gene": "BRCA1",
+      "n_assayed": 4,
+      "mean_ms_z": -0.9296304284567136,
+      "se": 0.44469458865426903,
+      "p": 0.040055942251181524,
+      "p_mwu": 0.10783998129347803,
+      "carrier_median_total_cn": 1.0,
+      "carrier_min_total_cn": 1.0,
+      "fdr": 0.0734705359995247
+    },
+    {
+      "scope": "gene",
+      "gene": "ERCC2",
+      "n_assayed": 2,
+      "mean_ms_z": -0.43248667013859454,
+      "se": 0.22289550116402487,
+      "p": 0.05510290199964353,
+      "p_mwu": 0.44871794871794896,
+      "carrier_median_total_cn": 2.5,
+      "carrier_min_total_cn": 2.0,
+      "fdr": 0.0734705359995247
+    },
+    {
+      "scope": "gene",
+      "gene": "DIS3L2",
+      "n_assayed": 2,
+      "mean_ms_z": -0.28127279633250024,
+      "se": 2.7513966628071844,
+      "p": 0.9187095718978578,
+      "p_mwu": 0.9434860809361909,
+      "carrier_median_total_cn": 3.0,
+      "carrier_min_total_cn": 2.0,
+      "fdr": 0.9187095718978578
+    }
+  ],
+  "complex_trans_results": [
+    {
+      "complex": "BRCA1-BARD1 E3 ligase",
+      "germline_gene": "BRCA1",
+      "target_protein": "BARD1",
+      "n_assayed": 3,
+      "beta_trans_ms_z": -0.21789620118547676,
+      "se": 0.48286698401283074,
+      "p": 0.6518056836012507
+    },
+    {
+      "complex": "MRN complex",
+      "germline_gene": "NBN",
+      "target_protein": "MRE11",
+      "n_assayed": 3,
+      "beta_trans_ms_z": -0.7818969377174764,
+      "se": 0.5947431895555526,
+      "p": 0.188617492835224
+    },
+    {
+      "complex": "MRN complex",
+      "germline_gene": "NBN",
+      "target_protein": "RAD50",
+      "n_assayed": 3,
+      "beta_trans_ms_z": 0.06002982099152972,
+      "se": 0.1144795414657645,
+      "p": 0.6000201015777906
+    }
+  ],
+  "ms_3d_burial_results": [
+    {
+      "variant_set": "P/LP + VUS_PRI missense (MS)",
+      "burial_class": "buried_core",
+      "n_assayed": 5,
+      "mean_ms_z": -0.1832382973439009,
+      "se": 0.5982321078718952,
+      "p": 0.7746575141243038
+    },
+    {
+      "variant_set": "Benign/VUS control missense (MS)",
+      "burial_class": "buried_core",
+      "n_assayed": 8,
+      "mean_ms_z": -0.4207599461210704,
+      "se": 0.3386927328346232,
+      "p": 0.2541260778828564
+    },
+    {
+      "variant_set": "Benign/VUS control missense (MS)",
+      "burial_class": "intermediate",
+      "n_assayed": 20,
+      "mean_ms_z": 0.33083408118067725,
+      "se": 0.19805282718696418,
+      "p": 0.111225203991104
+    },
+    {
+      "variant_set": "Benign/VUS control missense (MS)",
+      "burial_class": "surface",
+      "n_assayed": 6,
+      "mean_ms_z": -0.20792752216315594,
+      "se": 0.25429276037656146,
+      "p": 0.4507374532391123
+    },
+    {
+      "variant_set": "Benign/VUS control missense (MS)",
+      "burial_class": "disordered",
+      "n_assayed": 12,
+      "mean_ms_z": 0.4103860611398213,
+      "se": 0.2763464493107169,
+      "p": 0.16561662073742534
+    }
+  ]
+}

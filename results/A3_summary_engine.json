@@ -1,0 +1,16 @@
+{
+  "carriers_file": "data/controlled_derived/stage5/carriers_classified.tsv.gz",
+  "genes": 89,
+  "tested_pairs": 90,
+  "overall_carrier_freq": 0.05452793834296724,
+  "overall_expected_gnomad": 0.03305247081035354,
+  "bh_family_size": 2937,
+  "bh_family_size_tcga": 1452,
+  "recessive_gene_calibration_factor": 0.957835767876722,
+  "fdr_tcga_lt_0.05": 9,
+  "fdr_tcga_lt_0.15": 9,
+  "fdr_gnomad_lt_0.05": 15,
+  "fdr_gnomad_lt_0.15": 18,
+  "fdr_max_lt_0.05": 8,
+  "fdr_max_lt_0.15": 9
+}

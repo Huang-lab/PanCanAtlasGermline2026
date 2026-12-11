@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-app-state="loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PanCanGermline 2026 Atlas &amp; Research-Use Tumor-Evidence Calculator</title>
+  <meta name="description" content="Explore reclassified inherited cancer variants across TCGA patients, look up background tumor LOH rates for human protein-coding genes across the TCGA cancer types, and score tumor evidence on the ACMG/AMP points scale.">
+  <meta property="og:title" content="PanCanGermline 2026 Atlas &amp; Research-Use Tumor-Evidence Calculator">
+  <meta property="og:description" content="De-identified inherited cancer variant catalog, an all-gene tumor LOH reference, and a calibrated ACMG/AMP tumor-evidence calculator across the TCGA cancer types.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <noscript><div class="notice-warn" style="margin:1rem;">This atlas needs JavaScript. Enable it in your browser to explore the data.</div></noscript>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand-group">
+          <img src="favicon.svg" alt="" class="brand-mark" width="42" height="42">
+          <div>
+            <div class="eyebrow"><span class="dot"></span> TCGA PanCanAtlas Germline 2026 Reanalysis &bull; De-Identified Research Resource</div>
+            <h1>PanCanGermline 2026 Atlas &amp; Tumor-Evidence Calculator</h1>
+            <p class="header-lead">
+              Explore reclassified inherited cancer variants across <strong data-stat-text="{n_cases} TCGA patients">10,380 TCGA patients</strong> (<span data-stat-text="{n_cancers} cancer types">33 cancer types</span>), check how often any of
+              <strong data-stat-text="{n_exome_genes} human genes">17,402 human genes</strong> loses a copy by chance in tumors, and evaluate whether a patient's tumor features support or argue against
+              pathogenicity for an uncertain germline variant (VUS), calibrated against the <strong>gnomAD v4.1 population reference</strong> and replicated in
+              <strong data-stat-text="{n_msk_patients} MSK-IMPACT patients">17,152 MSK-IMPACT patients</strong>.
+            </p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="btn" id="btn-share" title="Copy a direct link to your current tab, filters, or calculator inputs">
+            <span>Copy Link</span>
+          </button>
+          <button type="button" class="btn" id="btn-methods" title="Read how the classifications, population expectations, and tumor points work">
+            <span>How It Works</span>
+          </button>
+          <button type="button" class="btn" id="btn-theme" aria-label="Toggle color theme" title="Switch between dark and light display themes">
+            <span id="theme-label">Light Mode</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="kpi-row">
+        <div class="kpi" data-kpi="cases"><div class="v" data-stat-text="{n_cases}">10,380</div><div class="l" data-stat-text="TCGA Cancer Patients Reanalyzed ({n_cancers} Cancer Types)">TCGA Cancer Patients Reanalyzed (33 Cancer Types)</div></div>
+        <div class="kpi" data-kpi="carriers"><div class="v" data-stat-text="{carrier_pct}% vs {expected_pct}%">6.8% vs 4.2%</div><div class="l" data-stat-text="Dominant-Gene Carrier Rate vs gnomAD v4.1 Expectation (+{excess_raw_per_100} per 100 Patients)">Dominant-Gene Carrier Rate vs gnomAD v4.1 Expectation (+2.6 per 100 Patients)</div></div>
+        <div class="kpi" data-kpi="variants"><div class="v" data-stat-text="{n_variants}">2,598</div><div class="l">Reclassified Germline Variants (De-Identified Catalog)</div></div>
+        <div class="kpi" data-kpi="genes"><div class="v" data-stat-text="{n_exome_genes}">17,402</div><div class="l" data-stat-text="Human Genes with Tumor LOH Baselines ({n_cancers} Cancers)">Human Genes with Tumor LOH Baselines (33 Cancers)</div></div>
+        <div class="kpi" data-kpi="msk"><div class="v" data-stat-text="{n_msk_patients}">17,152</div><div class="l">MSK-IMPACT Patients in External LOH Replication</div></div>
+        <div class="kpi" data-kpi="recall"><div class="v" data-stat-text="{recall_t4_mave16}%">59.4%</div><div class="l" data-stat-text="Pathogenic Missense Recall in {n_mave_primary_genes} MaveDB Genes, Updated Track (Baseline {recall_t1_mave16}%; {fp_mave16} of {blb_mave16} Benign Called Pathogenic)">Pathogenic Missense Recall in 16 MaveDB Genes, Updated Track (Baseline 13.3%; 0 of 629 Benign Called Pathogenic)</div></div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="top-nav" aria-label="Atlas sections">
+    <div class="nav-inner">
+      <button type="button" class="tab-btn active" data-tab="calc" aria-current="page">
+        Tumor-Evidence Calculator <span class="tab-count">ACMG Points</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="genes">
+        Hereditary Cancer Genes <span class="tab-count" data-stat-text="{n_panel_genes} Genes">186 Genes</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="variants">
+        Variant &amp; VUS Catalog <span class="tab-count" data-stat-text="{n_variants} Alleles">2,598 Alleles</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="exome">
+        All-Gene LOH Baselines <span class="tab-count" data-stat-text="{n_exome_genes} Genes">17,402 Genes</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="benchmarks">
+        Benchmarks &amp; Downloads <span class="tab-count">Data S1-S3</span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- TAB 1: CONTEXT-GATED BAYESIAN TUMOR-EVIDENCE CALCULATOR -->
+    <section id="tab-calc" class="panel active" aria-labelledby="h-calc">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 id="h-calc">Tumor-Evidence Point Calculator for Uncertain Germline Variants</h2>
+            <p class="sub">
+              Score whether somatic findings in a carrier's tumor provide Pathogenic or Benign-leaning evidence on the ACMG/AMP Bayesian points scale (<span data-stat-text="{pts_cap_lo} to {pts_cap_hi} points">−2 to +4 points</span>).
+              The calculator reproduces the tumor point model that was validated in the paper (analysis A10c).
+            </p>
+          </div>
+          <button type="button" class="btn btn-sm" id="btn-calc-reset">Reset Inputs</button>
+        </div>
+
+        <div class="purpose-banner">
+          <strong>Purpose:</strong> Many tumors lose one parental copy of a chromosome region (loss of heterozygosity, LOH) purely by chance, for example
+          <span data-stat-text="{tp53_ov_loh_pct}% of ovarian tumors lose a copy of TP53 (chromosome 17p) and {brca1_ov_loh_pct}% a copy of BRCA1 (17q)">97% of ovarian tumors lose a copy of TP53 (chromosome 17p) and 96% a copy of BRCA1 (17q)</span>, whatever their germline status.
+          This calculator looks up the exact background LOH rate of the selected gene
+          in tumors of the same cancer type before assigning points, combines LOH non-redundantly with DNA-repair mutational signatures and missense protein loss,
+          and cancels positive tumor points when somatic promoter methylation explains the phenotype on its own.
+        </div>
+
+        <div class="preset-bar" role="group" aria-label="Example clinical scenarios">
+          <span class="preset-label">Try an Example:</span>
+          <button type="button" class="pill" data-preset="brca1_ov_hrd" data-stat-text="BRCA1 in Ovarian ({brca1_ov_loh_pct}% Background LOH + HR Signature)">BRCA1 in Ovarian (96% Background LOH + HR Signature)</button>
+          <button type="button" class="pill" data-preset="chek2_brca_prot">CHEK2 Missense in Breast (Wild-Type Lost + Protein Reduced)</button>
+          <button type="button" class="pill" data-preset="brca1_epi_gate" data-stat-text="BRCA1 with Somatic Promoter Methylation (Gate to 0 pts)">BRCA1 with Somatic Promoter Methylation (Gate to 0 pts)</button>
+          <button type="button" class="pill" data-preset="mlh1_coad_msi">MLH1 in Colon (Microsatellite Instability / MMR Signature)</button>
+          <button type="button" class="pill" data-preset="brca2_brca_wt" data-stat-text="BRCA2 in Breast with No LOH &amp; a Low HR Phenotype ({pts_negative} pt Benign-Leaning)">BRCA2 in Breast with No LOH &amp; a Low HR Phenotype (−1 pt Benign-Leaning)</button>
+          <button type="button" class="pill" data-preset="tp53_ov_lossmut">TP53 in Ovarian (Variant Copy Lost, Wild-Type Kept: Information Only)</button>
+        </div>
+
+        <div class="calc-grid">
+          <div>
+            <div class="scope-toggle" role="group" aria-label="Gene lookup scope">
+              <button type="button" class="active" id="scope-panel-btn" data-scope="panel" aria-pressed="true" data-stat-text="{n_panel_loh_genes} Hereditary Cancer Genes (with Genome-Doubling Strata)">184 Hereditary Cancer Genes (with Genome-Doubling Strata)</button>
+              <button type="button" id="scope-exome-btn" data-scope="exome" aria-pressed="false" data-stat-text="Any Human Gene ({n_exome_genes} Protein-Coding Loci)">Any Human Gene (17,402 Protein-Coding Loci)</button>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-row" id="wrap-panel-gene">
+                <label for="c-gene">Hereditary Cancer Gene <span data-stat-text="{n_panel_loh_genes} loci">184 loci</span></label>
+                <select id="c-gene"></select>
+              </div>
+              <div class="form-row" id="wrap-exome-gene" style="display:none;">
+                <label for="c-exome-input">Human Gene Symbol <span id="exome-calc-status" data-stat-text="{n_exome_genes} genes">17,402 genes</span></label>
+                <input id="c-exome-input" type="text" list="exome-gene-datalist" placeholder="Type HGNC symbol (e.g. BARD1, RAD51B, ARID1A)..." autocomplete="off">
+                <datalist id="exome-gene-datalist"></datalist>
+              </div>
+              <div class="form-row">
+                <label for="c-cancer">Tumor Cancer Type <span data-stat-text="{n_cancers} TCGA lineages">33 TCGA lineages</span></label>
+                <select id="c-cancer"></select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="c-wgd">Tumor Ploidy / Whole-Genome Doubling</label>
+                <select id="c-wgd">
+                  <option value="all">All Tumors (Unknown WGD Status)</option>
+                  <option value="WGD_0">Diploid Tumors (No Genome Doubling, WGD = 0)</option>
+                  <option value="WGD_ge1">Genome-Doubled Tumors (WGD &ge; 1)</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="c-conseq">Inherited Variant Type</label>
+                <select id="c-conseq">
+                  <option value="missense">Missense Substitution</option>
+                  <option value="lof">Not a Missense Substitution (Truncating, Splice, In-Frame Indel)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="c-loh">Tumor Copy-Number / Zygosity State at the Gene</label>
+              <select id="c-loh">
+                <option value="none">No LOH - Both Parental Copies Retained (Heterozygous)</option>
+                <option value="seg_loh">Unphased Segment LOH - One Copy Lost, Retained Allele Unknown (Standard WES / Array)</option>
+                <option value="loss_wt">Allele-Specific LOH - Normal Copy Lost, Inherited Variant Retained</option>
+                <option value="loss_mut">Allele-Specific LOH - Inherited Variant Lost, Normal Copy Retained (Information Only, 0 pts)</option>
+              </select>
+            </div>
+
+            <div class="form-row" id="row-hr">
+              <label for="c-hr">Homologous Recombination (HR) Phenotype of the Tumor</label>
+              <select id="c-hr" aria-describedby="hr-help">
+                <option value="na">Not Assessed (No HR Points)</option>
+                <option value="low" data-stat-text="Measured Low (HRD &lt; {call_hrd_low_z} SD and ID6 &lt; {call_id6_low_z} SD)">Measured Low (HRD &lt; 0.5 SD and ID6 &lt; 1.0 SD)</option>
+                <option value="sig" data-stat-text="HR Mutational Signature High (ID6 or SBS3 &ge; {call_hr_sig_z} SD)">HR Mutational Signature High (ID6 or SBS3 ≥ 1.5 SD)</option>
+                <option value="hrd" data-stat-text="High Genomic HRD Scar Score (&ge; {call_hrd_z} SD above the cancer-type average)">High Genomic HRD Scar Score (≥ 1.0 SD above the cancer-type average)</option>
+                <option value="both">Both: HR Mutational Signature and HRD Scar Score High</option>
+              </select>
+              <span class="check-meta" id="hr-help" data-stat-text="Applies to the core HR genes ({hr_core_genes_list}) only; ATM, CHEK2 and NBN do not cause HRD signatures. A high phenotype together with locus LOH gives {pts_pathway} pts (counted once). A phenotype measured low in a tumor without locus LOH gives {pts_negative} pt. Not assessed gives no points.">Applies to the core HR genes (BRCA1, BRCA2, PALB2, RAD51C, RAD51D, BRIP1) only; ATM, CHEK2 and NBN do not cause HRD signatures. A high phenotype together with locus LOH gives +2 pts (counted once). A phenotype measured low in a tumor without locus LOH gives −1 pt. Not assessed gives no points.</span>
+            </div>
+
+            <div class="form-row">
+              <span class="field-label" id="lbl-findings">Additional Tumor Molecular Findings &amp; Somatic Phenocopy Gate</span>
+              <div class="check-group" role="group" aria-labelledby="lbl-findings">
+                <label class="check-card" id="card-mmrsig">
+                  <input type="checkbox" id="c-mmrsig">
+                  <span>
+                    <strong>Mismatch Repair (MMR) Deficiency</strong>: <span data-stat-text="Microsatellite instability (MSI-H, &ge; {call_mmr_hp} homopolymer indels) or a COSMIC MMR substitution signature (&ge; {call_mmr_z} SD)">Microsatellite instability (MSI-H, ≥ 10 homopolymer indels) or a COSMIC MMR substitution signature (≥ 1.5 SD)</span>
+                    <span class="check-meta" data-stat-text="Applies to {mmr_genes_list}; gives {pts_pathway} pts Moderate (not added on top of LOH points, preventing double-counting)">Applies to MLH1, MSH2, MSH6, PMS2; gives +2 pts Moderate (not added on top of LOH points, preventing double-counting)</span>
+                  </span>
+                </label>
+                <label class="check-card" id="card-prot">
+                  <input type="checkbox" id="c-prot">
+                  <span>
+                    <strong>Reduced Tumor Protein Abundance</strong>: <span data-stat-text="Copy-number- &amp; purity-adjusted protein &le; -{call_rppa_z} SD (RPPA or mass spectrometry)">Copy-number- &amp; purity-adjusted protein ≤ -1.5 SD (RPPA or mass spectrometry)</span>
+                    <span class="check-meta" data-stat-text="Missense substitutions only; adds {pts_protein} pt Supporting for post-transcriptional protein destabilization (LR = {lr_rppa_missense})">Missense substitutions only; adds +1 pt Supporting for post-transcriptional protein destabilization (LR = 3.30)</span>
+                  </span>
+                </label>
+                <label class="check-card" id="card-epi">
+                  <input type="checkbox" id="c-epi">
+                  <span>
+                    <strong>Somatic Promoter Hypermethylation of the Same Gene</strong> (<span data-stat-text="{epi_genes_list}">BRCA1, RAD51C, MLH1</span>)
+                    <span class="check-meta">Gate: somatic silencing already explains LOH and repair deficiency without the inherited variant, resetting positive LOH/pathway points to 0</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="result-box" id="calc-out" aria-live="polite">
+              Loading calibrated TCGA &amp; MSK-IMPACT reference data...
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 id="calc-chart-title">Background LOH Rate of the Selected Gene Across the Cancer Types</h2>
+            <p class="sub">
+              Shows how frequently tumors lose a copy of this gene in each cancer type, broken down into
+              <strong>Deletion LOH</strong> (rose: copy lost), <strong>Copy-Neutral LOH</strong> (amber: lost copy duplicated), and
+              <strong>Amplified LOH</strong> (violet: retained copy amplified &ge;3 copies). Click any bar to switch cancer type.
+            </p>
+          </div>
+          <div id="calc-gene-quicklinks" style="display:flex;gap:0.45rem;flex-wrap:wrap;"></div>
+        </div>
+        <div class="chart-box" id="calc-loh-chart"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: HEREDITARY CANCER GENES -->
+    <section id="tab-genes" class="panel" aria-labelledby="h-genes">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 id="h-genes">Inherited Carrier Excess &amp; Gene &times; Cancer Predisposition Landscape</h2>
+            <p class="sub">
+              Compare observed pathogenic germline carrier frequencies in TCGA against expectations from an ancestry-matched general population reference (gnomAD v4.1).
+            </p>
+          </div>
+          <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm btn-primary" id="btn-viz-cancers" aria-pressed="true">Carrier Rate by Cancer Type</button>
+            <button type="button" class="btn btn-sm" id="btn-viz-heatmap" aria-pressed="false">Gene &times; Cancer Carrier Matrix</button>
+          </div>
+        </div>
+        <div class="purpose-banner">
+          <strong>How to read this view:</strong> Raw carrier percentages depend heavily on how many genes are included on a panel. Subtracting the expected carrier frequency
+          computed under identical classification rules in ancestry-matched gnomAD v4.1 isolates true cancer predisposition excess
+          (<span data-stat-text="+{excess_raw_per_100} carriers per 100 patients overall, +{excess_cal_per_100} after calibration with the autosomal-recessive comparison genes">+2.6 carriers per 100 patients overall, +2.9 after calibration with the autosomal-recessive comparison genes</span>, led by
+          <span data-stat-text="{top_excess_cancers}">pheochromocytoma &amp; paraganglioma and ovarian serous cystadenocarcinoma</span>). Switch to the <strong>Gene &times; Cancer Carrier Matrix</strong> to inspect individual gene-cancer pairs.
+        </div>
+        <div id="genes-viz-container"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 data-stat-text="{n_panel_genes} Evaluated Panel Genes: Carrier Excess, Tumor Second Hits &amp; Expression">186 Evaluated Panel Genes: Carrier Excess, Tumor Second Hits &amp; Expression</h2>
+            <p class="sub">
+              Includes <strong data-stat-text="{n_primary_genes} rule-defined dominant predisposition genes">89 rule-defined dominant predisposition genes</strong>, <strong data-stat-text="{n_ar_genes} autosomal-recessive comparison genes">54 autosomal-recessive comparison genes</strong> (where single-copy carriers do not confer dominant risk),
+              and <strong data-stat-text="{n_other_genes} other panel genes">43 other panel genes</strong>. Carrier-excess statistics (observed, expected, fold, FDR) exist for
+              <span data-stat-text="{n_burden_genes} of the {n_primary_genes} dominant genes">83 of the 89 dominant genes</span>; a dash means that the analysis did not cover the gene.
+              Click any column header to sort, or click any gene row to open its full multi-omic profile.
+            </p>
+          </div>
+          <button type="button" class="btn btn-sm" id="btn-export-genes">Download Table (TSV)</button>
+        </div>
+        <div class="controls">
+          <input id="g-search" type="search" aria-label="Search genes by symbol, mechanism, or ClinGen validity" placeholder="Press / to search gene symbol, mechanism, or ClinGen validity..." style="min-width:290px">
+          <select id="g-filter" aria-label="Filter gene group">
+            <option value="all" data-stat-text="All {n_panel_genes} Evaluated Panel Genes">All 186 Evaluated Panel Genes</option>
+            <option value="primary" data-stat-text="{n_primary_genes} Dominant Predisposition Genes">89 Dominant Predisposition Genes</option>
+            <option value="recessive" data-stat-text="{n_ar_genes} Autosomal-Recessive Comparison Genes">54 Autosomal-Recessive Comparison Genes</option>
+            <option value="other" data-stat-text="{n_other_genes} Excluded / Other Panel Genes">43 Excluded / Other Panel Genes</option>
+            <option value="enriched">Significantly Enriched Above Population (FDR &le; 0.05)</option>
+            <option value="biallelic">Significant Tumor Biallelic Second Hits (FDR &le; 0.05)</option>
+            <option value="acmg">ACMG Clinical Secondary Findings Genes</option>
+            <option value="gof">Gain-of-Function or Domain-Specific Mechanism Rule</option>
+          </select>
+          <span id="g-count" style="color:var(--muted);font-size:0.83rem;"></span>
+        </div>
+        <div class="table-wrap"><table id="g-table"></table></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>Tissue-Specific Tumor Second Hits in TCGA (FDR &le; 0.10)</h2>
+              <p class="sub">Gene-cancer pairs where carrier tumors lose the remaining normal copy (via LOH or somatic mutation) significantly more often than non-carrier tumors of the same cancer type.</p>
+            </div>
+          </div>
+          <div class="table-wrap" style="max-height:360px"><table id="gc-table"></table></div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 data-stat-text="Independent Clinical Replication in {n_msk_patients} MSK-IMPACT Patients">Independent Clinical Replication in 17,152 MSK-IMPACT Patients</h2>
+              <p class="sub">Confirms selective tumor loss of the wild-type copy (retaining the inherited variant) in associated cancer lineages such as CHEK2 in breast cancer vs non-breast cancers.</p>
+            </div>
+          </div>
+          <div class="table-wrap" style="max-height:360px"><table id="msk-lin-table"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: VARIANT & VUS CATALOG -->
+    <section id="tab-variants" class="panel" aria-labelledby="h-variants">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 id="h-variants" data-stat-text="De-Identified 2026 Germline Variant &amp; Prioritized VUS Catalog ({n_variants} Alleles)">De-Identified 2026 Germline Variant &amp; Prioritized VUS Catalog (2,598 Alleles)</h2>
+            <p class="sub">
+              Search individual alleles reclassified from the TCGA cohort, compare their 2018 vs 2026 status, and inspect functional assay (MaveDB), AI (AlphaMissense / REVEL / SpliceAI),
+              3D protein burial (AlphaFold), and nonsense-mediated decay (MANE NMD) annotations.
+            </p>
+          </div>
+          <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm" id="btn-export-filtered-vars">Export Current Filter (TSV)</button>
+            <button type="button" class="btn btn-sm btn-primary" id="btn-dl-datas2">Download Full Atlas (Data S2 TSV)</button>
+          </div>
+        </div>
+
+        <div class="purpose-banner">
+          <strong>Primary vs Updated Research Track:</strong> Each variant shows both its <strong>Primary Classification</strong> (used for all main cohort statistics: automated ACMG/AMP engine +
+          ClinVar &ge;2-star assertions, released as <code>Data S1</code>) and its <strong>Updated Points-Track Score</strong> (adding ClinGen VCEP gene rules, calibrated AlphaMissense, and
+          <span data-stat-text="{n_mave_genes}-gene">17-gene</span> MaveDB functional assays, released as <code>Data S2</code>). The summary cards below show how that updated track resolves
+          <span data-stat-text="all {n_vus_unique} unique VUS across the {n_primary_genes} dominant genes (downgrading {pct_vus_downgraded}% to Likely Benign/Benign)">all 6,180 unique VUS across the 89 dominant genes (downgrading 52.3% to Likely Benign/Benign)</span>;
+          click any card to filter the <span data-stat-text="{n_variants}-allele">2,598-allele</span> catalog to that sub-tier. The catalog table lists one row per allele, and the cards count unique VUS of the dominant genes.
+          Carrier counts per variant are binned (<code>1-2</code>, <code>3-4</code>, <code>5+</code>) to protect participant privacy.
+        </div>
+
+        <div id="vus-subtier-strip" class="subtier-strip" role="group" aria-label="Updated points-track VUS resolution summary"></div>
+
+        <div class="controls">
+          <input id="v-search" type="search" aria-label="Search variants by gene, change, coordinate, or ACMG code" placeholder="Search gene, protein/coding change, coordinate, or ACMG code (e.g. CHEK2, R474H, 657_661del, PS3)..." style="min-width:320px;flex:1;">
+          <select id="v-tier" aria-label="Filter by primary classification">
+            <option value="all">All Primary Classifications</option>
+            <option value="P/LP">Pathogenic / Likely Pathogenic (P/LP)</option>
+            <option value="VUS_PRI">Prioritized VUS (Moderate+ Criterion or 1&#9733; ClinVar)</option>
+            <option value="P/LP_offmech">Off-Mechanism P/LP (e.g. LoF in Gain-of-Function Gene)</option>
+          </select>
+          <select id="v-set" aria-label="Filter by gene group">
+            <option value="all">All Panel Gene Groups</option>
+            <option value="primary" data-stat-text="Dominant Genes ({n_primary_genes})">Dominant Genes (89)</option>
+            <option value="AR" data-stat-text="Autosomal-Recessive Genes ({n_ar_genes})">Autosomal-Recessive Genes (54)</option>
+            <option value="other" data-stat-text="Other Panel Genes ({n_other_genes})">Other Panel Genes (43)</option>
+          </select>
+          <select id="v-svcv4" aria-label="Filter by updated track sub-tier">
+            <option value="all">All Updated Track Sub-Tiers</option>
+            <option value="P (>=10)">Pathogenic (&ge;10 pts)</option>
+            <option value="LP (6-9)">Likely Pathogenic (6-9 pts)</option>
+            <option value="VUS_Hot (4-5)">Hot VUS (4-5 pts, 1 step below LP)</option>
+            <option value="VUS_Warm (2-3)">Warm VUS (2-3 pts)</option>
+            <option value="VUS_Tepid (0-1)">Tepid VUS (0-1 pt)</option>
+            <option value="LB (-3 to -1)">Downgraded Likely Benign (&minus;3 to &minus;1)</option>
+            <option value="B (<=-4)">Downgraded Benign (&le;&minus;4)</option>
+          </select>
+          <select id="v-extra" aria-label="Filter by specific evidence feature">
+            <option value="all">All Evidence Features</option>
+            <option value="new2026">Newly Added in 2026 (Absent from 2018 Table)</option>
+            <option value="in2018">Listed in Original 2018 Catalog</option>
+            <option value="mave_abn">Functionally Abnormal in MaveDB Assay</option>
+            <option value="mave_any">Has Experimental MaveDB Score</option>
+            <option value="buried">Buried in AlphaFold 3D Protein Core</option>
+            <option value="nmd_esc">Truncating Variant Predicting NMD Escape</option>
+            <option value="recurrent5">Recurrent in TCGA (5+ Carriers)</option>
+          </select>
+          <button type="button" class="btn btn-sm btn-ghost" id="btn-var-reset">Reset Filters</button>
+        </div>
+
+        <div class="table-wrap"><table id="v-table"></table></div>
+
+        <div class="pagination-bar">
+          <div id="v-count"></div>
+          <div class="page-controls">
+            <label for="v-pagesize" style="font-size:0.78rem;">Rows per page:</label>
+            <select id="v-pagesize" style="padding:0.25rem 0.5rem;font-size:0.78rem;">
+              <option value="50" selected>50</option>
+              <option value="100">100</option>
+              <option value="250">250</option>
+            </select>
+            <button type="button" class="btn btn-sm" id="v-prev">Previous</button>
+            <span id="v-page-info" style="min-width:95px;text-align:center;font-weight:600;"></span>
+            <button type="button" class="btn btn-sm" id="v-next">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ALL-GENE LOH BASELINES -->
+    <section id="tab-exome" class="panel" aria-labelledby="h-exome">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 id="h-exome" data-stat-text="All-Gene Tumor Background LOH Reference ({n_exome_genes} Human Protein-Coding Genes)">All-Gene Tumor Background LOH Reference (17,402 Human Protein-Coding Genes)</h2>
+            <p class="sub">
+              Look up how frequently any human protein-coding gene undergoes loss of heterozygosity (LOH) across
+              <span data-stat-text="{n_cancers} adult cancer types ({n_absolute_tumors} ABSOLUTE-profiled TCGA tumors; {n_exome_pairs} gene-cancer pairs)">33 adult cancer types (9,991 ABSOLUTE-profiled TCGA tumors; 551,804 gene-cancer pairs)</span>.
+            </p>
+          </div>
+          <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm btn-primary" id="btn-exome-to-calc">Open Selected Gene in Calculator</button>
+            <button type="button" class="btn btn-sm" id="btn-exome-export" data-stat-text="Download Gene's Cancer-Type Table (TSV)">Download Gene's Cancer-Type Table (TSV)</button>
+          </div>
+        </div>
+
+        <div class="purpose-banner">
+          <strong>Purpose for laboratories &amp; tumor boards:</strong> When evaluating tumor sequencing alongside a germline VUS in <em>any</em> gene, check its background LOH rate in that cancer type first.
+          The point value of LOH depends on that rate: <span id="exome-points-rule">the rule is shown once the bundle has loaded</span>.
+        </div>
+
+        <div class="notice-info" data-stat-text="Coverage: a gene-cancer rate needs at least {min_tumors} ABSOLUTE-profiled tumors with a segment at the gene midpoint, so {n_genes_partial_coverage} genes have no rate in some cancer types. The {n_chrx_genes} X-chromosome genes have a rate in only {n_chrx_cancers} of {n_cancers} cancer types ({chrx_cancers}) and from only {chrx_tumors_min} to {chrx_tumors_max} tumors per gene; read X-linked rates with caution and do not generalize them to other cancer types. Rates are percentages of the tumors profiled for the selected cancer type.">Coverage: a gene-cancer rate needs at least 5 ABSOLUTE-profiled tumors with a segment at the gene midpoint, so 1,091 genes have no rate in some cancer types. The 676 X-chromosome genes have a rate in only 1 of 33 cancer types (LUSC) and from only 5 to 7 tumors per gene; read X-linked rates with caution and do not generalize them to other cancer types. Rates are percentages of the tumors profiled for the selected cancer type.</div>
+
+        <div id="exome-loading-banner" class="preset-bar" style="display:none;">
+          <span data-stat-text="Loading the compressed {n_exome_genes}-gene LOH reference...">Loading the compressed 17,402-gene LOH reference...</span>
+        </div>
+
+        <div class="controls">
+          <input id="ex-search" type="search" aria-label="Search any human gene symbol" placeholder="Search any human gene symbol (e.g. ARID1A, BARD1, CDKN2A, PBRM1, SMAD4)..." style="min-width:300px;flex:1;">
+          <select id="ex-chrom" aria-label="Filter by chromosome">
+            <option value="all">All Chromosomes</option>
+          </select>
+          <select id="ex-cancer" aria-label="Select cancer type for LOH rate column">
+            <option value="pan">Median LOH Across the Cancers With Data</option>
+          </select>
+          <select id="ex-bin" aria-label="Filter by background LOH stratum">
+            <option value="all">All Background LOH Levels</option>
+          </select>
+          <span id="ex-count" style="color:var(--muted);font-size:0.83rem;"></span>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <div class="table-wrap" style="max-height:520px"><table id="ex-gene-table"></table></div>
+            <div class="pagination-bar">
+              <div id="ex-page-count"></div>
+              <div class="page-controls">
+                <button type="button" class="btn btn-sm" id="ex-prev">Previous</button>
+                <span id="ex-page-info" style="min-width:95px;text-align:center;font-weight:600;"></span>
+                <button type="button" class="btn btn-sm" id="ex-next">Next</button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card" style="margin-bottom:0;background:var(--bg-elev);">
+              <h3 id="ex-detail-title">Select a gene on the left to view its cancer-type LOH profile</h3>
+              <p class="sub" id="ex-detail-sub"></p>
+              <div class="chart-box" id="ex-detail-chart" style="margin-top:0.65rem;"></div>
+              <div class="table-wrap" style="max-height:270px;margin-top:0.75rem;"><table id="ex-detail-table"></table></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: BENCHMARKS & DOWNLOADS -->
+    <section id="tab-benchmarks" class="panel" aria-labelledby="h-bench">
+      <div class="purpose-banner" style="margin-bottom:1.2rem;">
+        <strong>Validation Summary:</strong> These benchmarks test three questions: (1) how much ClinGen VCEP rules, calibrated AlphaMissense, and experimental MaveDB assays improve pathogenic missense
+        sensitivity without inflating false positives; (2) whether the tumor point model separates pathogenic from benign missense variants <em>within the same gene</em> (including variants classified in ClinVar
+        after 2018 and independent functional assays); and (3) how knowing <em>which</em> parental allele was lost improves LOH likelihood ratios in <span data-stat-text="{n_msk_patients} MSK-IMPACT patients">17,152 MSK-IMPACT patients</span>.
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 id="h-bench">1. Pathogenic Missense Detection Across Classification Tracks</h2>
+              <p class="sub" data-stat-text="Sensitivity against ClinVar (&ge;2-star) pathogenic missense variants without using a variant's own ClinVar entry. Across all {n_primary_genes} dominant genes it rises {fold_t4_vs_t1_all}-fold, from {recall_t1_all}% to {recall_t4_all}%. In the {n_mave_primary_genes} dominant genes with MaveDB functional assays it rises from {recall_t1_mave16}% ({tp_t1_mave16} of {plp_mave16}) to {recall_t4_mave16}%, with {fp_mave16} of {blb_mave16} benign missense variants called pathogenic.">Sensitivity against ClinVar (≥2-star) pathogenic missense variants without using a variant's own ClinVar entry. Across all 89 dominant genes it rises 4.2-fold, from 12.2% to 50.9%. In the 16 dominant genes with MaveDB functional assays it rises from 13.3% (33 of 249) to 59.4%, with 0 of 629 benign missense variants called pathogenic.</p>
+            </div>
+          </div>
+          <div class="chart-box" id="chart-engine"></div>
+          <div class="table-wrap" style="max-height:290px;margin-top:0.75rem;"><table id="eng-table"></table></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>2. Within-Gene Validation of the Tumor-Evidence Point Scheme</h2>
+              <p class="sub" data-stat-text="Mantel-Haenszel likelihood ratios for reaching 2 or more tumor points, comparing variants strictly within the same gene so high-LOH genes cannot confound low-LOH genes. The ratio reaches Moderate evidence (&ge;{lr_moderate}) in {n_val_moderate} of {n_val_benchmarks} benchmarks, and the lower confidence bound clears Supporting (&ge;{lr_supporting}) in {n_val_supporting_lo}.">Mantel-Haenszel likelihood ratios for reaching 2 or more tumor points, comparing variants strictly within the same gene so high-LOH genes cannot confound low-LOH genes. The ratio reaches Moderate evidence (≥4.33) in 6 of 7 benchmarks, and the lower confidence bound clears Supporting (≥2.08) in 6.</p>
+            </div>
+          </div>
+          <div class="chart-box" id="chart-val"></div>
+          <div class="table-wrap" style="max-height:290px;margin-top:0.75rem;"><table id="val-table"></table></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 data-stat-text="3. Allele-Specific vs Unphased LOH in {n_msk_patients} MSK-IMPACT Patients">3. Allele-Specific vs Unphased LOH in 17,152 MSK-IMPACT Patients</h2>
+              <p class="sub" data-stat-text="Knowing which parental copy was lost separates pathogenic-leaning Loss of Wild-Type (pooled LR {lr_pooled_wt}) from Unphased Segment LOH ({lr_pooled_seg}) and Loss of the Variant Copy ({lr_pooled_mut}, which does not reach benign strength and gets 0 points in the calculator), except where background LOH is the highest, where even Loss of Wild-Type falls to LR {lr_wt_gt60}.">Knowing which parental copy was lost separates pathogenic-leaning Loss of Wild-Type (pooled LR 2.10) from Unphased Segment LOH (1.41) and Loss of the Variant Copy (0.59, which does not reach benign strength and gets 0 points in the calculator), except where background LOH is the highest, where even Loss of Wild-Type falls to LR 1.42.</p>
+            </div>
+          </div>
+          <div class="chart-box" id="chart-msklr"></div>
+          <div class="table-wrap" style="max-height:290px;margin-top:0.75rem;"><table id="msklr-table"></table></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>4. Supporting Calibrations: Mutational Signatures, MaveDB &amp; Criteria LRs</h2>
+              <p class="sub" data-stat-text="Inspect somatic-LOH unmasking of recessive base-excision repair mutational signatures (MUTYH SBS36, MBD4 CpG&gt;T), individual OddsPath calibrations of all {n_mave_assays} MaveDB assays, or per-criterion tumor likelihood ratios.">Inspect somatic-LOH unmasking of recessive base-excision repair mutational signatures (MUTYH SBS36, MBD4 CpG&gt;T), individual OddsPath calibrations of all 21 MaveDB assays, or per-criterion tumor likelihood ratios.</p>
+            </div>
+            <select id="bench-subtable-mode" aria-label="Choose calibration table" style="font-size:0.78rem;padding:0.3rem 0.55rem;">
+              <option value="sig">Mutational Signature Unmasking (MUTYH / MBD4 / MMR)</option>
+              <option value="mave" data-stat-text="{n_mave_assays} MaveDB Functional Assays (Out-of-Fold OddsPath)">21 MaveDB Functional Assays (Out-of-Fold OddsPath)</option>
+              <option value="criteria">Individual Tumor Criterion Likelihood Ratios</option>
+              <option value="tracks" data-stat-text="Cohort Excess Across All {n_tracks} Classification Tracks">Cohort Excess Across All 6 Classification Tracks</option>
+            </select>
+          </div>
+          <div class="table-wrap" style="max-height:430px"><table id="sig-table"></table></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Download De-Identified Supplemental Datasets (TSV)</h2>
+            <p class="sub">
+              Every file below is exported directly in tab-separated format with zero patient identifiers; the TCGA carrier count of a variant is given only as a bin per variant (1-2, 3-4, 5+), while the gene-level and gene-by-cancer carrier counts are exact aggregates.
+              Note: <strong>Data S2</strong> is a complete <span data-stat-text="{n_s2_columns}-column">39-column</span> superset of <strong>Data S1</strong> (containing all <span data-stat-text="{n_s1_columns}">28</span> primary-analysis columns plus <span data-stat-text="{n_s2_extra_columns}">11</span> updated-track annotations).
+            </p>
+          </div>
+        </div>
+        <div class="dl-grid">
+          <div class="dl-card">
+            <div>
+              <h4 data-stat-text="Data S1: Primary Variant Catalog ({n_s1_columns} Columns)">Data S1: Primary Variant Catalog (28 Columns)</h4>
+              <p data-stat-text="All {n_variants} de-identified prioritized alleles with locked primary-analysis fields: GRCh37/GRCh38 coordinates, MANE Select transcript, ACMG/AMP engine criteria, ClinVar, gnomAD v4.1 AF, REVEL, SpliceAI, binned carriers, and 2018 comparison.">All 2,598 de-identified prioritized alleles with locked primary-analysis fields: GRCh37/GRCh38 coordinates, MANE Select transcript, ACMG/AMP engine criteria, ClinVar, gnomAD v4.1 AF, REVEL, SpliceAI, binned carriers, and 2018 comparison.</p>
+            </div>
+            <button type="button" class="btn btn-sm" id="dl-btn-s1">Download DataS1_variant_catalog.tsv</button>
+          </div>
+          <div class="dl-card">
+            <div>
+              <h4 data-stat-text="Data S2: Enriched 2026 Variant Atlas ({n_s2_columns} Columns)">Data S2: Enriched 2026 Variant Atlas (39 Columns)</h4>
+              <p data-stat-text="Contains all {n_variants} alleles and all {n_s1_columns} columns of Data S1, plus {n_s2_extra_columns} additional columns: ClinGen VCEP + AlphaMissense + MaveDB continuous points &amp; sub-tiers, AlphaFold 3D burial &amp; pLDDT, and MANE NMD-escape rules.">Contains all 2,598 alleles and all 28 columns of Data S1, plus 11 additional columns: ClinGen VCEP + AlphaMissense + MaveDB continuous points &amp; sub-tiers, AlphaFold 3D burial &amp; pLDDT, and MANE NMD-escape rules.</p>
+            </div>
+            <button type="button" class="btn btn-sm btn-primary" id="dl-btn-s2">Download DataS2_variant_atlas_2026_enriched.tsv</button>
+          </div>
+          <div class="dl-card">
+            <div>
+              <h4 data-stat-text="Data S3: Panel Gene LOH &amp; Point Lookup ({n_s3_rows} Rows)">Data S3: Panel Gene LOH &amp; Point Lookup (17,496 Rows)</h4>
+              <p data-stat-text="Background Deletion, Copy-Neutral, and Amplified LOH frequencies and calibrated ACMG/AMP tumor points across {n_panel_loh_genes} hereditary cancer panel genes &times; {n_cancers} cancer types &times; 3 whole-genome doubling strata (rows exist where at least {min_tumors} tumors were profiled).">Background Deletion, Copy-Neutral, and Amplified LOH frequencies and calibrated ACMG/AMP tumor points across 184 hereditary cancer panel genes × 33 cancer types × 3 whole-genome doubling strata (rows exist where at least 5 tumors were profiled).</p>
+            </div>
+            <button type="button" class="btn btn-sm" id="dl-btn-s3">Download DataS3_panel_loh_wgd_lookup_2026.tsv</button>
+          </div>
+          <div class="dl-card">
+            <div>
+              <h4 data-stat-text="{n_panel_genes}-Gene Pan-Omic Summary Table">186-Gene Pan-Omic Summary Table</h4>
+              <p>Gene-level inclusion rules, mechanism filters, TCGA vs gnomAD v4.1 carrier counts, WGD-adjusted LOH &amp; biallelic second-hit folds, CN-adjusted tumor RNA &amp; protein shifts, and MSK-IMPACT replication.</p>
+            </div>
+            <button type="button" class="btn btn-sm" id="dl-btn-genes">Download PanCanGermline2026_genes.tsv</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>PanCanGermline 2026 Atlas</strong> &bull; Reanalysis of Huang et al., <em>Cell</em> 173:355 (2018) &bull;
+        De-identified aggregate data only (zero dbGaP case identifiers) &bull; <strong>For Research Use Only</strong> (not clinical diagnostic advice).
+      </div>
+      <div>
+        Keyboard: <span class="kbd">/</span> Focus Search &bull; <span class="kbd">Esc</span> Close Panel
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER DETAIL DRAWER (inert and hidden while closed; the page behind it is inert while it is open) -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div>
+        <div class="eyebrow" id="drawer-eyebrow">Details</div>
+        <h3 id="drawer-title" style="font-size:1.15rem;font-weight:750;"></h3>
+        <p class="sub" id="drawer-subtitle"></p>
+      </div>
+      <button type="button" class="btn btn-sm" id="drawer-close" aria-label="Close details panel">Close &times;</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

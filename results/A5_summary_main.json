@@ -1,0 +1,65 @@
+{
+  "tsg_truncating": {
+    "n": 506,
+    "median_percentile": 0.1951102410661234,
+    "bottom_quartile": 0.5691699604743083,
+    "top_quartile": 0.10474308300395258,
+    "p_bottom_quartile_binom": 1.8235316390138315e-52,
+    "p_top_quartile_binom": 1.0,
+    "median_percentile_loh_False": 0.2537878787878788,
+    "n_loh_False": 277,
+    "median_percentile_loh_True": 0.12568306010928962,
+    "n_loh_True": 207
+  },
+  "tsg_missense": {
+    "n": 112,
+    "median_percentile": 0.45925280681378244,
+    "bottom_quartile": 0.29464285714285715,
+    "top_quartile": 0.19642857142857142,
+    "p_bottom_quartile_binom": 0.16278482727461588,
+    "p_top_quartile_binom": 0.9250845750112355,
+    "median_percentile_loh_False": 0.5211181941364869,
+    "n_loh_False": 52,
+    "median_percentile_loh_True": 0.39173325790255287,
+    "n_loh_True": 56
+  },
+  "tsg_other_nontrunc": {
+    "n": 27,
+    "median_percentile": 0.223155929038282,
+    "bottom_quartile": 0.5185185185185185,
+    "top_quartile": 0.14814814814814814,
+    "p_bottom_quartile_binom": 0.0024499668335340456,
+    "p_top_quartile_binom": 0.9333999039523975,
+    "median_percentile_loh_False": 0.22404318904849127,
+    "n_loh_False": 14,
+    "median_percentile_loh_True": 0.16109487273170137,
+    "n_loh_True": 12
+  },
+  "tsg_nontrunc": {
+    "n": 139,
+    "median_percentile": 0.4150197628458498,
+    "bottom_quartile": 0.3381294964028777,
+    "top_quartile": 0.18705035971223022,
+    "p_bottom_quartile_binom": 0.012451874212314307,
+    "p_top_quartile_binom": 0.9682808882002977,
+    "median_percentile_loh_False": 0.49630072099262235,
+    "n_loh_False": 66,
+    "median_percentile_loh_True": 0.3743016759776536,
+    "n_loh_True": 68
+  },
+  "oncogene_like": {
+    "n": 17,
+    "median_percentile": 0.8946078431372549,
+    "bottom_quartile": 0.11764705882352941,
+    "top_quartile": 0.7647058823529411,
+    "p_bottom_quartile_binom": 0.9498870212119073,
+    "p_top_quartile_binom": 1.2364238500595093e-05,
+    "median_percentile_loh_False": 0.8970245919596889,
+    "n_loh_False": 16,
+    "median_percentile_loh_True": 0.17086834733893558,
+    "n_loh_True": 1
+  },
+  "ks_tsg_vs_oncogene_p": 1.4182801315141308e-07,
+  "genes_fdr_lt_0.05": 22,
+  "genes_fdr_lt_0.15": 25
+}

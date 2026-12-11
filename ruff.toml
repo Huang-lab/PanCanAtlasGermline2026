@@ -1,0 +1,9 @@
+# Lint configuration of the project; run with: uvx ruff check . (or pip install ruff)
+target-version = "py312"
+extend-exclude = ["archive", "data", ".venv"]
+
+[lint]
+# pycodestyle errors without line length (E4, E7, E9), pyflakes (F) and the bugbear checks (B)
+select = ["E4", "E7", "E9", "F", "B"]
+# B905 (zip without strict=) is not needed: the zipped columns come from one table
+ignore = ["B905"]

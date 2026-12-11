@@ -1,0 +1,58 @@
+{
+  "n_plp_2018": 853,
+  "plp_2018_by_category_2026": {
+    "P/LP, primary dominant gene": 480,
+    "P/LP, allele outside the gene's mechanism": 18,
+    "P/LP, recessive-class gene": 120,
+    "P/LP, gene not in the primary set": 38,
+    "prioritized VUS": 35,
+    "VUS": 134,
+    "benign or likely benign": 28
+  },
+  "plp_2018_in_primary_genes": 612,
+  "plp_2018_in_primary_genes_still_plp_on_mechanism": 480,
+  "plp_2018_in_primary_genes_off_mechanism": 18,
+  "plp_2018_dominant_predisposition_allele_2026": 480,
+  "plp_2018_still_plp_but_not_dominant_predisposition": 176,
+  "plp_2018_still_plp_not_dominant_top_genes": {
+    "COL7A1": 22,
+    "GJB2": 21,
+    "BLM": 16,
+    "FANCM": 16,
+    "POLE": 14,
+    "FAH": 11,
+    "RECQL4": 8,
+    "NBN": 7,
+    "MUTYH": 6,
+    "WRN": 5,
+    "FANCA": 4,
+    "FANCC": 4
+  },
+  "n_vus_2018": 540,
+  "vus_2018_by_category_2026": {
+    "P/LP, primary dominant gene": 9,
+    "P/LP, allele outside the gene's mechanism": 11,
+    "P/LP, recessive-class gene": 245,
+    "P/LP, gene not in the primary set": 25,
+    "prioritized VUS": 46,
+    "VUS": 189,
+    "benign or likely benign": 11,
+    "not mapped": 4
+  },
+  "vus_2018_now_dominant_predisposition_allele": 9,
+  "vus_2018_now_plp_recessive_class": 245,
+  "vus_2018_now_plp_top_genes": {
+    "ERCC3": 26,
+    "FANCA": 19,
+    "BLM": 15,
+    "FANCI": 15,
+    "MPL": 15,
+    "ERCC2": 14,
+    "SLC25A13": 14,
+    "WRN": 11,
+    "FANCC": 10,
+    "FANCL": 10,
+    "RECQL4": 10,
+    "XPA": 10
+  }
+}

@@ -1,0 +1,13 @@
+scope	origin	carrier_alleles	cases	unique_alleles
+primary dominant set	2018 pathogenic	236	236	155
+primary dominant set	2018 likely pathogenic	200	197	167
+primary dominant set	2018 prioritized VUS	9	8	5
+primary dominant set	allele in the 2018 set, other cases only	5	5	5
+primary dominant set	not in the 2018 set, gene on the 2018 panel	186	179	155
+primary dominant set	not in the 2018 set, gene not on the 2018 panel	95	95	72
+all panel genes	2018 pathogenic	321	319	202
+all panel genes	2018 likely pathogenic	248	244	213
+all panel genes	2018 prioritized VUS	254	250	201
+all panel genes	allele in the 2018 set, other cases only	15	15	15
+all panel genes	not in the 2018 set, gene on the 2018 panel	731	694	339
+all panel genes	not in the 2018 set, gene not on the 2018 panel	203	202	158

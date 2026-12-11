@@ -1,0 +1,192 @@
+{
+  "headline": {
+    "n_cases": 10380,
+    "observed": 706,
+    "expected": 432.5618517487494,
+    "o_over_e": 1.6321365306390339,
+    "excess_per_100": 2.6342788848868075,
+    "recessive_observed": 776,
+    "recessive_expected": 827.4139323827117,
+    "recessive_factor": 0.9378618967236212,
+    "excess_calibrated_per_100": 2.8932246750350297,
+    "excess_calibrated_se_per_100": 0.29190691678502206,
+    "excess_calibrated_lo": 2.3210871181363864,
+    "excess_calibrated_hi": 3.465362231933673,
+    "excess_raw_lo": 2.132559283712445,
+    "excess_raw_hi": 3.13599848606117
+  },
+  "centre_heterogeneity": {
+    "chi2": 4.737930709644692,
+    "df": 2,
+    "p": 0.09357749571308777
+  },
+  "analyte": {
+    "DNA": {
+      "analyte": "D",
+      "n_cases": 9242,
+      "observed": 590,
+      "expected": 385.0076042530892,
+      "o_over_e": 1.5324372648290778,
+      "excess_per_100": 2.218052323597823,
+      "recessive_observed": 715,
+      "recessive_expected": 736.4440783768858,
+      "recessive_factor": 0.97088159304078,
+      "excess_calibrated_per_100": 2.3393551595969115
+    },
+    "WGA": {
+      "analyte": "W",
+      "n_cases": 1138,
+      "observed": 116,
+      "expected": 47.554247495660206,
+      "o_over_e": 2.4393194322039506,
+      "excess_per_100": 6.014565246427047,
+      "recessive_observed": 61,
+      "recessive_expected": 90.96985400582574,
+      "recessive_factor": 0.6705518071524391,
+      "excess_calibrated_per_100": 7.391248981020272
+    },
+    "recessive_heterogeneity_chi2": 7.787039252196617,
+    "recessive_heterogeneity_p": 0.005262236010794447
+  },
+  "recessive_subgroups": {
+    "established_cancer_ar": {
+      "n_genes": 42,
+      "observed": 638,
+      "expected": 653.0751641487589,
+      "factor": 0.9769166476137423,
+      "excess_calibrated_per_100": 2.7304732746051936
+    },
+    "non_cancer_ar": {
+      "n_genes": 12,
+      "observed": 147,
+      "expected": 186.0126911393607,
+      "factor": 0.7902686590877157
+    }
+  },
+  "sample_qc_sensitivity": {
+    "outlier_constrained_plof_ge10_samples": 14,
+    "swap_suspect_samples": 1,
+    "excluded_samples_total": 15,
+    "clean_samples": {
+      "n_cases": 10365,
+      "observed": 698,
+      "expected": 431.93299752605674,
+      "o_over_e": 1.6159913782875377,
+      "excess_per_100": 2.5669754218421925,
+      "recessive_observed": 773,
+      "recessive_expected": 826.2208592087693,
+      "recessive_factor": 0.9355851905509427,
+      "excess_calibrated_per_100": 2.8354065046246437
+    }
+  },
+  "founder_alleles_above_rare_af": [
+    {
+      "allele": "BRCA2 c.5946delT (6174delT)",
+      "carriers": 12,
+      "expected_gnomad": 0.7331145493602336,
+      "net_excess_carriers": 11.266885450639766,
+      "reason_excluded": "AF_asj=0.53% (>0.5% ceiling); gnomAD PASS"
+    },
+    {
+      "allele": "CHEK2 c.1100delC",
+      "carriers": 39,
+      "expected_gnomad": 43.01642003511769,
+      "net_excess_carriers": -4.01642003511769,
+      "reason_excluded": "AF_fin=0.85% (>0.5% ceiling); gnomAD AS_VQSR"
+    },
+    {
+      "allele": "MSH2 c.942+3A>T",
+      "carriers": "1-2",
+      "expected_gnomad": 71.54382039365701,
+      "net_excess_carriers": null,
+      "reason_excluded": "AF_afr=0.68% (>0.5% ceiling; low-AN poly-A tract)"
+    }
+  ],
+  "novelty": {
+    "known_factor": 0.8266720842254599,
+    "excess_known_calibrated_per_100": 1.4779690988288723,
+    "excess_known_ci": [
+      0.9791209289602455,
+      1.976817268697499
+    ],
+    "novel_observed": 202,
+    "novel_only_observed": 195,
+    "both_known_and_novel_observed": 7,
+    "novel_expected_from_recessive_rate": 48.09647118980088,
+    "excess_novel_per_100": 1.4152555762061574,
+    "excess_novel_ci": [
+      1.1350915395550023,
+      1.6954196128573125
+    ],
+    "excess_known_plus_novel_per_100": 2.8932246750350297
+  },
+  "qc_concentration": {
+    "lenient_only_rows": 338,
+    "alleles": 67,
+    "rows_at_top6_alleles": 263,
+    "top_alleles": [
+      {
+        "allele": "RAD51D c.263+2T>G",
+        "rows": 165
+      },
+      {
+        "allele": "FLCN c.1285dup",
+        "rows": 37
+      },
+      {
+        "allele": "SMARCA4 c.1245+2T>G",
+        "rows": 25
+      },
+      {
+        "allele": "AXIN2 c.1994dup",
+        "rows": 14
+      },
+      {
+        "allele": "PAX5 c.76dup",
+        "rows": 12
+      },
+      {
+        "allele": "PAX5 c.963dup",
+        "rows": 10
+      }
+    ],
+    "rows_at_flagged_sites": 281,
+    "top6_median_vaf": 0.24
+  },
+  "non_ukb": {
+    "eur_cases": 8140,
+    "nfe": {
+      "n_cases": 8140,
+      "observed": 573,
+      "expected": 338.83888048875986,
+      "o_over_e": 1.6910692160636147,
+      "excess_per_100": 2.876672229867815,
+      "recessive_observed": 616,
+      "recessive_expected": 656.2558300382524,
+      "recessive_factor": 0.9386583277501612,
+      "excess_calibrated_per_100": 3.132015516752874
+    },
+    "non_ukb_nfe": {
+      "n_cases": 8140,
+      "observed": 573,
+      "expected": 348.5687744398331,
+      "o_over_e": 1.6438649759171309,
+      "excess_per_100": 2.757140363147014,
+      "recessive_observed": 616,
+      "recessive_expected": 682.2166666512791,
+      "recessive_factor": 0.9029389490346088,
+      "excess_calibrated_per_100": 3.1727724464498226
+    },
+    "all_cases_non_ukb_for_eur": {
+      "n_cases": 10380,
+      "observed": 706,
+      "expected": 442.2917456998226,
+      "o_over_e": 1.5962314622962748,
+      "excess_per_100": 2.5405419489419785,
+      "recessive_observed": 776,
+      "recessive_expected": 853.3747689957383,
+      "recessive_factor": 0.9093308452430648,
+      "excess_calibrated_per_100": 2.92688316993015
+    }
+  }
+}

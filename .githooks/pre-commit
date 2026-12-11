@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Safeguard: refuse a commit that contains case identifiers or per-case columns (see scripts/check_no_case_identifiers.py).
+# Tracked in the repository so that every clone can use it: enable it once with .githooks/install.sh.
+# It scans the blobs that are staged for the commit, not the working tree, and it never prints an identifier.
+set -u
+root="$(git rev-parse --show-toplevel)"
+python="$root/.venv/bin/python"
+if [ ! -x "$python" ]; then
+  python="$(command -v python3 || true)"
+fi
+if [ -z "$python" ]; then
+  echo "pre-commit: neither .venv/bin/python nor python3 was found, so the case-identifier guard cannot run; the commit is refused" >&2
+  exit 1
+fi
+exec "$python" -I "$root/scripts/check_no_case_identifiers.py" --root "$root" --staged

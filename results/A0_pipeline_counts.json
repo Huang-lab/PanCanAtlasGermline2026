@@ -1,0 +1,72 @@
+{
+  "stage1_sites": 21120854,
+  "stage2_lifted_alleles": 21503070,
+  "panel_genes_without_lifted_sites": [],
+  "panel_genes_not_in_ensembl_table": [
+    "RMRP"
+  ],
+  "stage2_fallback_lifted": 29119,
+  "stage2_fallback_kept": 27600,
+  "stage2_unlifted_alleles": 245803,
+  "stage4_selection": {
+    "annotated_sites": 20471171,
+    "candidates": 129693,
+    "reason:other_lof": 104793,
+    "reason:other_clinvar_plp": 9925,
+    "no_mane_eligible_entry": 429591,
+    "panel_gene_sites": 166417,
+    "reason:panel_protein_altering": 20907,
+    "reason:panel_clinvar_plp": 1126,
+    "reason:panel_spliceai": 1526
+  },
+  "candidate_alleles": 129693,
+  "candidate_tiers": {
+    "VUS": 98112,
+    "P/LP": 24644,
+    "VUS_PRI": 5128,
+    "B/LB": 1809
+  },
+  "candidate_panel_alleles": 21518,
+  "carrier_rows": 264721,
+  "carrier_patients": 10389,
+  "allele_status": {
+    "biallelic": 240610,
+    "multiallelic_consistent": 13152,
+    "ambiguous": 10959
+  },
+  "plp_carrier_rows": 53879,
+  "plp_unique_alleles": 23218,
+  "plp_rows_qc_pass": 20830,
+  "plp_rows_qc_lenient": 30439,
+  "plp_rows_low_vaf": 31557,
+  "plp_rows_site_vaf_artifact": 23745,
+  "plp_rows_by_allele_status": {
+    "biallelic": 47443,
+    "multiallelic_consistent": 4427,
+    "ambiguous": 2009
+  },
+  "cohort": {
+    "n_cases": 10380,
+    "tumor_sample_type": {
+      "1": 9858,
+      "6": 360,
+      "3": 139,
+      "2": 1
+    },
+    "ancestry": {
+      "EUR": 8140,
+      "admixed": 1000,
+      "EAS": 626,
+      "AFR": 543,
+      "AMR": 29,
+      "SAS": 28,
+      "unknown": 14
+    },
+    "centre_group": {
+      "08": 5903,
+      "09": 2844,
+      "10": 1532,
+      "other": 101
+    }
+  }
+}

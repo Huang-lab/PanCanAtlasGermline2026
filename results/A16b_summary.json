@@ -1,0 +1,125 @@
+{
+  "n_assays_loaded": 21,
+  "n_unique_genes": 17,
+  "total_assayed_variants": 151467,
+  "assays_reaching_ps3_supporting_or_higher": 12,
+  "assays_reaching_ps3_strong_or_verystrong": 12,
+  "expanded_validation": [
+    {
+      "set": "MaveDB-matched missense (ClinVar-free)",
+      "variants": 807,
+      "genes": 15,
+      "beta_composite_per_line": 0.022303571088196805,
+      "se_composite": 0.04319072112703101,
+      "p_composite": 0.6055769622649247,
+      "beta_E_loh": 0.08992859293116451,
+      "p_E_loh": 0.20519113775829112,
+      "p_E_loh_bonf": 0.8207645510331645,
+      "beta_E_expr": -0.07545083292979313,
+      "p_E_expr": 0.258020188591788,
+      "p_E_expr_bonf": 1.0,
+      "beta_E_som": -0.03218573177667278,
+      "p_E_som": 0.8325244487199974,
+      "p_E_som_bonf": 1.0,
+      "beta_E_freq": 0.424949967606968,
+      "p_E_freq": 0.07206707625334968,
+      "p_E_freq_bonf": 0.28826830501339873
+    },
+    {
+      "set": "MaveDB-matched SNVs",
+      "variants": 933,
+      "genes": 15,
+      "beta_composite_per_line": 0.11903954105463405,
+      "se_composite": 0.04597676564976314,
+      "p_composite": 0.009622047752160821,
+      "beta_E_loh": 0.24628281798807794,
+      "p_E_loh": 0.0017839446770654376,
+      "p_E_loh_bonf": 0.00713577870826175,
+      "beta_E_expr": 0.04579060077973074,
+      "p_E_expr": 0.5422930548463304,
+      "p_E_expr_bonf": 1.0,
+      "beta_E_som": 0.0011111453536651605,
+      "p_E_som": 0.9947297911445324,
+      "p_E_som_bonf": 1.0,
+      "beta_E_freq": 0.3216305495244559,
+      "p_E_freq": 0.13599531389591094,
+      "p_E_freq_bonf": 0.5439812555836437
+    },
+    {
+      "set": "MaveDB-matched variants (LoF-adjusted)",
+      "variants": 949,
+      "genes": 15,
+      "beta_composite_per_line": 0.043232422557993984,
+      "se_composite": 0.03935467292024672,
+      "p_composite": 0.2719716423949812,
+      "beta_E_loh": 0.14265332473106856,
+      "p_E_loh": 0.03139914188249756,
+      "p_E_loh_bonf": 0.12559656752999024,
+      "beta_E_expr": -0.06442620777512406,
+      "p_E_expr": 0.29805902990788746,
+      "p_E_expr_bonf": 1.0,
+      "beta_E_som": 0.0032056230455214108,
+      "p_E_som": 0.9817092188097609,
+      "p_E_som_bonf": 1.0,
+      "beta_E_freq": 0.3357725617955044,
+      "p_E_freq": 0.10313984264068943,
+      "p_E_freq_bonf": 0.4125593705627577
+    }
+  ],
+  "mave_vus_reclassification": [
+    {
+      "mave_vus_class": "abnormal",
+      "unique_tcga_vus_alleles": 19,
+      "tcga_carriers_obs": 29,
+      "gnomad_carriers_exp": 25.874241532864453,
+      "burden_obs_over_exp": 1.1208058007484134,
+      "p_burden": 0.29453336009408687,
+      "loh_evaluable": 28,
+      "loh_obs": 8,
+      "loh_exp": 6.168279711306239,
+      "loh_fold": 1.2969580457475498,
+      "p_loh": 0.24110728561389183,
+      "somatic_hits": 0
+    },
+    {
+      "mave_vus_class": "indeterminate",
+      "unique_tcga_vus_alleles": 225,
+      "tcga_carriers_obs": 356,
+      "gnomad_carriers_exp": 428.55720008368945,
+      "burden_obs_over_exp": 0.8306942455534049,
+      "p_burden": 0.9998576841656258,
+      "loh_evaluable": 339,
+      "loh_obs": 72,
+      "loh_exp": 64.13575609424778,
+      "loh_fold": 1.1226187135643286,
+      "p_loh": 0.11852999332699793,
+      "somatic_hits": 8
+    },
+    {
+      "mave_vus_class": "normal",
+      "unique_tcga_vus_alleles": 396,
+      "tcga_carriers_obs": 594,
+      "gnomad_carriers_exp": 784.5225310993902,
+      "burden_obs_over_exp": 0.7571484265309735,
+      "p_burden": 0.9999999999994723,
+      "loh_evaluable": 587,
+      "loh_obs": 104,
+      "loh_exp": 106.27330039221917,
+      "loh_fold": 0.9786089226190475,
+      "p_loh": 0.6298349334400573,
+      "somatic_hits": 13
+    }
+  ],
+  "in_vitro_vs_in_vivo_abundance": {
+    "PTEN_vampseq_vs_rppa": {
+      "n": 11,
+      "spearman_rho": -0.6356437225227985,
+      "p": 0.03556012246194248
+    },
+    "PTEN_abundance_vs_rna": {
+      "n": 13,
+      "spearman_rho": 0.06792247300717091,
+      "p": 0.825501459371268
+    }
+  }
+}

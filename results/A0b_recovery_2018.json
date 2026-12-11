@@ -1,0 +1,8 @@
+{
+  "variants_2018": 1393,
+  "found_same_case_and_site": 1390,
+  "found_same_case_site_and_allele": 1331,
+  "site_found_allele_differs_at_multiallelic_record": 58,
+  "allele_fraction_pairs": 1325,
+  "allele_fraction_pearson_r": 0.9499308714398579
+}

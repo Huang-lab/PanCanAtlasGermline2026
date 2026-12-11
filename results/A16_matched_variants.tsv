@@ -1,0 +1,521 @@
+assay	gene	id	consequence	carriers_bin	n_evidence	E_freq	E_loh	E_expr	E_som	damage_z	damaging	clinvar_class	tier	assay_clinvar_calibrated
+urn:mavedb:00000050-a-1	MSH2	37:2:47630334:G:A	missense_variant	1-2						-0.6094238655726563	0.0	LB	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630385:T:C	missense_variant	3-4	1	False	False	True	False	-0.4388172610563721	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630456:C:G	missense_variant	1-2						-0.5020419084365283	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630468:C:G	missense_variant	5+	0	False	False	False	False	-0.3861220671761908	0.0	LB	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630477:C:A	missense_variant	1-2						-0.7669226786344965	0.0		VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630496:G:A	missense_variant	1-2						-0.28226674936938856	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630499:G:A	missense_variant	1-2						0.18136442503471695	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630505:A:G	missense_variant	1-2						-0.21975702501582992	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47630513:G:T	missense_variant	1-2						-1.433558414238279	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47635588:C:G	missense_variant	1-2						0.03842387260208106	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47635615:G:A	missense_variant	1-2						-0.1420115753407547	0.0	LB	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47635632:G:A	missense_variant	1-2						-0.1617039982377523	0.0	LB	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47635636:A:G	missense_variant	1-2						-0.2108744497963705	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637248:C:G	missense_variant	1-2						-1.085924092511084	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637252:C:T	missense_variant	1-2						0.07671529154401228	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637275:G:C	missense_variant	1-2						-0.9594600744758387	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637300:T:C	missense_variant	1-2						0.8246439759339638	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637303:G:T	missense_variant	1-2						-0.6634799243742406	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637347:G:A	missense_variant	1-2						-0.48308844645618565	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637350:G:A	missense_variant	1-2						2.5047761680037572	1.0	P	P/LP	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637365:G:C	missense_variant	1-2						0.462554845619115	0.0	B	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637366:A:G	missense_variant	1-2						0.2667516225244627	0.0		VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637410:G:T	missense_variant	1-2						-0.5236406190824519	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637423:A:G	missense_variant	1-2						-0.3548363562533514	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637431:G:A	missense_variant	1-2						1.1514709417447102	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47637479:G:C	missense_variant	1-2						-1.2525250703295323	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47639610:A:G	missense_variant	1-2						-0.8703420596127657	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47639632:A:G	missense_variant	1-2						-1.2736019309195474	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47639649:A:G	missense_variant	1-2						-0.765512457943332	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47639670:A:G	missense_variant	1-2						-0.8852785961363316	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47639673:G:A	missense_variant	1-2						-1.394804998435517	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47641430:C:T	missense_variant	5+	0	False	False	False	False	-0.6879236222348233	0.0	B	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47641435:A:G	missense_variant	1-2						-1.0122439931251739	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47641475:G:C	missense_variant	1-2						-0.7300482115507064	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47641500:C:G	missense_variant	1-2						-1.0740572044149042	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47641528:G:A	missense_variant	3-4	0	False	False	False	False	-1.046705336451467	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47643456:G:A	missense_variant	1-2						-0.5845290657460803	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47643483:A:G	missense_variant	1-2						-0.7430215934284531	0.0	VUS	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47643513:C:G	missense_variant	1-2						-0.2204387958788396	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47643537:C:G	missense_variant	1-2						0.0447044803094363	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47643568:G:A	missense_variant&splice_region_variant	1-2						-0.7262066333534906	0.0	VUS	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47656891:G:T	missense_variant	1-2						0.16896166595530887	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47656903:G:A	missense_variant	1-2						-0.4833296076715865	0.0	B	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47656918:T:G	missense_variant	1-2						-0.3658057735470736	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47656948:C:T	missense_variant	1-2						0.4867961868473962	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47656963:C:T	missense_variant	1-2						-0.551426778433131	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47656986:T:G	missense_variant	1-2						-0.30596786393743786	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47657004:C:G	missense_variant	1-2						-1.1419345222359076	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47657021:G:A	missense_variant	1-2						1.031290547072907	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47672711:C:T	missense_variant	1-2						0.2773733078383652	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47672726:C:T	missense_variant	1-2						0.056036933054374787	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47672731:A:C	missense_variant	1-2						0.9202704970549334	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47690244:C:G	missense_variant	3-4	0	False	False	False	False	-0.8139036540917377	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47690245:T:G	missense_variant	1-2						-0.005164105436114975	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47690267:C:T	missense_variant	1-2						0.22104507139049964	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47690288:A:G	missense_variant	1-2						-0.3954712566928894	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47693816:G:C	missense_variant	1-2						-0.4891021548236363	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47693833:G:T	missense_variant	1-2						0.20156183878497738	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47693869:A:T	missense_variant	1-2						0.3956908293291698	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47693883:C:G	missense_variant	1-2						0.3572326397156577	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47693887:G:A	missense_variant	1-2						0.8783095035124341	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47693943:A:T	missense_variant	1-2						0.6709368491369972	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47693947:G:A	missense_variant&splice_region_variant	1-2						0.15687305165168494	0.0	P	P/LP	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47698126:G:C	missense_variant	1-2						0.47334779215720046	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47698132:A:G	missense_variant	3-4	0	False	False	False	False	-0.054968045434426065	0.0	B	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47698171:A:G	missense_variant	1-2						-0.09931878653441364	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47698172:T:C	missense_variant	5+	0	False	False	False	False	0.7678549409745821	0.0	LB	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47698183:A:G	missense_variant	1-2						-0.2168981860973805	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47698190:A:G	missense_variant	3-4	0	False	False	False	False	0.43735942001318545	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702193:G:A	missense_variant	1-2						-1.4189911177644483	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702194:A:C	missense_variant	1-2						-1.106546028301654	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702200:T:C	missense_variant	1-2						-0.8253290207412315	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702217:G:A	missense_variant	1-2						-1.1874425130284503	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702265:C:G	missense_variant	1-2						2.835753981583889	1.0	P	P/LP	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702301:A:G	missense_variant	1-2						0.013995052793790557	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702322:G:T	missense_variant	1-2						-0.1638401723662804	0.0	B	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702331:G:A	missense_variant	1-2						0.1459314712449159	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47702403:A:G	missense_variant	1-2						-1.2539133323011569	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703548:G:C	missense_variant	1-2						-1.1785110148918418	0.0	VUS	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703548:G:T	missense_variant	1-2						-1.3826971982555785	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703610:A:G	missense_variant	1-2						-0.8115720205474879	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703622:A:G	missense_variant	1-2						-0.5090323942407913	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703638:G:T	missense_variant	1-2						-0.05220631135727422	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703643:G:A	missense_variant	1-2						-0.13340372489845223	0.0	LB	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703656:T:G	missense_variant	1-2						-1.1911225563072019	0.0	VUS	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703664:G:A	missense_variant	1-2						0.22217920054000626	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47703703:A:G	missense_variant	1-2						-0.21649939721384331	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47705460:A:G	missense_variant	1-2						0.14455445662751668	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47705460:A:T	missense_variant	1-2						0.07582726542413185	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47705508:A:G	missense_variant	1-2						0.4226298049935366	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47705554:A:C	missense_variant	1-2						0.7609009944964632	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47705562:A:C	missense_variant	1-2						0.4984440014513367	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47705625:G:A	missense_variant	1-2						-0.401831171449024	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47705647:A:G	missense_variant	1-2						-0.10544648710263227	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47707876:G:A	missense_variant	5+	0	False	False	False	False	-1.3812767842856433	0.0	LB	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47707916:A:C	missense_variant	1-2						-0.7542274687749073	0.0	VUS	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47707918:G:T	missense_variant	1-2						-0.9770754112905007	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47707932:G:C	missense_variant	1-2						-0.45223067703748226	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47707934:A:C	missense_variant	1-2						-0.019889322673042727	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47707955:C:T	missense_variant	1-2						-0.35567167023765156	0.0	LB	B/LB	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47707982:C:A	missense_variant	1-2						-0.8310901455491576	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47709933:A:T	missense_variant	1-2						-0.7363400618398025	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47709997:C:T	missense_variant	1-2						-0.5073539943183749	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47710009:A:G	missense_variant	1-2						-0.4320471141824892	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47710011:C:A	missense_variant	1-2						0.4663011412326633	0.0	conflicting	VUS	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47710015:T:G	missense_variant	3-4	0	False	False	False	False	0.45635573032118143	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00000050-a-1	MSH2	37:2:47710084:C:A	missense_variant	1-2						-1.0301088213822622	0.0	conflicting	VUS	False
+urn:mavedb:00001236-0-1	TP53	37:17:7572989:C:G	missense_variant	1-2						-0.7774285874785684	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7573931:A:C	missense_variant	1-2						-0.7774285860476617	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7573934:G:A	missense_variant	1-2						-0.7774107444185674	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7573940:T:C	missense_variant	1-2						-0.7774285480825088	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7573949:C:T	missense_variant	1-2						-0.7774224398904221	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7574002:C:T	missense_variant	1-2						-0.7773667305746174	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7574017:C:T	missense_variant	3-4	2	True	True	False	False	-0.7773224893475017	0.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7574023:C:T	missense_variant	1-2						-0.7773492032268003	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7574027:C:G	missense_variant	1-2						-0.776447722765723	0.0	VUS	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7574030:G:C	missense_variant	1-2						-0.7741327931435252	0.0		VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7576876:C:G	missense_variant	1-2						-0.7774284877803643	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7576900:G:T	missense_variant	1-2						-0.777426660542529	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577066:T:C	missense_variant	1-2						-0.775109350543987	0.0	VUS	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577069:C:T	missense_variant	1-2						-0.7618218690069225	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577070:G:A	missense_variant	1-2						-0.7774196869773061	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577090:C:T	missense_variant	1-2						-0.5795374063011781	0.0	VUS	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577091:G:A	missense_variant	5+	3	True	True	False	True	-0.7774194642874045	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577094:G:A	missense_variant	1-2						1.3756615966488237	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577108:C:A	missense_variant	1-2						1.375655872626353	1.0	conflicting	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577120:C:A	missense_variant	1-2						1.3756615966492798	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577138:C:T	missense_variant	1-2						-0.3327563973655223	0.0	VUS	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577151:T:C	missense_variant	1-2						-0.7613500856706887	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577505:T:C	missense_variant	1-2						-0.7741377319985961	0.0	VUS	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577521:T:C	missense_variant	1-2						-0.7773829202239612	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577538:C:T	missense_variant	1-2						1.3756615966110173	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577539:G:A	missense_variant	1-2						1.375661596645038	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577547:C:A	missense_variant	1-2						1.3756615966494694	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577577:T:C	missense_variant	3-4	2	False	True	False	True	-0.7744514612127882	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7577580:T:C	missense_variant	1-2						1.375661596649478	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578207:A:C	missense_variant	1-2						-0.7773164954981325	0.0	conflicting	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578257:C:A	stop_gained	1-2						0.9938230631802587	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578371:C:T	missense_variant&splice_region_variant	1-2						-0.7770461060362684	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578407:G:A	missense_variant	1-2						-0.7774284040210088	0.0	VUS	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578450:C:T	missense_variant	1-2						-0.7759400227898593	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578457:C:T	missense_variant	3-4	3	True	True	False	True	1.3755592009551674	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578458:G:A	missense_variant	1-2						1.3756607567420573	1.0	VUS	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578461:C:T	missense_variant	1-2						-0.7757372788024496	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578463:C:T	missense_variant	1-2						0.415636327540528	1.0	VUS	VUS_PRI	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578469:C:T	missense_variant	1-2						-0.777201139982521	0.0	VUS	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7578475:G:A	missense_variant	1-2						1.37566159595721	1.0	P	P/LP	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579317:A:T	missense_variant	1-2						-0.6047771971969427	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579346:A:G	missense_variant	1-2						-0.7773214343816386	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579365:C:T	missense_variant	1-2						-0.7767553113514432	0.0	LB	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579368:A:G	missense_variant	5+	1	False	False	False	True	-0.7772692688004371	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579439:G:T	missense_variant	1-2						-0.7773825582532463	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579458:G:T	missense_variant	1-2						-0.5989450081401717	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579470:C:T	missense_variant	1-2						-0.7774148317412222	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579499:G:A	missense_variant	1-2						-0.7774068147339253	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579514:G:C	missense_variant	3-4	0	False	False	False	False	-0.77498941889349	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579532:T:C	missense_variant	1-2						1.2528971122198447	1.0	VUS	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579541:T:C	missense_variant	1-2						-0.7774218531236051	0.0	conflicting	VUS	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579542:C:T	missense_variant	1-2						-0.7773569422912756	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579885:C:T	missense_variant	1-2						-0.7774227864200732	0.0	B	B/LB	True
+urn:mavedb:00001236-0-1	TP53	37:17:7579909:C:T	missense_variant	1-2						-0.777417722773777	0.0	conflicting	VUS	True
+urn:mavedb:00000054-a-1	PTEN	37:10:89690828:G:A	missense_variant	5+	1	False	False	False	True	-0.8423878463832168		B	B/LB	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89711900:G:A	missense_variant	1-2						0.16707762929632256		P	P/LP	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89711976:G:A	missense_variant	1-2						-0.5446280811105442		conflicting	P/LP	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89711995:A:G	missense_variant	1-2						1.1586920346817728		VUS	VUS_PRI	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89712007:G:A	missense_variant	1-2						-0.6534778015647438		conflicting	VUS	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89717691:T:C	missense_variant	1-2						-0.7659930866426857		conflicting	VUS	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89720731:T:G	missense_variant	1-2						-0.20263217109486084		LB	B/LB	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89720750:G:A	missense_variant	1-2						-0.4173860690368312		conflicting	VUS	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89720754:G:A	missense_variant	1-2						-0.7026966657127266		conflicting	VUS	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89725078:C:A	missense_variant	1-2						-0.7611551732688598		LB	B/LB	False
+urn:mavedb:00000054-a-1	PTEN	37:10:89725083:A:G	missense_variant	1-2						-0.9704687594997579		conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083899:C:A	missense_variant	1-2						0.31255478644732837	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083913:C:T	missense_variant	1-2						-0.6809272391031093	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083920:T:C	missense_variant	5+	0	False	False	False	False	-0.5204117749186674	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083929:C:T	missense_variant	1-2						-0.6761872913001251	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083950:G:A	missense_variant	1-2						-0.8693114161659303	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083956:G:A	missense_variant	1-2						-0.9461143903411677	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083961:C:A	missense_variant	1-2						-0.32467273564297017	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29083961:C:T	missense_variant	1-2						-0.5410665411548099	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29085152:A:T	missense_variant	1-2						0.11216088046790113	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29085164:C:T	missense_variant	1-2						-0.43245187690762993	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29085176:C:T	missense_variant	3-4	1	False	True	False	False	1.0062435883341336	1.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29085179:G:A	stop_gained	1-2						0.7319321538971462	1.0	P	P/LP	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29085183:C:A	missense_variant	1-2						0.46753997918024487	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29085195:G:T	missense_variant	3-4	1	True	False	False	False	-0.1547305515395936	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29090054:G:A	missense_variant	5+	0	False	False	False	False	0.02569920743904383	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29090060:C:T	missense_variant	5+	1	True	False	False	False	2.331458149269028	1.0	conflicting	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091115:C:G	missense_variant&splice_region_variant	1-2						-0.5598933931491621	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091154:T:C	missense_variant	1-2						-0.35421315918247737	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091178:C:A	missense_variant	5+	0	False	False	False	False	-0.43630445543323604	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091740:C:T	missense_variant	1-2						-0.6364178596635595	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091742:G:T	missense_variant	1-2						-0.4046031049118888	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091753:C:T	missense_variant	1-2						-0.5985973169567861	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091774:C:G	missense_variant	1-2						0.26883440126414393	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091774:C:T	missense_variant	1-2						1.016606200344865	1.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091797:G:T	missense_variant	1-2						-0.13699712460987595	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091804:A:G	missense_variant	3-4	1	True	False	False	False	1.494610427445645	1.0	VUS	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091816:T:C	missense_variant	1-2						-0.6242499330780272	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091816:T:G	missense_variant	1-2						3.3520690809519853	1.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091824:G:A	missense_variant	1-2						0.9827213231746883	1.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29091846:G:A	missense_variant	3-4	0	False	False	False	False	-0.26543369089503	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29092917:G:A	missense_variant	1-2						-0.2708050999815418	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29092945:C:T	missense_variant	1-2						1.093063532554382	1.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29092948:G:A	missense_variant	3-4	1	False	True	False	False	1.6808722298997256	1.0	conflicting	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29092952:T:C	missense_variant	1-2						0.13367775753008085	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29092962:T:G	missense_variant	1-2						-0.5050639422485081	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29095881:C:T	missense_variant	1-2						-0.5063341764725304	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29095917:C:G	missense_variant	1-2						1.448192040841578	1.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29095919:T:G	missense_variant	1-2						0.3092858110869194	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29099495:T:G	missense_variant&splice_region_variant	1-2						1.1341191511210802	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29099515:C:A	missense_variant	1-2						-0.7674700050546934	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29099517:T:G	missense_variant	1-2						0.3647148178588807	0.0		VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29099546:G:C	missense_variant	1-2						-0.790695815758925	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29106022:T:G	missense_variant	1-2						2.0629422000226474	1.0	VUS	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29107938:T:A	missense_variant	1-2						1.1085582630599724	1.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29107964:G:A	missense_variant	1-2						-0.40708242131984435	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29107974:C:T	missense_variant	3-4	0	False	False	False	False	-0.43164692994515436	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29107982:A:G	missense_variant	1-2						1.3214245264332007	1.0	LP	P/LP	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29107985:T:C	missense_variant	1-2						0.09320773621684343	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29108003:C:A	missense_variant&splice_region_variant	1-2						1.4580707541003013	1.0	VUS	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29115384:T:A	missense_variant&splice_region_variant	1-2						-0.282806187849005	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29115403:G:C	missense_variant	1-2						-0.032762142886025546	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29115462:A:G	missense_variant	1-2						-1.410405272451993	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29120979:A:G	missense_variant	1-2						-0.8577869153935083	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29120992:T:C	missense_variant	1-2						-0.09275162951723173	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121001:T:G	missense_variant	1-2						-1.4696715697395382	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121015:C:T	missense_variant	1-2						-1.0840069231731249	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121016:G:A	missense_variant	1-2						-0.555152115954002	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121018:C:T	missense_variant	1-2						0.6408521724493947	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121019:G:A	missense_variant	5+	0	False	False	False	False	-0.2755570123141086	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121058:C:T	missense_variant	1-2						0.44455212967548985	0.0	P	P/LP	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121072:T:C	missense_variant	1-2						0.44126986039332244	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121078:A:G	missense_variant	1-2						0.7880025923939539	1.0	conflicting	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121106:C:A	missense_variant	1-2						-0.28862227861833784	0.0	VUS	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121241:C:T	missense_variant	1-2						-0.6361140935513783	0.0	conflicting	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121242:G:A	missense_variant	1-2						0.7228377820221736	1.0	LP	P/LP	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121265:C:T	missense_variant	5+	0	False	False	False	False	-1.4277212702384945	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121266:G:A	stop_gained	1-2						1.8572805775464245	1.0	P	P/LP	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121280:C:A	missense_variant	1-2						-1.0654944724283606	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121280:C:T	missense_variant	1-2						0.12535243902883583	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121313:C:A	missense_variant	1-2						-0.6741373685649683	0.0	VUS	VUS_PRI	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29121326:T:C	missense_variant	1-2						0.1851086173331808	0.0	P	P/LP	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130391:C:T	missense_variant&splice_region_variant	1-2						-0.055359815787169225	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130415:G:A	missense_variant	1-2						-2.631759075560538	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130426:C:T	missense_variant	1-2						0.09338188659187945	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130431:C:T	stop_gained	1-2						2.0569745585452677	1.0	P	P/LP	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130495:T:G	missense_variant	1-2						-0.9943201447256615	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130520:C:T	missense_variant	3-4	0	False	False	False	False	0.009665408406147212	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130553:A:T	missense_variant	1-2						-0.46508513134424634	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130555:G:A	missense_variant	1-2						-0.7892899835329662	0.0		VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130576:G:A	missense_variant	1-2						0.42619588251138774	0.0	VUS	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130636:A:G	missense_variant	1-2						0.3244216057050311	0.0	conflicting	VUS	False
+urn:mavedb:00001203-a-1	CHEK2	37:22:29130703:G:A	missense_variant	1-2						-0.6036942065589854	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770011:G:A	missense_variant	1-2						-0.6729367408448347	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770018:C:T	missense_variant	3-4	1	False	True	False	False	-0.7284170590381881	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770021:T:A	missense_variant	1-2						-0.6284342218721367	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770075:G:T	missense_variant	1-2						-0.18043517406082227	1.0	VUS	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770081:A:T	missense_variant	1-2						-0.5786712905254313	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770093:CG:C	frameshift_variant	1-2						1.3226397669886025	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770101:C:T	stop_gained	1-2						1.0425470024480137	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56770138:A:G	missense_variant	1-2						-0.659999669248619	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772310:C:T	missense_variant	1-2						-0.40311999561655065	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772324:ACT:A	frameshift_variant	1-2						-0.014180277932389494	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772346:A:G	missense_variant	1-2						-0.6796134442968239	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772369:T:TA	stop_gained&frameshift_variant	1-2						0.7072737710546617	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772398:G:T	missense_variant	1-2						-0.3140715469081975	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772428:G:C	missense_variant	1-2						-0.3941758614131348	0.0		VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772481:G:A	missense_variant	1-2						-0.4124709818761199	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56772543:C:T	stop_gained	1-2						0.3738240072124169	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774068:T:A	missense_variant	1-2						1.4415626384088094	1.0	VUS	VUS_PRI	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774077:A:G	missense_variant	1-2						0.19917251271465364	1.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774080:T:C	missense_variant	1-2						2.2518323707195216	1.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774107:G:A	missense_variant	1-2						1.9970810699047004	1.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774134:G:A	missense_variant	1-2						2.0157197910407603	1.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774136:A:G	missense_variant	1-2						1.1686935283802913	1.0	VUS	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774141:T:G	missense_variant	1-2						-0.3597078137509915	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774155:T:C	missense_variant	5+	0	False	False	False	False	-0.7601746379620007	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774172:G:A	missense_variant	1-2						-0.17341968857510967	1.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56774172:G:GC	frameshift_variant	1-2						2.0393212404508363	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56780542:GT:G	splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.5444136389701804	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56780545:T:C	splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.7214404273188431	0.0		VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56780586:C:G	missense_variant	1-2						-0.7800270288008279	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56780592:A:G	missense_variant	1-2						-0.4270431673621506	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56780606:T:A	missense_variant	1-2						-0.7323387640530954	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787203:A:G	splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.53650596618143	0.0	LB	B/LB	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787223:C:T	stop_gained	1-2						0.9562908969597871	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787233:T:C	missense_variant	1-2						-0.6301188229007052	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787235:G:A	missense_variant	1-2						-0.6371255644824065	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787260:G:A	missense_variant	1-2						-0.6232210905208717	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787286:C:T	missense_variant	1-2						1.8056490993555152	1.0	VUS	VUS_PRI	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787292:C:T	missense_variant	1-2						1.854808451302099	1.0	VUS	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56787298:T:G	missense_variant	3-4	0	False	False	False	False	-0.7479710174955371	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56798138:T:C	missense_variant	1-2						-0.21365375433254286	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56798139:T:A	synonymous_variant	3-4	0	False	False	False	False	-1.1767371683926806	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56798159:T:C	missense_variant	1-2						-0.4165375114375068	0.0	conflicting	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56801398:CAG:C	splice_acceptor_variant	1-2						1.401521047830407	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56801466:G:A	splice_donor_5th_base_variant&intron_variant	1-2						1.8639729112959509	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56809908:CAGT:C	splice_donor_5th_base_variant&intron_variant	3-4	2	False	True	True	False	1.255078056567407	1.0	P	P/LP	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56811495:A:T	missense_variant	1-2						0.7596954481722299	1.0	VUS	VUS	False
+urn:mavedb:00000673-0-1	RAD51C	37:17:56811546:C:T	missense_variant	1-2						-0.7747369736394131	0.0	conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41197746:G:C	missense_variant	1-2						-0.48592572571149395		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41197756:A:G	missense_variant	1-2						-0.37075883376868507		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41197757:G:T	missense_variant	1-2						-0.3316960661304429		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41197783:C:T	missense_variant	1-2						0.3697081084877912		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41199652:C:T	splice_region_variant&intron_variant	1-2						-0.625284429050039		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41199671:T:C	missense_variant	1-2						-1.0758030280199378		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41199682:C:T	stop_gained	1-2						2.3789376207221564		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41199716:A:T	missense_variant	1-2						-1.0984625681770255		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41199730:C:T	splice_polypyrimidine_tract_variant&intron_variant	1-2						0.4242944602838877		LP	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41199733:G:T	splice_polypyrimidine_tract_variant&intron_variant	1-2						0.1675503317564861		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201142:C:T	missense_variant	1-2						-0.6737285188861057		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201181:C:A	missense_variant	1-2						1.2197634042026586		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201187:A:G	missense_variant	1-2						1.0458711131995282		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201196:A:G	missense_variant	5+	0	False	False	False	False	-0.14031769052685134		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201197:T:G	missense_variant	1-2						-0.7731185268957756		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201210:A:G	splice_region_variant&synonymous_variant	1-2						-0.34054513044984985		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201211:T:C	missense_variant&splice_region_variant	1-2						-0.5240738883091638		conflicting	VUS_PRI	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41201219:G:A	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.5056075587453607		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41203085:G:A	missense_variant	1-2						-0.22492029523602447		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41203095:T:A	missense_variant	1-2						-1.0602525512841032		conflicting	VUS_PRI	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41203132:G:A	splice_region_variant&synonymous_variant	1-2						-0.40648599087975384		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41203135:C:A	splice_acceptor_variant	1-2						1.9373719866936794		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41203148:G:C	splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.7010401221588556		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41209095:G:A	stop_gained	1-2						1.436061493472251		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41209130:T:C	missense_variant	1-2						2.045579802725307		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215354:T:C	missense_variant	1-2						-0.881982220471655		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215367:T:C	missense_variant	1-2						-0.7802568485039844		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215385:T:C	missense_variant	1-2						-0.7719166311612938		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215396:G:T	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.6529787596683442		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215403:T:C	splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.3540751449168901		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215917:C:T	missense_variant	1-2						-0.012450162167694751		VUS	VUS_PRI	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215920:G:A	missense_variant	1-2						-0.3814483383552716		conflicting	VUS_PRI	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41215926:C:G	missense_variant	1-2						-0.5699835005587739		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41219619:G:C	splice_donor_region_variant&intron_variant	1-2						-0.2345114314712987		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41219631:T:G	missense_variant	3-4	0	False	False	False	False	-0.5023560965126248		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41219694:C:A	missense_variant	3-4	1	False	True	False	False	-0.18481497817464174		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41219708:A:G	missense_variant	1-2						-0.6153268247119905		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41222939:A:C	splice_donor_region_variant&intron_variant	1-2						2.0009385757459324		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41222941:T:A	splice_donor_region_variant&intron_variant	1-2						1.459298435775251		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41223021:G:A	missense_variant	3-4	2	False	True	True	False	-0.16762155788514146		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41223037:C:T	missense_variant	1-2						-0.1431269559885617		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41256878:C:T	splice_region_variant&intron_variant	3-4	1	False	False	False	True	-0.40559340804371025		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41256879:A:G	splice_donor_region_variant&intron_variant	1-2						1.5156644210554415		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41256884:C:A	splice_donor_variant	1-2						1.65817269101299		VUS	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41256931:C:A	missense_variant	1-2						-0.2671031645082284		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41256956:G:A	missense_variant	1-2						-0.0982170308954743		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41258474:T:C	missense_variant&splice_region_variant	1-2						1.0142230332816897		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41258486:C:A	missense_variant	3-4	0	False	False	False	False	-0.5374867155310266		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41258495:A:C	missense_variant	1-2						1.5180976435959213		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41258504:A:C	missense_variant	3-4	3	True	True	False	True	1.2842104382733184		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41258531:G:A	missense_variant	1-2						-0.4454781093114055		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41258551:C:A	splice_acceptor_variant	1-2						1.8170298204972808		P	P/LP	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41267743:T:G	missense_variant&splice_region_variant	1-2						0.14107932135789286		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41267744:T:G	missense_variant&splice_region_variant	1-2						-0.3322434786361854		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41267784:G:C	missense_variant	1-2						0.06803874096640584		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41267808:G:C	splice_polypyrimidine_tract_variant&intron_variant	5+	1	False	False	True	False	-0.4113614635828398		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41267809:G:C	splice_polypyrimidine_tract_variant&intron_variant	3-4	0	False	False	False	False	-0.7632296433560483		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41267809:G:T	splice_polypyrimidine_tract_variant&intron_variant	3-4	0	False	False	False	False	-0.30677761381842245		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41267810:G:A	splice_polypyrimidine_tract_variant&intron_variant	5+	1	False	False	False	True	-0.850376335424623		B	B/LB	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41276053:T:C	missense_variant	1-2						-0.464556234095839		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41276095:G:A	missense_variant	1-2						-0.46288438686199596		conflicting	VUS	False
+urn:mavedb:00000097-0-2	BRCA1	37:17:41276135:T:C	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.5767064510058019		B	B/LB	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614792:G:C	stop_gained	1-2						3.3118195218896775		P	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614802:A:G	missense_variant	1-2						0.279547579309994		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614833:G:A	missense_variant	3-4	0	False	False	False	False	-0.24305168348454784		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614848:A:G	missense_variant	1-2						0.44626739065157994		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614851:A:G	missense_variant	1-2						2.6451709840202176		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614913:A:T	missense_variant	1-2						-0.3720442503305706		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614937:C:G	missense_variant	1-2						-0.27461919802686247		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614974:C:T	missense_variant	1-2						-0.4720974455362759		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23614996:A:G	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.3945238120581514		LB	B/LB	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619187:G:A	splice_region_variant&synonymous_variant	1-2						0.02733782328993093		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619206:A:C	missense_variant	1-2						-0.19822249320992255			VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619239:G:C	missense_variant	1-2						-0.41760177135577375		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619278:C:T	missense_variant	1-2						-0.5353145039531304		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619284:G:A	missense_variant	3-4	0	False	False	False	False	-0.34732121840933766		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619286:C:G	missense_variant	1-2						-0.4944392236198847		B	B/LB	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619327:G:A	missense_variant	1-2						-0.22044010580041698		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619332:C:T	missense_variant&splice_region_variant	1-2						0.1819230611496055		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619341:C:A	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.23915144507890157		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23619341:C:T	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						0.11114873007442308		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23625354:A:C	missense_variant	1-2						-0.2958600367310727		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23625380:A:G	missense_variant	1-2						0.44737767048033156		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23625394:T:A	missense_variant	1-2						-0.7136161520653442		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23625396:G:T	missense_variant	1-2						0.9881368175503906		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23632683:C:T	stop_gained&splice_region_variant	1-2						3.8307511763379303		P	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23632737:T:C	missense_variant	1-2						-0.40038073842174043		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23632742:C:G	missense_variant	5+	0	False	False	False	False	-0.29240815271145304		B	B/LB	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23632758:A:G	missense_variant	1-2						0.7963147488395698		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23632800:C:G	splice_acceptor_variant	1-2						1.1263354145897604		LP	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23634297:C:A	missense_variant	1-2						-0.5285502883153393		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23634308:G:A	missense_variant	1-2						-0.7217982575277314		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23634383:G:C	missense_variant	1-2						-0.12222632224173864		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23634392:T:C	missense_variant	1-2						-0.34066706947318476		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23634435:A:G	missense_variant	3-4	0	False	False	False	False	-0.12366343769107511		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23635372:A:G	missense_variant	1-2						0.3268970887745314		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23635411:G:T	missense_variant	1-2						-0.40145352828224845		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23635414:A:G	missense_variant&splice_region_variant	1-2						-0.8527023321135573		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23637562:C:T	missense_variant	1-2						-0.30442707124346835		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23637631:C:T	missense_variant	3-4	1	False	True	False	False	2.3931230436750517		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23637655:C:T	missense_variant	1-2						-0.13167091039540474		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23637664:C:T	missense_variant	1-2						-0.6899285802499153		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23637697:C:T	missense_variant	1-2						-0.5598800459650324		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23640545:G:A	stop_gained	1-2						2.2513661039233335		P	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23640552:G:A	synonymous_variant	1-2						2.12663986342072		LP	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23640607:A:G	splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.6470458242667047		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23640965:TCGA:T	inframe_deletion	1-2						-0.4477811957918396		conflicting	VUS_PRI	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23640966:C:T	missense_variant	1-2						-0.5639078143481225		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23640969:C:G	missense_variant	1-2						-0.35560810352655947		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23640969:C:T	missense_variant	1-2						-0.267626197454662		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641001:C:G	missense_variant	1-2						-0.4680985155902961		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641093:C:A	missense_variant	1-2						-0.3416073627365243		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641133:C:T	missense_variant	1-2						0.45526017662384927		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641146:C:T	missense_variant	1-2						-0.30042498509076043		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641149:A:G	missense_variant	1-2						0.030643028609865303		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641150:T:G	missense_variant	1-2						-0.3379319039267999		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641186:C:G	missense_variant	5+	0	False	False	False	False	-0.3729167732667006		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641218:G:A	stop_gained	3-4	1	False	False	True	False	1.1218798760561988		P	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641272:GAGT:G	inframe_deletion	1-2						-0.4383577558253878		VUS	VUS_PRI	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641275:T:A	missense_variant	1-2						-0.10613447433411824		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641327:A:T	missense_variant	1-2						-0.2815598568357075		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641341:C:G	missense_variant	1-2						-0.5037988985976145		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641347:T:C	missense_variant	1-2						-0.3571354191986358		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641369:T:C	missense_variant	1-2						-0.5599200993499079		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641719:C:T	missense_variant	1-2						0.01952741323918921		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641727:A:C	missense_variant	1-2						-0.38555137320539884		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23641743:T:A	missense_variant	1-2						-0.1963047371420789		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646203:T:C	missense_variant	1-2						-0.3278235510789754		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646220:G:T	missense_variant	1-2						-0.2548264173567367		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646230:A:G	missense_variant	1-2						0.030508449236683256		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646270:T:C	missense_variant	1-2						-0.5887697514081041		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646279:G:A	missense_variant	1-2						-0.4513784703942868		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646287:C:T	missense_variant	1-2						-0.2314893927657391		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646323:T:C	missense_variant	1-2						-0.3476515787277916		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646327:C:T	missense_variant	1-2						-0.17638154265079825		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646375:C:A	missense_variant	5+	0	False	False	False	False	-0.18824615631864802		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646376:A:C	missense_variant	1-2						-0.00973879402171305		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646404:C:A	missense_variant	1-2						-0.3001947582344955		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646484:A:T	missense_variant	1-2						-0.2241939090309581		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646497:T:C	missense_variant	1-2						0.0765249820525608		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646516:A:C	missense_variant	1-2						-0.2057025429422103		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646617:G:T	missense_variant	3-4	1	False	False	True	False	-0.20036967506633366		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646654:G:C	missense_variant	1-2						-0.17743494667302648		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646813:C:G	missense_variant	1-2						-0.1780314216805939		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646825:G:T	missense_variant	1-2						0.1393479151622394		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23646899:G:T	missense_variant	1-2						-0.2489924015292966		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647023:T:C	missense_variant	1-2						-0.03422583139925889		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647034:A:T	missense_variant	1-2						-0.6909395276841754		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647038:C:T	missense_variant	1-2						-0.5992204805898451		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647053:C:T	missense_variant	1-2						-0.3062120102870645		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647103:T:C	missense_variant	1-2						0.0027065937268329074		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647136:C:G	missense_variant	1-2						-0.31429528001693274		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647149:G:T	missense_variant	1-2						-0.2839031560858235		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647211:T:C	missense_variant	5+	0	False	False	False	False	-0.3588274343893206		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647424:TTTC:T	inframe_deletion	1-2						-0.5013268036830926		VUS	VUS_PRI	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647552:C:G	missense_variant	1-2						0.17044376104425896		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647569:G:A	missense_variant	5+	0	False	False	False	False	0.07856450041042627		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647635:C:T	missense_variant	3-4	0	False	False	False	False	-0.14717861973799945		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647638:A:G	missense_variant	1-2						-0.6801859949127748		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23647657:T:C	splice_acceptor_variant	1-2						4.442302277972518		conflicting	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649188:G:A	missense_variant	3-4	0	False	False	False	False	-0.4267908189139335		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649195:G:C	missense_variant	1-2						0.017435024413287977		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649221:T:C	missense_variant	1-2						-0.4496534512144646		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649233:T:G	missense_variant	1-2						-0.38307623423362636		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649272:C:T	missense_variant&splice_region_variant	1-2						0.14701893943361397		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649273:G:A	missense_variant&splice_region_variant	1-2						0.5884472941475841		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649278:A:G	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.4432747093527163		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649399:G:A	missense_variant	1-2						-0.03287362912585865		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649402:C:T	missense_variant	1-2						-0.551220504154928		VUS	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23649420:C:A	stop_gained	1-2						2.3599908837059567		P	P/LP	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652415:C:T	intron_variant	1-2						-0.42599712103923865		LB	B/LB	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652424:C:G	splice_region_variant&intron_variant	1-2						-0.6927451342743675		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652426:G:T	splice_donor_5th_base_variant&intron_variant	1-2						0.026916461681039634			VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652439:TCTC:T	inframe_deletion	1-2						-0.4701989150931725		VUS	VUS_PRI	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652445:C:G	missense_variant	1-2						-0.23665387621159875		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652456:G:A	missense_variant	5+	1	False	False	True	False	-0.25674705726829145		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652466:G:A	missense_variant	3-4	0	False	False	False	False	-0.41613117127668126		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652468:G:A	missense_variant	5+	0	False	False	False	False	-0.39325011441910734		conflicting	VUS	False
+urn:mavedb:00001259-a-2	PALB2	37:16:23652477:A:G	start_lost	1-2						1.2337025180872896		P	P/LP	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893253:C:T	missense_variant	1-2						1.4765298699641487		conflicting	VUS	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893271:A:G	missense_variant	5+	1	False	False	False	True	-0.6500658270857557		B	B/LB	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893313:A:C	missense_variant	1-2						-0.20704869550298488		B	B/LB	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893317:C:G	stop_gained	1-2						3.243182602961299		P	P/LP	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893318:G:A	missense_variant	1-2						-0.44550507226320923		conflicting	VUS	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893321:C:G	missense_variant	5+	0	False	False	False	False	0.054829569108342635		conflicting	VUS	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893325:A:G	missense_variant	1-2						-0.6443314576733559		conflicting	VUS	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893369:G:C	missense_variant	3-4	1	False	True	False	False	0.05139069308325053		B	B/LB	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893375:A:G	missense_variant	1-2						0.4077594953789611		VUS	VUS	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893387:T:A	missense_variant	1-2						-0.44164157360202394		conflicting	VUS	False
+urn:mavedb:00001263-a-2	BRCA2	37:13:32893426:C:T	missense_variant	1-2						0.0010447625458458564		conflicting	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10183545:C:T	missense_variant	1-2						-0.06681808155845585		VUS	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10183562:G:C	missense_variant	1-2						-0.3865626815181458		conflicting	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10183772:C:T	missense_variant	5+	1	False	False	True	False	-0.3588724750300411		B	B/LB	False
+urn:mavedb:00000675-a-1	VHL	37:3:10183806:A:T	missense_variant	1-2						-0.409123271852311		conflicting	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10183823:T:C	missense_variant	3-4	3	True	True	True	False	0.649149384397807		P	P/LP	False
+urn:mavedb:00000675-a-1	VHL	37:3:10183873:T:C	splice_donor_variant	1-2						2.0704566146173495		LP	P/LP	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188193:G:A	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	1-2						-0.3316983523740872		B	B/LB	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188208:G:A	stop_gained	1-2						1.360689604257129		LP	P/LP	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188230:C:T	missense_variant	1-2						-0.43805811225085695		conflicting	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188233:G:A	missense_variant	1-2						-0.13590911734124866		VUS	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188242:C:G	missense_variant	1-2						-0.16257545291890213		conflicting	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188257:G:T	stop_gained	1-2						2.830486825558485		P	P/LP	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188264:T:C	missense_variant	1-2						3.7052193931737767		P	P/LP	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188273:C:G	missense_variant	1-2						0.09552274632774724		VUS	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188284:G:C	missense_variant	1-2						-0.4533509117006325		VUS	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188292:G:C	missense_variant	1-2						-0.3695274140320867		conflicting	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10188328:C:T	splice_region_variant&intron_variant	5+	0	False	False	False	False	-0.28647119600927473		B	B/LB	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191492:G:T	missense_variant	1-2						2.2641830247326866		P	P/LP	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191507:G:A	missense_variant	1-2						1.4504296803521017		P	P/LP	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191545:A:G	missense_variant	1-2						-0.5123672059812849		VUS	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191563:G:A	missense_variant	1-2						-0.3580404814923152		VUS	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191569:C:G	missense_variant	1-2						0.15172028120263756		VUS	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191579:A:C	missense_variant	1-2						-0.39332522412828647		conflicting	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191603:A:C	missense_variant	1-2						-0.281194410651213		VUS	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191605:C:T	missense_variant	5+	0	False	False	False	False	-0.003365101768179041		conflicting	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191606:G:A	missense_variant	1-2						-0.43761744127490054		conflicting	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191606:G:T	missense_variant	1-2						-0.5191181210527462		LP	VUS_PRI	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191621:G:A	missense_variant	1-2						-0.32791132226061986		conflicting	VUS	False
+urn:mavedb:00000675-a-1	VHL	37:3:10191636:G:A	missense_variant	1-2						-0.44823803615530095		conflicting	VUS	False

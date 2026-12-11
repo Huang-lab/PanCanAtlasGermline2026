@@ -1,0 +1,22 @@
+urn	gene	role	key_type	n_assay_variants	gnomad_matched	clinvar2_plp	clinvar2_blb	auc_all	auc_missense	flipped_orientation	abn_z_threshold	tp_abn	fp_abn	oddspath_pathogenic	ps3_code	ps3_points	oddspath_benign	bs3_code	bs3_points
+urn:mavedb:00000097-0-2	BRCA1	primary_sge	nt	3893	670	82	164	0.989069006543724	0.9829059829059829	False	1.5	50	1	99.9999999999998	PS3_Strong	4	0.016260162601626018	BS3_Strong	-4
+urn:mavedb:00001279-a-1	BRCA2	primary_sge	nt	6959	1225	100	258	0.9922093023255814	0.9936204146730463	False	1.5	82	2	105.77999999999989	PS3_Strong	4	0.013367875647668392	BS3_Strong	-4
+urn:mavedb:00001263-a-2	BRCA2	supplement_sge	nt	871	125	8	28	0.9732142857142857		False	1.5	6	1	20.99999999999999	PS3_Strong	4	0.16666666666666666	BS3_Moderate	-2
+urn:mavedb:00001259-a-2	PALB2	primary_sge	nt	12851	1923	75	321	0.9987538940809969		False	1.5	53	1	226.84000000000037	PS3_Strong	4	0.01775933609958506	BS3_Strong	-4
+urn:mavedb:00001278-a-1	PALB2	supplement_dms	pro	7100	447	25	5	1.0		False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00000673-0-1	RAD51C	primary_sge	nt	9188	948	58	182	1.0	1.0	False	1.5	15	0	47.06896551724138	PS3_Strong	4	0.023073022312373227	BS3_Strong	-4
+urn:mavedb:00001260-a-2	RAD51D	primary_sge	nt	5410	828	22	139	0.999345977763244		False	1.5	17	0	107.40909090909085	PS3_Strong	4	0.060751748251748255	BS3_Moderate	-2
+urn:mavedb:00001250-a-3	BARD1	primary_sge	nt	10899	1791	48	333	0.9991241241241241		False	1.5	36	0	249.7500000000005	PS3_Strong	4	0.027749999999999997	BS3_Strong	-4
+urn:mavedb:00001264-a-2	XRCC2	primary_sge	nt	3733	591	1	49			False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00000662-0-1	BAP1	primary_sge	nt	18108	1689	16	392	0.9990433673469388		False	1.5	10	0	244.99999999999991	PS3_Strong	4	0.08333333333333333	BS3_Moderate	-2
+urn:mavedb:00000675-a-1	VHL	primary_sge	nt	2268	460	17	117	0.9643036701860231	0.9285714285714286	False	1.5	8	0	55.05882352941173	PS3_Strong	4	0.07820855614973261	BS3_Moderate	-2
+urn:mavedb:00000050-a-1	MSH2	primary_dms	pro	16749	1370	15	44	0.943939393939394	0.943939393939394	False	1.5	13	0	38.133333333333354	PS3_Strong	4	0.08888888888888889	BS3_Moderate	-2
+urn:mavedb:00001218-a-1	MLH1	abundance_dms	pro	4839	15	1	1			False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00001218-a-2	MLH1	primary_interaction_dms	pro	4839	15	1	1			False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00000054-a-1	PTEN	primary_dms	pro	8012	224	32	6	0.9635416666666666	0.9416666666666667	False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00000102-0-1	PTEN	abundance_vampseq	pro	5477	163	18	5	0.9111111111111111	0.8769230769230769	False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00001203-a-1	CHEK2	primary_dms	nt	4885	904	36	130	0.9316239316239316	0.5	False	1.5	20	2	36.11111111111109	PS3_Strong	4	0.07445589919816724	BS3_Moderate	-2
+urn:mavedb:00000068-a-1	TP53	primary_dms_clinvar_free	pro	8258	468	63	63	0.926681783824641	0.9634113532418617	True	1.5	26	0	25.99999999999996	PS3_Strong	4	0.1276595744680851	BS3_Moderate	-2
+urn:mavedb:00001267-0-3	TSC2	primary_dms	pro	9496	705	3	26	0.9871794871794872	0.9871794871794872	False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00001246-a-1	STK11	primary_dms	pro	6651	377	2	2	1.0		False	2.0	0	0		indeterminate	0		indeterminate	0
+urn:mavedb:00001056-a-1	SMARCB1	primary_dms	pro	981	2	0	0			False	2.0	0	0		indeterminate	0		indeterminate	0

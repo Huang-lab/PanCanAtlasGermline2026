@@ -1,0 +1,59 @@
+{
+  "msk_patients": 17152,
+  "msk_total_germline_observations": 497003,
+  "msk_pathogenic_observations": 2421,
+  "msk_genes": 128,
+  "msk_cancers": 45,
+  "class_summary": {
+    "Primary AD LoF (MSK-IMPACT)": {
+      "n_carriers": 1480,
+      "any_loh_obs": 917,
+      "any_loh_exp": 654.3803326252148,
+      "any_loh_fold": 1.401325734105148,
+      "loss_wt_obs": 743,
+      "loss_wt_exp": 342.9837619200248,
+      "loss_wt_fold": 2.1662833127745826,
+      "loss_mut_obs": 174,
+      "loss_mut_exp": 311.39657070519,
+      "loss_mut_fold": 0.5587730128368429,
+      "wt_retention_share_of_loh": 0.8102508178844057
+    },
+    "Recessive AR negative control (MSK-IMPACT)": {
+      "n_carriers": 599,
+      "any_loh_obs": 194,
+      "any_loh_exp": 205.10050867308598,
+      "any_loh_fold": 0.9458777126156264,
+      "loss_wt_obs": 103,
+      "loss_wt_exp": 108.03333779537434,
+      "loss_wt_fold": 0.9534094021522508,
+      "loss_mut_obs": 91,
+      "loss_mut_exp": 97.06717087771167,
+      "loss_mut_fold": 0.9374951301984964,
+      "wt_retention_share_of_loh": 0.5309278350515464
+    }
+  },
+  "gene_loh_correlation_tcga_vs_msk": {
+    "n_shared_dominant_genes": 20,
+    "pearson_r_log2_any_loh": 0.3851859833118127,
+    "pearson_p_any_loh": 0.09351876298838113,
+    "spearman_rho_any_loh": 0.5428571428571428,
+    "spearman_p_any_loh": 0.013387205428015157,
+    "pearson_r_tcga_loh_vs_msk_loss_wt": 0.5665252681140599,
+    "pearson_p_loss_wt": 0.009205281270305645
+  },
+  "chek2_breast_vs_nonbreast_msk": {
+    "breast_n": 49,
+    "breast_any_loh": 37,
+    "breast_loss_wt": 30,
+    "nonbreast_n": 207,
+    "nonbreast_any_loh": 99,
+    "nonbreast_loss_wt": 66,
+    "p_any_loh_het": 0.0004485164795829198,
+    "p_loss_wt_het": 0.00024710679516910783
+  },
+  "age_correlation_tcga_vs_msk": {
+    "n_genes": 11,
+    "pearson_r": -0.43244525640822995,
+    "p": 0.18405271491517647
+  }
+}

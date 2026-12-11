@@ -1,0 +1,14 @@
+domain	group	n	metric	value	p
+MMR_MSI_replication	MMR Biallelic	80	MSI_rate	0.8	9.390923688328532e-15
+MMR_MSI_replication	MMR Heterozygous	32	MSI_rate	0.03125	
+Age_at_dx_replication	BRCA1	133	years_diff_vs_noncarriers	-4.086750958737928	0.0010219812321951777
+Age_at_dx_replication	BRCA2	243	years_diff_vs_noncarriers	-2.640605072996724	0.00018668985306496809
+Age_at_dx_replication	TP53	24	years_diff_vs_noncarriers	-7.255684909099517	0.0485259956254378
+Age_at_dx_replication	MSH2	34	years_diff_vs_noncarriers	-7.358247408165924	0.008308132101592322
+Age_at_dx_replication	MSH6	28	years_diff_vs_noncarriers	-1.7964933939441254	0.48829060301045163
+Age_at_dx_replication	PALB2	27	years_diff_vs_noncarriers	-5.513784628445934	0.037966025903913285
+Age_at_dx_replication	ATM	109	years_diff_vs_noncarriers	-3.2267506717219834	0.005427188202630444
+Age_at_dx_replication	CHEK2	236	years_diff_vs_noncarriers	-0.3054700243259558	0.730157540060944
+Age_at_dx_replication	VHL	12	years_diff_vs_noncarriers	3.189116161616162	0.28524972180845704
+Age_at_dx_replication	CDKN2A	16	years_diff_vs_noncarriers	-6.664321102548471	0.07258941915919057
+Age_at_dx_replication	BAP1	19	years_diff_vs_noncarriers	-6.767435465427157	0.03385260712201822

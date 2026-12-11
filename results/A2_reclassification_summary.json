@@ -1,0 +1,34 @@
+{
+  "n_variants_2018": 1393,
+  "n_mapped": 1389,
+  "n_plp_2018": 853,
+  "plp_2018_still_plp": 656,
+  "plp_2018_now_vus_pri": 35,
+  "plp_2018_now_vus": 134,
+  "plp_2018_now_benign": 28,
+  "plp_2018_clinvar_now_benign_or_lb": 31,
+  "plp_2018_clinvar_now_vus": 53,
+  "plp_2018_clinvar_now_conflicting": 92,
+  "plp_2018_not_in_clinvar": 85,
+  "plp_2018_gnomad_af_gt_0_1pct": 85,
+  "plp_2018_engine_plp": 560,
+  "vus_2018": 540,
+  "vus_2018_now_plp": 290,
+  "plp_2018_reasons_not_plp_now": {
+    "clinvar_vus_or_conflicting": 90,
+    "consequence_not_lof_on_mane_transcript": 43,
+    "insufficient_evidence": 36,
+    "clinvar_benign": 28
+  },
+  "vus_2018_now_plp_basis": {
+    "clinvar+engine": 164,
+    "engine": 62,
+    "engine_clinvar_1star": 33,
+    "clinvar": 31
+  },
+  "plp_2018_in_dominant_genes": 699,
+  "plp_2018_in_dominant_genes_still_plp": 530,
+  "plp_2018_in_recessive_genes": 137,
+  "unique_plp_variants_2018": 586,
+  "unique_plp_variants_2018_still_plp": 460
+}

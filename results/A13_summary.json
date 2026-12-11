@@ -1,0 +1,114 @@
+[
+  {
+    "group": "discovery_08",
+    "finding": "LOH at locus, dominant TSG P/LP carriers (observed/expected)",
+    "n": 359,
+    "estimate": 1.648019325693671,
+    "detail": "146 observed, 88.6 expected",
+    "p": 1.0932167731126464e-15
+  },
+  {
+    "group": "discovery_08",
+    "finding": "truncating TSG carriers in bottom expression quartile",
+    "n": 274,
+    "estimate": 0.5474452554744526,
+    "detail": "150 of 274",
+    "p": 9.266646645718117e-26
+  },
+  {
+    "group": "discovery_08",
+    "finding": "HRD score shift (SD), strong HR gene carriers",
+    "n": 109,
+    "estimate": 0.5903091342887743,
+    "detail": "se 0.099",
+    "p": 2.920428690221526e-09
+  },
+  {
+    "group": "discovery_08",
+    "finding": "mutation burden shift (SD), mismatch repair carriers",
+    "n": 20,
+    "estimate": 0.8516179289037276,
+    "detail": "se 0.217",
+    "p": 8.98234696633967e-05
+  },
+  {
+    "group": "discovery_08",
+    "finding": "likelihood ratio of two or more tumor evidence lines",
+    "n": 321,
+    "estimate": 5.8408529380169725,
+    "detail": "95% interval 4.3 to 8.0; 1195 benign-like",
+    "p": null
+  },
+  {
+    "group": "discovery_08",
+    "finding": "missense-matched likelihood ratio of two or more tumor evidence lines",
+    "n": 59,
+    "estimate": 5.238164815897136,
+    "detail": "95% interval 2.9 to 8.4; 1195 benign-like",
+    "p": null
+  },
+  {
+    "group": "discovery_08",
+    "finding": "within-gene likelihood ratio of two or more tumor evidence lines between missense variants",
+    "n": 33,
+    "estimate": 2.6855519649431443,
+    "detail": "95% interval 1.2 to 4.7; 335 shared benign-like in 15 genes",
+    "p": null
+  },
+  {
+    "group": "replication_09_10_other",
+    "finding": "LOH at locus, dominant TSG P/LP carriers (observed/expected)",
+    "n": 317,
+    "estimate": 1.5066717221752115,
+    "detail": "168 observed, 111.5 expected",
+    "p": 1.2081363516452546e-15
+  },
+  {
+    "group": "replication_09_10_other",
+    "finding": "truncating TSG carriers in bottom expression quartile",
+    "n": 232,
+    "estimate": 0.5905172413793104,
+    "detail": "137 of 232",
+    "p": 4.63274733713548e-28
+  },
+  {
+    "group": "replication_09_10_other",
+    "finding": "HRD score shift (SD), strong HR gene carriers",
+    "n": 140,
+    "estimate": 1.010064315457944,
+    "detail": "se 0.087",
+    "p": 1.028978909891512e-30
+  },
+  {
+    "group": "replication_09_10_other",
+    "finding": "mutation burden shift (SD), mismatch repair carriers",
+    "n": 28,
+    "estimate": 0.3498036060292427,
+    "detail": "se 0.189",
+    "p": 0.0641426695884796
+  },
+  {
+    "group": "replication_09_10_other",
+    "finding": "likelihood ratio of two or more tumor evidence lines",
+    "n": 287,
+    "estimate": 4.748475609756097,
+    "detail": "95% interval 3.6 to 6.5; 980 benign-like",
+    "p": null
+  },
+  {
+    "group": "replication_09_10_other",
+    "finding": "missense-matched likelihood ratio of two or more tumor evidence lines",
+    "n": 44,
+    "estimate": 3.1321022727272725,
+    "detail": "95% interval 1.3 to 5.4; 980 benign-like",
+    "p": null
+  },
+  {
+    "group": "replication_09_10_other",
+    "finding": "within-gene likelihood ratio of two or more tumor evidence lines between missense variants",
+    "n": 29,
+    "estimate": 4.507920990342009,
+    "detail": "95% interval 1.5 to 9.2; 292 shared benign-like in 14 genes",
+    "p": null
+  }
+]

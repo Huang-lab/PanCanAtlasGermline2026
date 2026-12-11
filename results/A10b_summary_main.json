@@ -1,0 +1,222 @@
+{
+  "calibration": [
+    {
+      "set": "all pathogenic variants",
+      "pathogenic_variants": 524,
+      "pathogenic_tumors": 681,
+      "benign_like_variants": 1317,
+      "benign_like_tumors": 2357,
+      "loh_rate_pathogenic": 0.4654919236417034,
+      "loh_rate_benign_like": 0.1917691981332202,
+      "baseline_pathogenic": 0.2952386408158179,
+      "baseline_benign_like": 0.18115897675945042,
+      "lr_crude": 2.4273550089015377,
+      "lr_crude_ci": [
+        2.123236726548759,
+        2.7686161732818784
+      ],
+      "fold_pathogenic": 1.5766632794251905,
+      "fold_benign_like": 1.0585685653759154,
+      "ratio_of_folds": 1.489429528700667,
+      "ratio_of_folds_ci": [
+        1.332295503023653,
+        1.6561535718067617
+      ],
+      "lr_mantel_haenszel": 1.6481519389245438,
+      "lr_mantel_haenszel_ci": [
+        1.4845002977684152,
+        1.8262974906362945
+      ],
+      "pi_excess_loh": 0.2415757910209029,
+      "pi_ci": [
+        0.1897170112832509,
+        0.2913625087598868
+      ]
+    },
+    {
+      "set": "missense pathogenic variants",
+      "pathogenic_variants": 82,
+      "pathogenic_tumors": 115,
+      "benign_like_variants": 1317,
+      "benign_like_tumors": 2357,
+      "loh_rate_pathogenic": 0.5217391304347826,
+      "loh_rate_benign_like": 0.1917691981332202,
+      "baseline_pathogenic": 0.32023847459248106,
+      "baseline_benign_like": 0.18115897675945042,
+      "lr_crude": 2.7206617929973067,
+      "lr_crude_ci": [
+        2.1853595098246057,
+        3.2702825478287103
+      ],
+      "fold_pathogenic": 1.6292206334629868,
+      "fold_benign_like": 1.0585685653759154,
+      "ratio_of_folds": 1.5390789852940923,
+      "ratio_of_folds_ci": [
+        1.257007446890113,
+        1.8597264616383922
+      ],
+      "lr_mantel_haenszel": 1.5484212753544688,
+      "lr_mantel_haenszel_ci": [
+        1.2701653889183309,
+        1.8657674374843125
+      ],
+      "pi_excess_loh": 0.296428450729837,
+      "pi_ci": [
+        0.17136948442279243,
+        0.4211198491533063
+      ]
+    },
+    {
+      "set": "missense pathogenic variants, one carrier",
+      "pathogenic_variants": 62,
+      "pathogenic_tumors": 62,
+      "benign_like_variants": 974,
+      "benign_like_tumors": 974,
+      "loh_rate_pathogenic": 0.45161290322580644,
+      "loh_rate_benign_like": 0.19096509240246407,
+      "baseline_pathogenic": 0.30371581414199295,
+      "baseline_benign_like": 0.1783778977208665,
+      "lr_crude": 2.3648976760319114,
+      "lr_crude_ci": [
+        1.6916748678695097,
+        3.159992584352985
+      ],
+      "fold_pathogenic": 1.4869588022659526,
+      "fold_benign_like": 1.0705647663887963,
+      "ratio_of_folds": 1.3889480103868226,
+      "ratio_of_folds_ci": [
+        1.0542473040315132,
+        1.8041443122036473
+      ],
+      "lr_mantel_haenszel": 1.3819270304523108,
+      "lr_mantel_haenszel_ci": [
+        1.0401720384280089,
+        1.8040874709298678
+      ],
+      "pi_excess_loh": 0.21240908825405103,
+      "pi_ci": [
+        0.0663463657317204,
+        0.36676643243706286
+      ]
+    },
+    {
+      "set": "all pathogenic variants, one carrier",
+      "pathogenic_variants": 440,
+      "pathogenic_tumors": 440,
+      "benign_like_variants": 974,
+      "benign_like_tumors": 974,
+      "loh_rate_pathogenic": 0.4431818181818182,
+      "loh_rate_benign_like": 0.19096509240246407,
+      "baseline_pathogenic": 0.2729317309502593,
+      "baseline_benign_like": 0.1783778977208665,
+      "lr_crude": 2.3207478005865103,
+      "lr_crude_ci": [
+        1.9737108730558346,
+        2.7704392031445124
+      ],
+      "fold_pathogenic": 1.6237826823535817,
+      "fold_benign_like": 1.0705647663887963,
+      "ratio_of_folds": 1.5167533374285116,
+      "ratio_of_folds_ci": [
+        1.3184717945871236,
+        1.7764776766285784
+      ],
+      "lr_mantel_haenszel": 1.6937472444012673,
+      "lr_mantel_haenszel_ci": [
+        1.469950150885262,
+        1.9817528953492822
+      ],
+      "pi_excess_loh": 0.23415969927290495,
+      "pi_ci": [
+        0.18098002375014957,
+        0.28845276508631074
+      ]
+    }
+  ],
+  "out_of_time": [
+    {
+      "set": "all SNVs",
+      "later_pathogenic_variants": 92,
+      "later_pathogenic_tumors": 118,
+      "later_pathogenic_loh": 43,
+      "later_pathogenic_expected": 29.425873910706134,
+      "fold_later_pathogenic": 1.461298995927361,
+      "later_benign_variants": 671,
+      "later_benign_tumors": 1762,
+      "later_benign_loh": 368,
+      "later_benign_expected": 348.79196371075693,
+      "fold_later_benign": 1.0550701801867537,
+      "ratio_of_folds": 1.385025397712124,
+      "fold_later_pathogenic_ci": [
+        1.131309945122054,
+        1.8292937533404636
+      ],
+      "fold_later_benign_ci": [
+        0.9680835342901914,
+        1.1450018272655917
+      ],
+      "ratio_of_folds_ci": [
+        1.0626159260533683,
+        1.7740823689648695
+      ],
+      "p_later_pathogenic": 0.0008682314813161098,
+      "p_later_benign": 0.1060354158883155
+    },
+    {
+      "set": "missense",
+      "later_pathogenic_variants": 23,
+      "later_pathogenic_tumors": 27,
+      "later_pathogenic_loh": 13,
+      "later_pathogenic_expected": 7.968906598233175,
+      "fold_later_pathogenic": 1.6313404906618298,
+      "later_benign_variants": 308,
+      "later_benign_tumors": 1032,
+      "later_benign_loh": 221,
+      "later_benign_expected": 210.23834220352109,
+      "fold_later_benign": 1.051187893148725,
+      "ratio_of_folds": 1.551901901928605,
+      "fold_later_pathogenic_ci": [
+        0.9935198469329525,
+        2.6193565348417196
+      ],
+      "fold_later_benign_ci": [
+        0.9429708062723471,
+        1.1607777175854375
+      ],
+      "ratio_of_folds_ci": [
+        0.9213640898347856,
+        2.5339550780219637
+      ],
+      "p_later_pathogenic": 0.010288335162008264,
+      "p_later_benign": 0.18690340823246165
+    },
+    {
+      "set": "missense, rare, one carrier",
+      "later_pathogenic_variants": 17,
+      "later_pathogenic_tumors": 17,
+      "later_pathogenic_loh": 7,
+      "later_pathogenic_expected": 4.8155214622452815,
+      "fold_later_pathogenic": 1.4536328110842196,
+      "later_benign_variants": 71,
+      "later_benign_tumors": 71,
+      "later_benign_loh": 18,
+      "later_benign_expected": 17.52443097955048,
+      "fold_later_benign": 1.0271374871460572,
+      "ratio_of_folds": 1.4152271037475195,
+      "fold_later_pathogenic_ci": [
+        0.6664633269265605,
+        2.6004942471297383
+      ],
+      "fold_later_benign_ci": [
+        0.7075463847989906,
+        1.3577147022680511
+      ],
+      "ratio_of_folds_ci": [
+        0.6086686796728363,
+        2.7558063145872334
+      ],
+      "p_later_pathogenic": 0.138898708255991,
+      "p_later_benign": 0.4966973475018644
+    }
+  ]
+}

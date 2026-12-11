@@ -1,0 +1,13 @@
+# Strict allowlist for Vercel deployments:
+# Never upload controlled-access data, analysis intermediates, Python environments, or manuscript drafts.
+# Only the audited, strictly de-identified static web portal assets are uploaded.
+*
+!vercel.json
+!portal/
+!portal/index.html
+!portal/styles.css
+!portal/app.js
+!portal/favicon.svg
+!portal/data/
+!portal/data/atlas_bundle.json
+!portal/data/exome_loh_atlas.json.gz

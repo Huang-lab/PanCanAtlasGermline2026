@@ -1,0 +1,379 @@
+gene	class_2018	moi_2018	tumor_types_2018	clingen_class	clingen_disease	clingen_moi	in_2018_panel	in_clingen_cancer	in_acmg_sf	in_extra	mechanism	moi_class	n_sources
+ABCB11	Not classified	autosomal recessive 	"Hepatocellular carcinoma
+Cholangiocarcinoma"				True	False	False	False	LoF	AR	1
+ACD							False	False	False	True	LoF	AD	1
+AIP							False	False	False	True	LoF	AD	1
+ALK	Oncogene	autosomal dominant	Neuroblastoma	Definitive	neuroblastoma, susceptibility to, 3	AD	True	True	False	True	GoF	AD	3
+APC	Tumor Suppressor Gene	autosomal dominant	"Colorectal cancer 
+Hepatoblastoma
+Desmoid tumor"	Definitive	classic or attenuated familial adenomatous polyposis; gastric adenocarcinoma and proximal polyposis of the stomach	AD	True	True	True	False	LoF	AD	3
+ATM	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Lymphoid hematological malignancy (leukemia, lymphoma) 
+Monoallelic mutations: 
+Breast cancer                    "	Definitive	ATM-related cancer predisposition; ataxia telangiectasia	AD/AR	True	True	False	False	LoF	AD	2
+ATR	Tumor Suppressor Gene	autosomal dominant	endometrial, gastric				True	False	False	False	LoF	AD	1
+AXIN2	Not classified	autosomal dominant	Colorectal cancer	Definitive	oligodontia-cancer predisposition syndrome	AD	True	True	False	False	LoF	AD	2
+BAP1	Tumor Suppressor Gene	autosomal dominant	"Melanoma (cutaneous, uveal)
+Mesothelioma
+Meningioma
+Lung cancer (adenocarcinoma)"	Definitive	BAP1-related tumor predisposition syndrome	AD	True	True	False	False	LoF	AD	2
+BARD1				Definitive	BARD1-related cancer predisposition	AD	False	True	False	False	LoF	AD	1
+BLM	Tumor Suppressor Gene	autosomal recessive 	"Lymphoma and ALL hematological malignancy
+Myeloid hematological malignancy
+Squamous cell carcinoma, scc
+gastic, colorectal cancers"	Definitive	Bloom syndrome	AR	True	True	False	True	LoF	AR	3
+BMPR1A	Tumor Suppressor Gene	autosomal dominant	Colorectal cancer, gastric cancer, hamartoma            	Definitive	juvenile polyposis syndrome	AD	True	True	True	False	LoF	AD	3
+BRAF	Oncogene	autosomal dominant					True	False	False	False	GoF	AD	1
+BRCA1	Tumor Suppressor Gene	autosomal dominant	"Breast cancer
+Ovarian cancer"	Definitive	BRCA1-related cancer predisposition; Fanconi anemia, complementation group S	AD/AR	True	True	True	False	LoF	AD	3
+BRCA2	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Myeloid hematological malignancy (
+Medulloblastoma
+Wilms tumor
+Monoallelic mutations:
+Breast cancer
+Ovarian cancer
+Prostate cancer
+Pancreas cancer"	Definitive	BRCA2-related cancer predisposition; Fanconi anemia complementation group D1	AD/AR	True	True	True	False	LoF	AD	3
+BRIP1	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Myeloid hematological malignancy 
+Squamous cell carcinoma (head and neck, esophagus, genital tract)
+Monoallelic mutations:
+Breast cancer
+Ovarian cancer            "	Definitive	Fanconi anemia complementation group J; familial ovarian cancer	AD/AR	True	True	False	False	LoF	AD	2
+BUB1B	Tumor Suppressor Gene	autosomal recessive 	"Wilms Tumor 
+Rhabdomyosarcoma
+Myeloid hematological malignancy"	Definitive	mosaic variegated aneuploidy syndrome 1	AR	True	True	False	True	LoF	AR	3
+CBL	Oncogene	autosomal dominant	JMML				True	False	False	False	GoF	AD	1
+CD27				Definitive	lymphoproliferative syndrome 2	AR	False	True	False	False	LoF	AR	1
+CDC73	Tumor Suppressor Gene	autosomal dominant	"Parathyroid cancer
+Ossifying fibroma (bone)"	Definitive	hyperparathyroidism 2 with jaw tumors	AD	True	True	False	False	LoF	AD	2
+CDH1	Tumor Suppressor Gene	autosomal dominant	"Breast cancer (lobular)
+Gastric cancer (diffuse)
+"	Definitive	CDH1-related diffuse gastric and lobular breast cancer syndrome	AD	True	True	False	False	LoF	AD	2
+CDK4	Oncogene	autosomal dominant	Melanoma 	Definitive	melanoma, cutaneous malignant, susceptibility to, 3	AD	True	True	False	True	GoF	AD	3
+CDKN1B	Not classified	"autosomal recessive 
+autosomal dominant "	"Thyroid cancer, 
+Pituitary adenoma"	Definitive	multiple endocrine neoplasia type 4	AD	True	True	False	True	LoF	AD	3
+CDKN1C	Not classified	autosomal dominant	embryonal tumors	Strong	Beckwith-Wiedemann syndrome due to CDKN1C mutation	AD	True	True	False	True	LoF	AD	3
+CDKN2A	Tumor Suppressor Gene	autosomal dominant	"Melanoma [p16 and p14ARF]
+Pancreas cancer [p16 ]
+Astrocytoma [p14ARF ]"	Definitive	melanoma-pancreatic cancer syndrome	AD	True	True	False	False	LoF	AD	2
+CEBPA	Oncogene	autosomal dominant	Myeloid hematological malignancy	Definitive	acute myeloid leukemia	AD	True	True	False	True	GoF	AD	3
+CEP57				Definitive	mosaic variegated aneuploidy syndrome 2	AR	False	True	False	False	LoF	AR	1
+CHEK2	Tumor Suppressor Gene	autosomal dominant	Breast cancer 	Definitive	CHEK2-related cancer predisposition	AD	True	True	False	False	LoF	AD	2
+COL7A1	Not classified	"autosomal recessive 
+autosomal dominant "	Squamous cell carcinmona (skin)	Definitive	recessive dystrophic epidermolysis bullosa	AR	True	True	False	False	LoF	AD	2
+CTNNA1				Definitive	CTNNA1-related diffuse gastric and lobular breast cancer syndrome	AD	False	True	False	False	LoF	AD	1
+CTR9	Not classified	autosomal dominant	Wilm's tumor				True	False	False	True	LoF	AD	2
+CYLD	Tumor Suppressor Gene	autosomal dominant	"Cylindroma
+spiroadenocarcinoma
+Basal cell carcinoma"	Definitive	Brooke-Spiegler syndrome	AD	True	True	False	False	LoF	AD	2
+DDB2	Tumor Suppressor Gene	autosomal dominant	"Basal cell carcinoma
+Squamous cell carcinoma
+Melanoma"	Definitive	xeroderma pigmentosum group E	AR	True	True	False	False	LoF	AD	2
+DDX41				Definitive	DDX41-related hematologic malignancy predisposition syndrome	AD	False	True	False	True	LoF	AD	2
+DICER1	Tumor Suppressor Gene	autosomal dominant	"Pleuropulmonary blastoma
+Cystic nephroma 
+Ovarian sex cord tumor"	Definitive	DICER1-related tumor predisposition	AD	True	True	False	True	LoF	AD	3
+DIS3L2	Not classified	autosomal recessive 	Wilms tumor	Definitive	Perlman syndrome	AR	True	True	False	True	LoF	AR	3
+DKC1	Not classified	X-linked recessive	"acute myeloid leukemia
+Squamous cell carcinoma (head + neck, anorectal)"	Definitive	dyskeratosis congenita, X-linked	XL	True	True	False	False	LoF	XL	2
+DNAJC21				Definitive	bone marrow failure syndrome 3	AR	False	True	False	False	LoF	AR	1
+DOCK8	Not classified	autosomal recessive 	"Squamous cell carcinoma
+Lymphoma"				True	False	False	False	LoF	AR	1
+DROSHA	Not classified	autosomal dominant					True	False	False	True	LoF	AD	2
+EFL1				Definitive	Shwachman-Diamond syndrome 2	AR	False	True	False	False	LoF	AR	1
+EGFR	Oncogene	autosomal dominant	Non-small cell lung cancer 	Definitive	non-small cell lung carcinoma	AD	True	True	False	True	GoF	AD	3
+EGLN1				Definitive	EGLN1-related erythrocytosis and pheochromocytoma/paraganglioma predisposition	AD	False	True	False	False	LoF	AD	1
+ELANE	Not classified	autosomal dominant	Leukemia 	Definitive	neutropenia	AD	True	True	False	False	LoF	AD	2
+EPCAM	Not classified	autosomal dominant	Hereditary Nonpolyposis Colorectal Cancer	Definitive	Lynch syndrome	AD	True	True	False	False	LoF	AD	2
+ERCC1	Tumor Suppressor Gene	autosomal recessive					True	False	False	False	LoF	AR	1
+ERCC2	Tumor Suppressor Gene	autosomal recessive 	"Basal cell carcinoma
+Squamous cell carcinoma
+Melanoma"	Definitive	xeroderma pigmentosum group D	AR	True	True	False	False	LoF	AR	2
+ERCC3	Tumor Suppressor Gene	autosomal recessive 	"Basal cell carcinoma
+Squamous cell carcinoma
+Melanoma"	Definitive	xeroderma pigmentosum group B	AR	True	True	False	False	LoF	AR	2
+ERCC4	Tumor Suppressor Gene	autosomal recessive 	"Basal cell carcinoma
+Squamous cell carcinoma
+Melanoma"	Definitive	xeroderma pigmentosum group F	AR	True	True	False	False	LoF	AR	2
+ERCC5	Tumor Suppressor Gene	autosomal recessive 	"Basal cell carcinoma
+Squamous cell carcinoma
+Melanoma"	Definitive	xeroderma pigmentosum group G	AR	True	True	False	False	LoF	AR	2
+ETV6	Oncogene	autosomal dominant	pediatric ALL				True	False	False	True	GoF	AD	2
+EXO1							False	False	False	True	LoF	AD	1
+EXT1	Tumor Suppressor Gene	autosomal dominant	Chondrosarcoma	Definitive	exostoses, multiple, type 1	AD	True	True	False	False	LoF	AD	2
+EXT2	Tumor Suppressor Gene	autosomal dominant	Chondrosarcoma	Definitive	exostoses, multiple, type 2	AD	True	True	False	False	LoF	AD	2
+FAH	Not classified	autosomal recessive 	Hepatocellular carcinoma				True	False	False	False	LoF	AR	1
+FAN1							False	False	False	True	LoF	AR	1
+FANCA	Tumor Suppressor Gene	autosomal recessive 	"Myeloid hematological malignancy
+Squamous cell carcinoma (head and neck, esophagus, genital tract) "	Definitive	Fanconi anemia complementation group A	AR	True	True	False	False	LoF	AR	2
+FANCB				Definitive	Fanconi anemia complementation group B	XL	False	True	False	False	LoF	XL	1
+FANCC	Tumor Suppressor Gene	autosomal recessive 	"Myeloid hematological malignancy
+Squamous cell carcinoma (head and neck, esophagus, genital tract) "	Definitive	Fanconi anemia complementation group C	AR	True	True	False	False	LoF	AR	2
+FANCD2	Tumor Suppressor Gene	autosomal recessive	AML, leukaemia	Definitive	Fanconi anemia complementation group D2	AR	True	True	False	False	LoF	AR	2
+FANCE	Tumor Suppressor Gene	autosomal recessive	AML, leukaemia	Definitive	Fanconi anemia complementation group E	AR	True	True	False	False	LoF	AR	2
+FANCF	Tumor Suppressor Gene	autosomal recessive	AML, leukaemia	Definitive	Fanconi anemia complementation group F	AR	True	True	False	False	LoF	AR	2
+FANCG	Tumor Suppressor Gene	autosomal recessive 	"Myeloid hematological malignancy
+Squamous cell carcinoma (head and neck, esophagus, genital tract) "	Definitive	Fanconi anemia complementation group G	AR	True	True	False	False	LoF	AR	2
+FANCI	Tumor Suppressor Gene	autosomal recessive		Definitive	Fanconi anemia complementation group I	AR	True	True	False	False	LoF	AR	2
+FANCL	Tumor Suppressor Gene	autosomal recessive		Definitive	Fanconi anemia complementation group L	AR	True	True	False	False	LoF	AR	2
+FANCM	Tumor Suppressor Gene	autosomal dominant	triple negative breast cancer	Definitive	FANCM Fanconi-like genomic instability disorder	AR	True	True	False	False	LoF	AD	2
+FAS				Definitive	FAS-related autoimmune lymphoproliferative immune disorder	SD	False	True	False	False	LoF	AD	1
+FH	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Renal cell cancer
+Leiomyosarcoma (uterus)
+"	Definitive	hereditary leiomyomatosis and renal cell cancer	AD	True	True	False	False	LoF	AD	2
+FLCN	Not classified	autosomal dominant	"Renal cell cancer
+Oncocytoma
+"	Definitive	obsolete Birt-Hogg-Dube syndrome	AD	True	True	False	True	LoF	AD	3
+GATA2	Oncogene	autosomal dominant	Myeloid hematological malignancy 	Definitive	GATA2 deficiency with susceptibility to MDS/AML	AD	True	True	False	True	GoF	AD	3
+GBA	Not classified	autosomal recessive 	"Myeloma
+Lymphoma
+Hepatocellular carcinoma"				True	False	False	False	LoF	AR	1
+GJB2	Not classified	autosomal dominant	Squamous cell carcinoma				True	False	False	False	LoF	AD	1
+GPC3	Not classified	X-linked recessive	"Wilms tumor
+Hepatoblastoma, hepatocellular carcinoma
+Neuroblastoma
+Gonadoblastoma
+"				True	False	False	True	LoF	XL	2
+GPR161				Strong	GPR161-related medulloblastoma predisposition	AD	False	True	False	False	LoF	AD	1
+GREM1				Definitive	hereditary mixed polyposis syndrome	AD	False	True	False	False	LoF	AD	1
+HAVCR2				Moderate	HAVCR2-related cancer predisposition	AR	False	True	False	False	LoF	AR	1
+HFE	Not classified	autosomal recessive 	"Hepatocellular carcinoma
+Cholangiocarcinoma"				True	False	False	False	LoF	AR	1
+HMBS	Not classified	autosomal dominant	hepatocellular carcinoma				True	False	False	False	LoF	AD	1
+HNF1A	Tumor Suppressor Gene	autosomal recessive	hepatic adenoma, hepatocellular carcinoma				True	False	False	False	LoF	AR	1
+HOXB13							False	False	False	True	LoF	AD	1
+HRAS	Oncogene	autosomal dominant	"Rhabdomyosarcoma
+Neuroblastoma
+Transitional cell carcinoma (bladder)"				True	False	False	False	GoF	AD	1
+ITK	Oncogene	autosomal recessive 	Hodgkins lymphoma	Definitive	lymphoproliferative syndrome 1	AR	True	True	False	False	GoF	AR	2
+JMJD1C	Not classified	autosomal dominant	intracranial germ cell tumors				True	False	False	False	LoF	AD	1
+KIT	Oncogene	autosomal dominant	Gastro-Intestinal Stromal Tumor          	Definitive	gastrointestinal stromal tumor	AD	True	True	False	True	GoF	AD	3
+KRAS	Oncogene	autosomal dominant					True	False	False	False	GoF	AD	1
+LMO1	Oncogene	autosomal dominant	neuroblastoma				True	False	False	False	GoF	AD	1
+LZTR1				Definitive	LZTR1-related schwannomatosis	AD	False	True	False	True	LoF	AD	2
+MAP2K1	Oncogene	autosomal dominant					True	False	False	False	GoF	AD	1
+MAP2K2	Oncogene	autosomal dominant					True	False	False	False	GoF	AD	1
+MAX	Tumor Suppressor Gene	autosomal dominant	"Paraganglioma
+Pheochromocytoma"	Definitive	hereditary pheochromocytoma-paraganglioma	AD	True	True	True	False	LoF	AD	3
+MBD4				Moderate	tumor predisposition syndrome 2; uveal melanoma	AD/AR	False	True	False	True	LoF	AR	2
+MDM4				Moderate	bone marrow failure syndrome 6	AD	False	True	False	False	LoF	AD	1
+MEN1	Tumor Suppressor Gene	autosomal dominant	"Parathyroid, pituitary adenoma 
+Neuroendocrine tumor
+Carcinoid tumor
+Adrenocortical carcinoma"	Definitive	multiple endocrine neoplasia type 1	AD	True	True	True	False	LoF	AD	3
+MET	Oncogene	autosomal dominant	Renal cell cancer (papillary carcinoma)	Definitive	papillary renal cell carcinoma	AD	True	True	False	False	GoF	AD	2
+MITF	Oncogene	autosomal dominant	familial melanoma				True	False	False	True	GoF	AD	2
+MLH1	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Brain tumors
+Hematological malignancy
+Embryonal tumors
+Monoallelic mutations:
+Colorectal cancer
+Endometrial cancer
+Ovarian cancer
+"	Definitive	Lynch syndrome; mismatch repair cancer syndrome 1	AD/AR	True	True	True	False	LoF	AD	3
+MLH3							False	False	False	True	LoF	AR	1
+MPL	Oncogene	autosomal dominant	MPN				True	False	False	False	GoF	AD	1
+MRE11							False	False	False	True	LoF	AD	1
+MSH2	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Brain tumors
+Hematological malignancy
+Embryonal tumors
+Monoallelic mutations:
+Colorectal cancer
+Endometrial cancer
+Ovarian cancer
+Sebaceous adenoma, carcinoma, epithelioma
+"	Definitive	Lynch syndrome; mismatch repair cancer syndrome 1	AD/AR	True	True	True	False	LoF	AD	3
+MSH3				Definitive	familial adenomatous polyposis 4	AR	False	True	False	True	LoF	AR	2
+MSH6	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Brain tumors
+Hematological malignancy
+Embryonal tumors
+Monoallelic mutations:
+Colorectal cancer
+Endometrial cancer
+Ovarian cancer
+"	Definitive	Lynch syndrome; mismatch repair cancer syndrome 1	AD/AR	True	True	True	False	LoF	AD	3
+MTAP	Not classified	autosomal dominant	malignant fibrous histiocytoma (sarcoma)	Moderate	diaphyseal medullary stenosis-bone malignancy syndrome	AD	True	True	False	False	LoF	AD	2
+MUTYH	Tumor Suppressor Gene	autosomal recessive 	Colorectal cancer	Definitive	familial adenomatous polyposis 2	AR	True	True	True	False	LoF	AR	3
+NBN	Tumor Suppressor Gene	autosomal recessive 	"Lymphoma  
+Medulloblastoma
+Glioma
+Rhabdomyosarcoma"	Definitive	Nijmegen breakage syndrome	AR	True	True	False	True	LoF	AR	3
+NF1	Tumor Suppressor Gene	autosomal dominant	"Glioma
+Malignant peripheral nerve sheath tumor
+"				True	False	False	False	LoF	AD	1
+NF2	Tumor Suppressor Gene	autosomal dominant	"Vestibular schwannoma
+Meningioma
+Ependymoma
+"				True	False	True	False	LoF	AD	2
+NHP2	Not classified	autosomal recessive					True	False	False	False	LoF	AR	1
+NOP10	Not classified	autosomal recessive					True	False	False	False	LoF	AR	1
+NRAS	Oncogene	autosomal dominant					True	False	False	False	GoF	AD	1
+NTHL1	Not classified	autosomal recessive	colon adenocarcinoma, bladder carcinoma, meningioma, basal cell carcinoma, colorectal adenomas, head and neck squamous cell carcinoma-based on one woman case report	Definitive	NTHL1-deficiency tumor predisposition syndrome	AR	True	True	False	True	LoF	AR	3
+PALB2	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Myeloid hematological malignancy  
+Medulloblastoma
+Neuroblastoma
+Wilms tumor
+Monoallelic mutations:
+Breast cancer
+Pancreas cancer  "	Definitive	Fanconi anemia complementation group N; PALB2-related cancer predisposition	AD/AR	True	True	True	False	LoF	AD	3
+PAX5	Oncogene	autosomal dominant	B-ALL	Definitive	leukemia, acute lymphoblastic, susceptibility to, 3	AD	True	True	False	False	GoF	AD	2
+PDGFRA	Oncogene	autosomal dominant	Gastro-Intestinal Stromal Tumor         	Definitive	gastrointestinal stromal tumor	AD	True	True	False	True	GoF	AD	3
+PHOX2B	Tumor Suppressor Gene	autosomal dominant	Neuroblastoma	Definitive	Haddad syndrome; central hypoventilation syndrome, congenital, 1, with or without Hirschsprung disease	AD	True	True	False	True	LoF	AD	3
+PMS1	Tumor Suppressor Gene	autosomal recessive	hereditary non-polyposis colorectal cancer				True	False	False	True	LoF	AR	2
+PMS2	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Biallelic mutations:
+Brain tumors 
+Hematological malignancy
+Supratentorial primitive neuroectodermal tumors
+Monoallelic mutations:
+Colorectal cancer
+Endometrial cancer
+Ovarian cancer
+"	Definitive	Lynch syndrome; mismatch repair cancer syndrome 1	AD/AR	True	True	True	False	LoF	AD	3
+POLD1	Tumor Suppressor Gene	autosomal dominant	"Colorectal cancer
+Endometrial cancer"	Definitive	obsolete POLD1-related polyposis and colorectal cancer syndrome	AD	True	True	False	False	LoF	AD	2
+POLE	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	Colorectal cancer 	Definitive	POLE-related polyposis and colorectal cancer syndrome	AD	True	True	False	False	LoF	AD	2
+POLH	Tumor Suppressor Gene	autosomal recessive 	Squamous cell cancer (skin)	Definitive	xeroderma pigmentosum variant type	AR	True	True	False	False	LoF	AR	2
+POT1	Not classified	autosomal dominant	melanoma	Definitive	tumor predisposition syndrome 3	AD	True	True	False	True	LoF	AD	3
+PRDM9	Not classified	autosomal dominant	childhood leukemia (B-ALL)				True	False	False	False	LoF	AD	1
+PRF1	Tumor Suppressor Gene	autosomal recessive	various leukaemia, lymphoma				True	False	False	False	LoF	AR	1
+PRKAR1A	Not classified	autosomal dominant	"Myxoma (cardiac/cutaneous/breast)
+Thyroid cancer
+Sex cord-stromal tumor
+"	Definitive	Carney complex, type 1	AD	True	True	False	True	LoF	AD	3
+PRSS1	Not classified	autosomal dominant	Pancreatic cancer	Definitive	hereditary chronic pancreatitis	AD	True	True	False	False	LoF	AD	2
+PTCH1	Tumor Suppressor Gene	autosomal dominant	"Basal cell carcinoma
+Medulloblastoma                                         "	Definitive	nevoid basal cell carcinoma syndrome	AD	True	True	False	False	LoF	AD	2
+PTCH2							False	False	False	True	LoF	AD	1
+PTEN	Tumor Suppressor Gene	autosomal dominant	"Breast cancer
+Thyroid cancer
+Endometrial cancer
+"	Definitive	PTEN hamartoma tumor syndrome	AD	True	True	True	False	LoF	AD	3
+PTPN11	Oncogene	autosomal dominant	"JMML
+neuroblastoma "				True	False	False	False	GoF	AD	1
+RAD51B							False	False	False	True	LoF	AD	1
+RAD51C	Tumor Suppressor Gene	"autosomal recessive 
+autosomal dominant "	"Monoallelic mutations:     
+Ovarian cancer                      "	Definitive	RAD51C-related cancer predisposition	AD	True	True	False	False	LoF	AD	2
+RAD51D	Tumor Suppressor Gene	autosomal dominant	Ovarian cancer   	Definitive	RAD51D-related cancer predisposition	AD	True	True	False	False	LoF	AD	2
+RAF1	Oncogene	autosomal dominant					True	False	False	False	GoF	AD	1
+RB1	Tumor Suppressor Gene	autosomal dominant	"Retinoblastoma
+Pinealoma
+Sarcoma
+Melanoma"	Definitive	retinoblastoma	AD	True	True	True	False	LoF	AD	3
+RECQL	Not classified	autosomal dominant	breast cancer				True	False	False	True	LoF	AD	2
+RECQL4	Tumor Suppressor Gene	autosomal recessive 	"Osteosarcoma
+Basal cell carcinoma
+Squamous cell carcinoma"	Definitive	Rothmund-Thomson syndrome	AR	True	True	False	True	LoF	AR	3
+RET	Oncogene	autosomal dominant	"Medullary thyroid cancer
+Pheochromocytoma"	Definitive	multiple endocrine neoplasia type 2A; multiple endocrine neoplasia type 2B	AD	True	True	True	False	GoF	AD	3
+RHBDF2	Not classified	autosomal dominant	Esophageal cancer	Definitive	palmoplantar keratoderma-esophageal carcinoma syndrome	AD	True	True	False	False	LoF	AD	2
+RMRP	Not classified	autosomal recessive 	"Non-hodgkin lymphoma
+Squamous carcinoma (bcc)
+Leukemia"				True	False	False	False	LoF	AR	1
+RNF43				Definitive	sessile serrated polyposis cancer syndrome	AD	False	True	False	False	LoF	AD	1
+RUNX1	Oncogene	autosomal dominant	Myeloid hematological malignancy (leukemia)	Definitive	hereditary thrombocytopenia and hematologic cancer predisposition syndrome	AD	True	True	False	True	GoF	AD	3
+SAMD9				Definitive	SAMD9-related spectrum and myeloid neoplasm risk	AD	False	True	False	True	LoF	AD	2
+SAMD9L				Definitive	SAMD9L-related spectrum and myeloid neoplasm risk	AD	False	True	False	True	LoF	AD	2
+SBDS	Tumor Suppressor Gene	autosomal recessive 	Myeloid hematological malignancy 	Definitive	Shwachman-Diamond syndrome	AR	True	True	False	False	LoF	AR	2
+SDHA	Not classified	"autosomal recessive 
+autosomal dominant "	"Paraganglioma
+Pheochromocytoma
+Gastrointestinal stromal tumor (GIST)"	Definitive	hereditary pheochromocytoma-paraganglioma	AD	True	True	False	False	LoF	AD	2
+SDHAF2	Tumor Suppressor Gene	autosomal dominant	"Paraganglioma
+Pheochromocytoma"	Definitive	hereditary pheochromocytoma-paraganglioma	AD	True	True	True	False	LoF	AD	3
+SDHB	Tumor Suppressor Gene	autosomal dominant	"Paraganglioma
+Pheochromocytoma
+Renal cell cancer
+"	Definitive	hereditary pheochromocytoma-paraganglioma	AD	True	True	True	False	LoF	AD	3
+SDHC	Tumor Suppressor Gene	autosomal dominant	"Paraganglioma
+Pheochromocytoma
+Gastrointestinal stromal tumor (GIST)"	Definitive	hereditary pheochromocytoma-paraganglioma	AD	True	True	True	False	LoF	AD	3
+SDHD	Tumor Suppressor Gene	autosomal dominant	"Paraganglioma
+Pheochromocytoma
+Gastrointestinal stromal tumor (GIST)"	Definitive	hereditary pheochromocytoma-paraganglioma	AD	True	True	True	False	LoF	AD	3
+SERPINA1	Not classified	autosomal recessive 	Hepatocellular carcinoma				True	False	False	False	LoF	AR	1
+SETBP1	Oncogene	autosomal dominant	neuroepithelial tumours				True	False	False	False	GoF	AD	1
+SH2B3	Not classified	autosomal recessive		Definitive	SH2B3-related immune system disorder	SD	True	True	False	False	LoF	AR	2
+SH2D1A	Not classified	X-linked recessive	Lymphoma				True	False	False	False	LoF	XL	1
+SHOC2	Not classified	autosomal dominant					True	False	False	False	LoF	AD	1
+SLC25A13	Not classified	autosomal recessive 	Hepatocellular carcinoma				True	False	False	False	LoF	AR	1
+SLX4				Definitive	Fanconi anemia complementation group P	AR	False	True	False	False	LoF	AR	1
+SMAD4	Tumor Suppressor Gene	autosomal dominant	Colorectal cancer				True	False	True	False	LoF	AD	2
+SMARCA4	Tumor Suppressor Gene	autosomal dominant	Rhabdoid tumor	Definitive	rhabdoid tumor predisposition syndrome 2	AD	True	True	False	True	LoF	AD	3
+SMARCB1	Tumor Suppressor Gene	autosomal dominant	"Rhabdoid tumor (renal, extra-renal)
+Central primitive neuroectodermal tumor"	Definitive	rhabdoid tumor predisposition syndrome 1	AD	True	True	False	True	LoF	AD	3
+SMARCE1	Not classified	autosomal dominant	Mengingioma	Definitive	familial meningioma	AD	True	True	False	True	LoF	AD	3
+SOS1	Not classified	autosomal dominant	Rhabdomyosarcoma				True	False	False	False	LoF	AD	1
+SPRED1							False	False	False	True	LoF	AD	1
+SPRTN	Not classified	autosomal recessive	hepatocellular carcinoma				True	False	False	False	LoF	AR	1
+SRY	Not classified	Y-linked	Gonadoblastoma				True	False	False	False	LoF	Y	1
+STAT3	Oncogene	autosomal dominant	Lymphoma				True	False	False	False	GoF	AD	1
+STK11	Tumor Suppressor Gene	autosomal dominant	"Colorectal cancer
+Gastric cancer
+Breast cancer
+Sex cord-stromal tumor"	Definitive	Peutz-Jeghers syndrome	AD	True	True	True	False	LoF	AD	3
+SUFU	Tumor Suppressor Gene	autosomal dominant	"Medulloblastoma, meningioma
+"	Definitive	medulloblastoma	AD	True	True	False	False	LoF	AD	2
+TERF2IP							False	False	False	True	LoF	AD	1
+TERT	Oncogene	"autosomal recessive 
+autosomal dominant "	"acute myeloid leukemia 
+Squamous cell carcinoma (head + neck, anorectal) 
+Melanoma "	Definitive	dyskeratosis congenita, autosomal dominant 2	SD	True	True	False	False	GoF	AD	2
+TGFBR1	Not classified	autosomal dominant	Squamous cell carcinoma (skin)	Definitive	multiple self-healing squamous epithelioma	AD	True	True	False	False	LoF	AD	2
+TMEM127	Not classified	autosomal dominant	"Pheochromocytoma
+"	Definitive	hereditary pheochromocytoma-paraganglioma	AD	True	True	True	False	LoF	AD	3
+TNFRSF6	Not classified	autosomal dominant	Lymphoma 				True	False	False	False	LoF	AD	1
+TP53	Tumor Suppressor Gene	autosomal dominant	"Breast cancer
+Sarcoma
+Adrenocortical carcinoma
+Astrocytoma
+
+ "	Definitive	Li-Fraumeni syndrome	AD	True	True	True	False	LoF	AD	3
+TRIM37	Not classified	autosomal recessive 	Wilms tumor 				True	False	False	False	LoF	AR	1
+TRIP13							False	False	False	True	LoF	AR	1
+TSC1	Tumor Suppressor Gene	autosomal dominant	"Renal cell cancer, angiomyolipoma
+Subependymal giant cell astrocytoma
+Rhabdomyoma (cardiac)
+"				True	False	True	False	LoF	AD	2
+TSC2	Tumor Suppressor Gene	autosomal dominant	"Renal cell cancer, angiomyolipoma
+Subependymal giant cell astrocytoma
+Rhabdomyoma (cardiac)
+"				True	False	True	False	LoF	AD	2
+TSHR	Oncogene	autosomal dominant	thyroid adenoma				True	False	False	False	GoF	AD	1
+UBE2T							False	False	False	True	LoF	AR	1
+UROD	Not classified	"autosomal recessive 
+autosomal dominant "	hepatocellular carcinoma				True	False	False	False	LoF	AD	1
+VHL	Tumor Suppressor Gene	autosomal dominant	"Renal cell cancer
+Pheochromocytoma
+Neuroendocrine tumor (pancreas)
+Hemangioblastoma (central nervous system, retina)"	Definitive	von Hippel-Lindau disease	AD	True	True	True	False	LoF	AD	3
+WAS	Not classified	X-linked recessive	Lymphoma	Definitive	Wiskott-Aldrich syndrome	XL	True	True	False	False	LoF	XL	2
+WRN	Tumor Suppressor Gene	autosomal recessive 	"Sarcoma
+Melanoma
+Thyroid cancer"	Definitive	Werner syndrome	AR	True	True	False	True	LoF	AR	3
+WT1	Tumor Suppressor Gene	autosomal dominant	"Wilms tumor
+Gonadoblastoma"	Definitive	Denys-Drash syndrome; Wilms tumor 1	AD	True	True	True	False	LoF	AD	3
+XPA	Tumor Suppressor Gene	autosomal recessive 	"Basal cell carcinoma
+Squamous cell carcinoma
+Melanoma"	Definitive	xeroderma pigmentosum group A	AR	True	True	False	True	LoF	AR	3
+XPC	Tumor Suppressor Gene	autosomal recessive 	"Basal cell carcinoma
+Squamous cell carcinoma
+Melanoma"	Definitive	xeroderma pigmentosum group C	AR	True	True	False	True	LoF	AR	3
+XRCC2							False	False	False	True	LoF	AD	1

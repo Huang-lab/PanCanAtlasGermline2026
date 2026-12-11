@@ -1,0 +1,102 @@
+{
+  "assays": {
+    "urn:mavedb:00000050-a-1": {
+      "gene": "MSH2",
+      "score_column": "score",
+      "clinvar_calibrated": false
+    },
+    "urn:mavedb:00001236-0-1": {
+      "gene": "TP53",
+      "score_column": "score",
+      "clinvar_calibrated": true
+    },
+    "urn:mavedb:00000054-a-1": {
+      "gene": "PTEN",
+      "score_column": "score",
+      "clinvar_calibrated": false
+    },
+    "urn:mavedb:00001203-a-1": {
+      "gene": "CHEK2",
+      "score_column": "RCS_this_SNV",
+      "clinvar_calibrated": false
+    },
+    "urn:mavedb:00000673-0-1": {
+      "gene": "RAD51C",
+      "score_column": "score",
+      "clinvar_calibrated": false
+    },
+    "urn:mavedb:00000097-0-2": {
+      "gene": "BRCA1",
+      "score_column": "score",
+      "clinvar_calibrated": false
+    },
+    "urn:mavedb:00001259-a-2": {
+      "gene": "PALB2",
+      "score_column": "score",
+      "clinvar_calibrated": false
+    },
+    "urn:mavedb:00001263-a-2": {
+      "gene": "BRCA2",
+      "score_column": "score",
+      "clinvar_calibrated": false
+    },
+    "urn:mavedb:00000675-a-1": {
+      "gene": "VHL",
+      "score_column": "score",
+      "clinvar_calibrated": false
+    }
+  },
+  "matched_variants": 520,
+  "matched_snvs": 509,
+  "missense": {
+    "per_gene": {
+      "BRCA1": 38,
+      "BRCA2": 10,
+      "CHEK2": 79,
+      "MSH2": 107,
+      "PALB2": 95,
+      "PTEN": 11,
+      "RAD51C": 33,
+      "TP53": 53,
+      "VHL": 24
+    }
+  },
+  "missense (excluding ClinVar-trained TP53)": {
+    "per_gene": {
+      "BRCA1": 38,
+      "BRCA2": 10,
+      "CHEK2": 79,
+      "MSH2": 107,
+      "PALB2": 95,
+      "PTEN": 11,
+      "RAD51C": 33,
+      "VHL": 24
+    }
+  },
+  "all matched SNVs": {
+    "per_gene": {
+      "BRCA1": 62,
+      "BRCA2": 11,
+      "CHEK2": 82,
+      "MSH2": 107,
+      "PALB2": 113,
+      "PTEN": 11,
+      "RAD51C": 40,
+      "TP53": 54,
+      "VHL": 29
+    }
+  },
+  "all matched variants (lof-adjusted)": {
+    "per_gene": {
+      "BRCA1": 62,
+      "BRCA2": 11,
+      "CHEK2": 82,
+      "MSH2": 107,
+      "PALB2": 117,
+      "PTEN": 11,
+      "RAD51C": 47,
+      "TP53": 54,
+      "VHL": 29
+    }
+  }
+}

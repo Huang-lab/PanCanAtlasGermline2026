@@ -1,0 +1,130 @@
+{
+  "min_carriers": 3,
+  "counts": {
+    "ad_genes_all_tested": 40,
+    "ad_genes_all_fdr_int_05": 19,
+    "ad_genes_all_fdr_cn_05": 20,
+    "ad_genes_trunc_tested": 31,
+    "ad_genes_trunc_fdr_cn_05": 20,
+    "ad_genes_mis_tested": 16,
+    "ad_genes_mis_fdr_cn_05": 0,
+    "ar_genes_all_tested": 34,
+    "ar_genes_all_fdr_cn_05": 13,
+    "gene_cancer_tested": 52,
+    "gene_cancer_fdr_int_05": 17,
+    "gene_cancer_fdr_cn_05": 16,
+    "ad_plp_variants_tested": 37,
+    "ad_plp_variants_fdr_int_05": 7,
+    "ad_plp_variants_fdr_cn_05": 6,
+    "ar_plp_variants_tested": 31,
+    "ar_plp_variants_fdr_int_05": 7,
+    "ad_vus_variants_tested": 768,
+    "ad_vus_variants_fdr_int_05": 1,
+    "rppa_panel_genes_covered": 20,
+    "nmd_transcripts_loaded": 194,
+    "rppa_genes_tested_ge3": 10,
+    "rppa_genes_fdr_int_05": 4,
+    "rppa_vus_pri_tested": 17,
+    "rppa_vus_pri_fdr_int_05": 2,
+    "rppa_vus_all_tested": 149
+  },
+  "nmd_validation": {
+    "AD": {
+      "n_escape": 60,
+      "n_canonical": 349,
+      "escape_mean_z": 0.010255422048646518,
+      "canonical_mean_z": -1.125130421044893,
+      "diff_z": 1.1353858430935395,
+      "welch_p_z": 7.851284975615728e-09,
+      "mwu_p_z": 6.556544219391961e-09,
+      "escape_mean_cn_resid_int": 0.05453497027350844,
+      "canonical_mean_cn_resid_int": -0.9212080093306777,
+      "diff_cn_resid_int": 0.9757429796041861,
+      "welch_p_cn_resid_int": 2.286820927417268e-07
+    },
+    "AR": {
+      "n_escape": 57,
+      "n_canonical": 334,
+      "escape_mean_z": 0.28953184209071187,
+      "canonical_mean_z": -0.8778123267159937,
+      "diff_z": 1.1673441688067057,
+      "welch_p_z": 4.588477632268414e-08,
+      "mwu_p_z": 1.3753237709483352e-08,
+      "escape_mean_cn_resid_int": 0.17738929768023035,
+      "canonical_mean_cn_resid_int": -0.8395705644026614,
+      "diff_cn_resid_int": 1.0169598620828917,
+      "welch_p_cn_resid_int": 2.5342408083433666e-08
+    },
+    "BRCA1_within_gene": {
+      "n_escape": 18,
+      "n_canonical": 35,
+      "escape_mean_z": 0.15020521156082267,
+      "canonical_mean_z": -1.1170587759928319,
+      "escape_loh_rate": 0.8823529411764706,
+      "canonical_loh_rate": 0.6857142857142857,
+      "welch_p_z": 2.7987301082246643e-05,
+      "mwu_p_z": 9.735149092226723e-06
+    }
+  },
+  "spliceai_vus_dose_response": {
+    "lt0.1": {
+      "n": 10582,
+      "mean_z": -0.001985511497564773,
+      "median_pct": 0.5,
+      "bottom_quartile": 0.24985824985824986,
+      "p_bottom_quartile_binom": 0.517162081513496
+    },
+    "ge0.2": {
+      "n": 760,
+      "mean_z": -0.12763351367906342,
+      "median_pct": 0.4591439688715953,
+      "bottom_quartile": 0.30526315789473685,
+      "p_bottom_quartile_binom": 0.0003279914674875183
+    },
+    "ge0.5": {
+      "n": 212,
+      "mean_z": -0.2893041953642325,
+      "median_pct": 0.4079310298879369,
+      "bottom_quartile": 0.35377358490566035,
+      "p_bottom_quartile_binom": 0.0004915209350290361
+    },
+    "ge0.8": {
+      "n": 79,
+      "mean_z": -0.3237680372996193,
+      "median_pct": 0.4584500466853408,
+      "bottom_quartile": 0.379746835443038,
+      "p_bottom_quartile_binom": 0.007305541021381919
+    }
+  },
+  "nbn_c657_661del_expression": {
+    "n_rna": 10,
+    "n_loh_rna": 6,
+    "n_amp_loh_rna": 5,
+    "mean_z_all": -1.592873019176574,
+    "mean_z_loh": -1.6886967882924502,
+    "mean_z_amp_loh": -1.7492287158929856,
+    "max_z_amp_loh": -1.054859748978001,
+    "min_z_amp_loh": -2.6436125580999548,
+    "mean_z_noloh": -1.4491373655027593,
+    "noncarrier_amp_loh_n": 210,
+    "noncarrier_amp_loh_mean_z": 0.021684677329197266
+  },
+  "rppa_trans_muts_alpha": {
+    "MSH2": {
+      "antibody": "MSH6",
+      "carriers": 10,
+      "beta_int": -1.78393750446353,
+      "beta_z_raw": -1.7600183696694274,
+      "p_int": 1.6454503611168103e-09,
+      "p_z_raw": 2.832296844197152e-09
+    },
+    "MSH6": {
+      "antibody": "MSH2",
+      "carriers": 11,
+      "beta_int": -0.10709159245915684,
+      "beta_z_raw": -0.05924715103253206,
+      "p_int": 0.713962940693298,
+      "p_z_raw": 0.83983066950982
+    }
+  }
+}

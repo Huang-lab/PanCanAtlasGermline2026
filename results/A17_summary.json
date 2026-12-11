@@ -1,0 +1,42 @@
+{
+  "variants": 908872,
+  "clinvar_2plus_stars_classified": 48951,
+  "primary_set": {
+    "sensitivity": 0.7964331210191082,
+    "sensitivity_no_ps1_pm5": 0.7151592356687898,
+    "false_positive_rate": 0.0001396794356950798,
+    "precision": 0.9987220447284345,
+    "precision_vs_blb_and_vus": 0.9390207269450286,
+    "clinvar_plp": 3925,
+    "clinvar_blb": 28637,
+    "clinvar_vus": 25233,
+    "engine_plp_of_clinvar_vus": 199,
+    "missense_sensitivity": 0.12234042553191489,
+    "missense_sensitivity_no_ps1_pm5": 0.014184397163120567,
+    "missense_precision_vs_blb_and_vus": 0.375,
+    "lof_false_positive_rate": 0.13043478260869565,
+    "lof_fp_count": 3,
+    "lof_clinvar_blb": 23
+  },
+  "engine_plp_primary_genes": 7733,
+  "engine_plp_primary_genes_off_mechanism": 1288,
+  "engine_plp_primary_genes_off_mechanism_by_gene": {
+    "POLE": 368,
+    "ALK": 206,
+    "POLD1": 173,
+    "EGFR": 103,
+    "MET": 76,
+    "RHBDF2": 74,
+    "EPCAM": 72,
+    "PDGFRA": 57,
+    "ELANE": 37,
+    "KIT": 35,
+    "PRSS1": 32,
+    "RET": 26,
+    "CDK4": 26,
+    "SAMD9": 2,
+    "SAMD9L": 1
+  },
+  "engine_plp_primary_genes_without_2star_plp": 3319,
+  "engine_plp_primary_genes_without_2star_plp_loss_of_function_share": 0.8668273576378427
+}

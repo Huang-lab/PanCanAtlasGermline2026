@@ -1,0 +1,66 @@
+{
+  "variants_with_carriers_snv": 7373,
+  "unclassified_in_2018": 6604,
+  "later_pathogenic": 96,
+  "later_benign": 778,
+  "unresolved_in_2026": 5730,
+  "adjusted_for_loss_of_function": {
+    "or_per_evidence_line": 1.8395838537793214,
+    "ci": [
+      1.1973542996066942,
+      2.8262885565259808
+    ],
+    "p": 0.005401077094447768
+  },
+  "within_gene": {
+    "clogit_or_per_evidence_line": 1.5141624520147976,
+    "clogit_ci": [
+      0.9203647954093528,
+      2.491064350274002
+    ],
+    "clogit_p": 0.10240765533260818,
+    "genes_informative": 18,
+    "variants_informative": 331,
+    "pathogenic_informative": 34,
+    "benign_informative": 297,
+    "missense_only": {
+      "clogit_or_per_evidence_line": 1.1950688915638328,
+      "clogit_ci": [
+        0.5072480328006108,
+        2.8155647005633657
+      ],
+      "clogit_p": 0.6835819132205108,
+      "genes_informative": 10,
+      "variants_informative": 143,
+      "pathogenic_informative": 15,
+      "benign_informative": 128
+    },
+    "mantel_haenszel_gene_and_lof": {
+      "ge2": {
+        "ratio": 1.5412141185981318,
+        "ci": [
+          0.5306146497640002,
+          3.3851722659675945
+        ],
+        "n_strata": 18,
+        "n_pos_shared": 34,
+        "n_neg_shared": 297,
+        "events_pos": 5,
+        "events_neg": 25
+      },
+      "ge2_without_frequency": {
+        "ratio": 1.5412141185981318,
+        "ci": [
+          0.5306146497640002,
+          3.3851722659675945
+        ],
+        "n_strata": 18,
+        "n_pos_shared": 34,
+        "n_neg_shared": 297,
+        "events_pos": 5,
+        "events_neg": 25
+      }
+    }
+  },
+  "clinvar_2018_release": "2018-01-28"
+}

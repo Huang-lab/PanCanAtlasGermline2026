@@ -1,0 +1,10 @@
+{
+  "sites_tested": 30000,
+  "lifted_by_crossmap": 29790,
+  "lifted_by_stage2": 29621,
+  "lifted_by_both": 29584,
+  "identical_coordinates": 29584,
+  "different_coordinates": 0,
+  "stage2_lifted_crossmap_not": 37,
+  "crossmap_lifted_stage2_not": 206
+}

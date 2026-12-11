@@ -1,0 +1,38 @@
+# Controlled-access (dbGaP phs000178) data and everything derived from the genotypes never leaves the approved machine.
+# Only the data README is tracked; the rest of data/ is downloaded by scripts/ or is controlled access.
+/data/*
+!/data/README.md
+
+# Intermediate tables built by the pipeline (per-case tumor tables, sample table, large gnomAD extract); regenerate with scripts/.
+/analysis/tables/
+
+# Per-case result tables hold case barcodes linked to germline calls (controlled access); see results/README.md.
+/results/A2_reclassification_variants.tsv
+/results/A4_second_hits_main.tsv
+/results/A5_carrier_expression_main.tsv
+/results/A12_biallelic_cases_main.tsv
+/archive/*/results/A2_reclassification_variants.tsv
+/archive/*/results/A4_second_hits_main.tsv
+/archive/*/results/A5_carrier_expression_main.tsv
+/archive/*/results/A12_biallelic_cases_main.tsv
+
+# Public data release: the built files of scripts/zenodo_release.py and its Zenodo state. They are uploaded to Zenodo, not committed.
+/release/
+
+# Run logs are machine specific and rewritten by every run; the directory is kept because analysis/run_all.sh writes into it.
+/logs/*
+!/logs/.gitkeep
+
+# Environments, caches, editor files, tokens
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.gdc/
+*token*.txt
+
+# The PDF needs pandoc and a LaTeX engine; the tracked copy would lag behind the text, so it is not published. Build it with submission/build.sh.
+/submission/manuscript.pdf
+# The Word file is a build product of the manuscript (pandoc); build it with submission/build.sh.
+/submission/manuscript.docx

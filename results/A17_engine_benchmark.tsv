@@ -1,0 +1,21 @@
+reference	genes	consequence	clinvar_plp	engine_plp_of_clinvar_plp	engine_plp_no_ps1_pm5	engine_vus_of_clinvar_plp	engine_blb_of_clinvar_plp	sensitivity	sensitivity_no_ps1_pm5	clinvar_blb	engine_plp_of_clinvar_blb	engine_blb_of_clinvar_blb	false_positive_rate	clinvar_vus	engine_plp_of_clinvar_vus	clinvar_conflicting	engine_plp_of_clinvar_conflicting	precision	precision_vs_blb_and_vus
+ClinVar, two or more stars	all panel genes	all	6519	4902	4430	1617	0	0.7519558214450069	0.6795520785396533	42432	5	29336	0.00011783559577677225	40700	353	27914	566	0.9989810474831873	0.9319391634980989
+ClinVar, two or more stars	all panel genes	loss of function	5193	4746	4403	447	0	0.9139225880993646	0.8478721355671096	27	4	0	0.14814814814814814	561	211	698	468	0.9991578947368421	0.956661963313848
+ClinVar, two or more stars	all panel genes	missense	1118	156	27	962	0	0.13953488372093023	0.024150268336314847	2237	1	686	0.0004470272686633885	37931	142	20156	98	0.9936305732484076	0.5217391304347826
+ClinVar, two or more stars	all panel genes	synonymous	39	0	0	39	0	0.0	0.0	28166	0	21843	0.0	158	0	3198	0		
+ClinVar, two or more stars	all panel genes	other	169	0	0	169	0	0.0	0.0	12002	0	6807	0.0	2050	0	3862	0		
+ClinVar, two or more stars	primary dominant set	all	3925	3126	2807	799	0	0.7964331210191082	0.7151592356687898	28637	4	18950	0.0001396794356950798	25233	199	20855	252	0.9987220447284345	0.9390207269450286
+ClinVar, two or more stars	primary dominant set	loss of function	3218	3057	2799	161	0	0.9499689247980112	0.8697949036668738	23	3	0	0.13043478260869565	199	85	274	178	0.9990196078431373	0.9720190779014308
+ClinVar, two or more stars	primary dominant set	missense	564	69	8	495	0	0.12234042553191489	0.014184397163120567	1373	1	264	0.0007283321194464676	23573	114	15842	74	0.9857142857142858	0.375
+ClinVar, two or more stars	primary dominant set	synonymous	23	0	0	23	0	0.0	0.0	19388	0	14712	0.0	98	0	2024	0		
+ClinVar, two or more stars	primary dominant set	other	120	0	0	120	0	0.0	0.0	7853	0	3974	0.0	1363	0	2715	0		
+ClinVar, expert panel or practice guideline	all panel genes	all	1250	954	857	296	0	0.7632	0.6856	2490	2	1433	0.0008032128514056225	636	25	27914	566	0.997907949790795	0.9724770642201835
+ClinVar, expert panel or practice guideline	all panel genes	loss of function	965	921	852	44	0	0.9544041450777202	0.8829015544041451	6	2	0	0.3333333333333333	35	20	698	468	0.9978331527627302	0.9766702014846236
+ClinVar, expert panel or practice guideline	all panel genes	missense	237	33	5	204	0	0.13924050632911392	0.02109704641350211	688	0	73	0.0	510	5	20156	98	1.0	0.868421052631579
+ClinVar, expert panel or practice guideline	all panel genes	synonymous	11	0	0	11	0	0.0	0.0	1265	0	1026	0.0	13	0	3198	0		
+ClinVar, expert panel or practice guideline	all panel genes	other	37	0	0	37	0	0.0	0.0	531	0	334	0.0	78	0	3862	0		
+ClinVar, expert panel or practice guideline	primary dominant set	all	1151	924	842	227	0	0.8027801911381407	0.731537793223284	2265	2	1314	0.0008830022075055188	529	24	20855	252	0.9978401727861771	0.9726315789473684
+ClinVar, expert panel or practice guideline	primary dominant set	loss of function	940	905	838	35	0	0.9627659574468085	0.8914893617021277	6	2	0	0.3333333333333333	34	20	274	178	0.9977949283351709	0.9762675296655879
+ClinVar, expert panel or practice guideline	primary dominant set	missense	165	19	4	146	0	0.11515151515151516	0.024242424242424242	605	0	58	0.0	418	4	15842	74	1.0	0.8260869565217391
+ClinVar, expert panel or practice guideline	primary dominant set	synonymous	11	0	0	11	0	0.0	0.0	1164	0	944	0.0	12	0	2024	0		
+ClinVar, expert panel or practice guideline	primary dominant set	other	35	0	0	35	0	0.0	0.0	490	0	312	0.0	65	0	2715	0		

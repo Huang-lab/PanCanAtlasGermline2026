@@ -1,0 +1,83 @@
+{
+  "primary_carrier_alleles": 731,
+  "primary_cases": 706,
+  "primary_unique_alleles": 554,
+  "primary_alleles_listed_2018": 327,
+  "primary_multiallelic_same_site_matched_2018": 15,
+  "primary_new_carrier_alleles": 281,
+  "primary_new_unique_alleles": 227,
+  "primary_carrier_alleles_listed_other_cases": 5,
+  "primary_cases_without_a_2018_listed_allele": 266,
+  "primary_new_in_2018_panel_gene": 186,
+  "primary_new_gene_not_on_2018_panel": 95,
+  "primary_new_by_basis": {
+    "clinvar+engine": 110,
+    "clinvar": 90,
+    "engine": 71,
+    "engine_clinvar_1star": 10
+  },
+  "primary_new_above_2018_af_ceiling": 6,
+  "primary_new_lof_carrier_alleles": 173,
+  "primary_new_missense_carrier_alleles": 81,
+  "primary_new_top_genes": {
+    "LZTR1": 37,
+    "MBD4": 17,
+    "BRCA2": 16,
+    "BRCA1": 16,
+    "ATM": 15,
+    "BARD1": 13,
+    "SDHB": 12,
+    "DDX41": 12
+  },
+  "primary_listed_2018_top_genes": {
+    "BRCA1": 72,
+    "BRCA2": 70,
+    "ATM": 56,
+    "PALB2": 28,
+    "BRIP1": 22,
+    "CHEK2": 19,
+    "NF1": 17,
+    "PMS2": 14
+  },
+  "panel_carrier_alleles": 1772,
+  "panel_cases": 1612,
+  "panel_unique_alleles": 1113,
+  "panel_alleles_listed_2018": 616,
+  "panel_multiallelic_same_site_matched_2018": 15,
+  "panel_new_carrier_alleles": 934,
+  "panel_new_unique_alleles": 497,
+  "panel_carrier_alleles_listed_other_cases": 15,
+  "panel_cases_without_a_2018_listed_allele": 814,
+  "panel_new_in_2018_panel_gene": 731,
+  "panel_new_gene_not_on_2018_panel": 203,
+  "panel_new_by_basis": {
+    "clinvar": 455,
+    "clinvar+engine": 299,
+    "engine": 151,
+    "engine_clinvar_1star": 24,
+    "engine_clinvar_0star": 5
+  },
+  "panel_new_above_2018_af_ceiling": 312,
+  "panel_new_lof_carrier_alleles": 469,
+  "panel_new_missense_carrier_alleles": 416,
+  "panel_new_top_genes": {
+    "GJB2": 89,
+    "SERPINA1": 61,
+    "MUTYH": 50,
+    "MITF": 44,
+    "LZTR1": 37,
+    "FAN1": 34,
+    "ERCC2": 33,
+    "FANCM": 32
+  },
+  "panel_listed_2018_top_genes": {
+    "BRCA1": 72,
+    "BRCA2": 70,
+    "ATM": 56,
+    "BLM": 30,
+    "PALB2": 28,
+    "FANCA": 22,
+    "BRIP1": 22,
+    "COL7A1": 21
+  }
+}

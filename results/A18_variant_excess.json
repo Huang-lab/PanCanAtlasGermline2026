@@ -1,0 +1,29 @@
+{
+  "min_carriers": 3,
+  "primary_alleles_with_a_carrier": 548,
+  "alleles_recurrent": 41,
+  "multiallelic_sites_pooled": 5,
+  "carriers_at_recurrent_alleles": 174,
+  "expected_at_recurrent_alleles": 56.339203322895685,
+  "alleles_recurrent_added_vs_2018": 15,
+  "carriers_at_recurrent_added": 48,
+  "expected_at_recurrent_added": 21.36794257737881,
+  "alleles_not_in_gnomad_pass_table": 2,
+  "alleles_truly_absent_from_gnomad": 1,
+  "gnomad_alleles_in_null": 7238,
+  "bh_family_size": 7438,
+  "null_expected_total_carriers": 441.59818967727745,
+  "null_alleles_recurrent": 21.071523134910763,
+  "null_carriers_at_recurrent": 106.96934551071566,
+  "alleles_recurrent_in_gnomad": 39,
+  "carriers_at_recurrent_in_gnomad": 168,
+  "alleles_fdr_lt_0.05": 11,
+  "alleles_lof": 26,
+  "top_by_carriers": [
+    "BRCA1 c.5266dup",
+    "BRCA1 c.68_69del",
+    "CHEK2 c.444+1G>A [multi-allelic]",
+    "ATM c.5932G>T",
+    "BRIP1 c.2392C>T"
+  ]
+}

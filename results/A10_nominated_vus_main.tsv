@@ -1,0 +1,408 @@
+id	gene	mechanism	tier	consequence	hgvsp	revel	carriers_bin	gnomad_max_af	p_freq	E_freq	E_loh	E_expr	E_som	n_evidence	n_evidence_nofreq
+37:2:29416742:A:G	ALK	GoF	VUS	missense_variant	ENSP00000373700.3:p.Leu1404Pro	0.118	1-2	0.0004635							
+37:2:29462599:C:T	ALK	GoF	VUS	missense_variant	ENSP00000373700.3:p.Asp768Asn	0.09	1-2	2.15e-05							
+37:2:29917749:G:A	ALK	GoF	VUS	missense_variant	ENSP00000373700.3:p.Pro307Ser	0.029	3-4	8e-06	0.0006744142215522274	True	False	True	False	2	1
+37:5:112102051:TTGAAGA:T	APC	LoF	VUS_PRI	inframe_deletion	ENSP00000257430.4:p.Asp57_Glu58del		1-2	5e-07							
+37:5:112103044:A:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Ser127Gly	0.301	1-2	1.85e-05							
+37:5:112128001:G:T	APC	LoF	VUS	intron_variant			3-4	0.000495	0.9977883778697688	False	False	True	True	2	2
+37:5:112128005:A:G	APC	LoF	VUS	intron_variant			1-2	7.5e-06							
+37:5:112128186:G:A	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Arg230His	0.592	1-2	0.000253							
+37:5:112128227:GT:G	APC	LoF	VUS	splice_donor_variant			1-2								
+37:5:112154911:G:T	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Gln394His	0.274	1-2	5e-07							
+37:5:112162861:A:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Thr489Ala	0.488	1-2								
+37:5:112163683:G:A	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Glu536Lys	0.34	1-2	0.0006875							
+37:5:112170666:G:A	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Val588Ile	0.198	1-2	0.000176							
+37:5:112173588:C:T	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Ala766Val	0.419	1-2	9.5e-06							
+37:5:112174452:A:C	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.His1054Pro	0.461	1-2	0.0002315							
+37:5:112174669:C:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Ser1126Arg	0.417	3-4	0.0005035	0.9980879754779517	False	True	True	True	3	3
+37:5:112174908:G:A	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Ser1206Asn	0.214	1-2								
+37:5:112175166:C:T	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Thr1292Met	0.14	5+	0.0010075	0.999991895663113	False	True	True	False	2	2
+37:5:112175379:A:T	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Lys1363Ile	0.441	1-2	4e-06							
+37:5:112175640:G:C	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Arg1450Pro	0.365	1-2								
+37:5:112176038:A:T	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Met1583Leu	0.677	1-2								
+37:5:112176074:G:C	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Ala1595Pro	0.29	1-2	5e-07							
+37:5:112176470:T:C	APC	LoF	VUS_PRI	missense_variant	ENSP00000257430.4:p.Cys1727Arg	0.817	1-2	2.95e-05							
+37:5:112176593:A:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Lys1768Glu	0.295	1-2	2.6e-05							
+37:5:112177071:T:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Leu1927Arg	0.32	1-2	5e-07							
+37:5:112177194:C:T	APC	LoF	VUS_PRI	missense_variant	ENSP00000257430.4:p.Ser1968Phe	0.801	1-2	5e-07							
+37:5:112177248:C:T	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Pro1986Leu	0.205	1-2	0.0001195							
+37:5:112178868:A:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.His2526Arg	0.501	3-4	0.0002235	0.8414989289248082	False	True	True	False	2	2
+37:5:112179168:C:T	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Thr2626Ile	0.187	1-2	2.5e-05							
+37:5:112179207:A:C	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Glu2639Ala	0.323	1-2	4e-06							
+37:5:112179371:A:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Ile2694Val	0.226	1-2	2.95e-05							
+37:5:112179693:G:A	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Arg2801Gln	0.475	1-2	3.05e-05							
+37:5:112179707:C:G	APC	LoF	VUS	missense_variant	ENSP00000257430.4:p.Pro2806Ala	0.526	1-2	9e-06							
+37:11:108106442:A:C	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Asp126Ala	0.068	1-2								
+37:11:108114793:G:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Gly204Arg	0.109	1-2	0.0002235							
+37:11:108115615:G:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Gly255Arg	0.383	1-2	1.15e-05							
+37:11:108115663:C:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Leu271Ile	0.076	1-2	2.3e-05							
+37:11:108117798:C:T	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Arg337Cys	0.36	3-4	0.0001785	0.5069585200404482	False	True	True	False	2	2
+37:11:108121465:G:T	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Ala425Ser	0.059	1-2	1.15e-05							
+37:11:108123633:C:T	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Pro631Leu	0.072	1-2	3e-05							
+37:11:108124578:T:C	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Ser646Pro	0.087	1-2								
+37:11:108128290:A:G	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Asn778Ser	0.099	1-2	8.5e-06							
+37:11:108128310:C:T	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Arg785Cys	0.478	1-2	2.3e-05							
+37:11:108128311:G:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Arg785His	0.187	1-2	7.55e-05							
+37:11:108129806:A:C	ATM	LoF	VUS	splice_donor_region_variant&intron_variant			1-2	5e-07							
+37:11:108143500:C:T	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Pro1069Ser	0.101	1-2	2.5e-06							
+37:11:108143534:A:T	ATM	LoF	VUS_PRI	missense_variant	ENSP00000501606.1:p.Asp1080Val	0.873	1-2								
+37:11:108150326:G:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Met1131Ile	0.09	1-2								
+37:11:108151726:A:G	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.His1136Arg	0.035	1-2	8e-06							
+37:11:108160507:T:C	ATM	LoF	VUS_PRI	missense_variant	ENSP00000501606.1:p.Leu1472Ser	0.826	1-2	5e-07							
+37:11:108163414:G:T	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Cys1502Phe	0.726	1-2	1.75e-05							
+37:11:108167984:TTAAAC:T	ATM	LoF	VUS	intron_variant			1-2	4.25e-05							
+37:11:108170511:A:C	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Lys1692Asn	0.171	1-2	2.5e-06							
+37:11:108186743:G:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Arg2034Gln	0.249	1-2	0.0006955							
+37:11:108186796:G:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Glu2052Lys	0.208	1-2	0.000452							
+37:11:108192065:G:A	ATM	LoF	VUS_PRI	missense_variant	ENSP00000501606.1:p.Glu2164Lys	0.799	1-2								
+37:11:108196248:G:C	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Ala2262Pro	0.751	1-2								
+37:11:108196912:T:C	ATM	LoF	VUS_PRI	missense_variant	ENSP00000501606.1:p.Leu2312Pro	0.929	1-2								
+37:11:108196951:C:T	ATM	LoF	VUS	missense_variant&splice_region_variant	ENSP00000501606.1:p.Ala2325Val	0.216	1-2	2.5e-05							
+37:11:108200955:T:C	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Val2441Ala	0.564	1-2	1.15e-05							
+37:11:108202751:C:G	ATM	LoF	VUS_PRI	missense_variant	ENSP00000501606.1:p.Ser2592Cys	0.765	3-4	4.1e-05	0.055055282115072705	False	True	False	True	2	2
+37:11:108202754:A:G	ATM	LoF	VUS_PRI	missense_variant	ENSP00000501606.1:p.Gln2593Arg	0.266	1-2	0.001455							
+37:11:108203612:T:G	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Trp2638Gly	0.653	3-4	2.5e-05	0.015868804226840585	False	False	True	True	2	2
+37:11:108205717:G:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Gly2678Arg	0.12	1-2	7e-06							
+37:11:108216546:G:A	ATM	LoF	VUS_PRI	missense_variant	ENSP00000501606.1:p.Arg2832His	0.47	3-4	0.000707	0.9997241312717785	False	True	False	True	2	2
+37:11:108225529:T:G	ATM	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2								
+37:11:108235799:C:T	ATM	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2								
+37:11:108235896:C:A	ATM	LoF	VUS	missense_variant	ENSP00000501606.1:p.Leu2980Ile	0.062	1-2	1.25e-05							
+37:17:63533114:C:T	AXIN2	LoF	VUS	missense_variant	ENSP00000302625.5:p.Ala594Thr	0.049	1-2	5.75e-05							
+37:17:63533524:G:A	AXIN2	LoF	VUS	missense_variant	ENSP00000302625.5:p.Pro544Ser	0.023	1-2	3.5e-06							
+37:17:63533676:G:A	AXIN2	LoF	VUS	missense_variant	ENSP00000302625.5:p.Ser493Leu	0.04	1-2	5e-07							
+37:17:63545677:G:A	AXIN2	LoF	VUS	missense_variant	ENSP00000302625.5:p.Ala306Val	0.568	1-2	5.95e-05							
+37:17:63553920:T:C	AXIN2	LoF	VUS	splice_donor_region_variant&intron_variant			3-4	0.0021155	0.9999999999999999	False	True	True	False	2	2
+37:17:63554116:G:A	AXIN2	LoF	VUS	missense_variant	ENSP00000302625.5:p.Ala208Val	0.141	1-2	0.003467							
+37:17:63554174:T:A	AXIN2	LoF	VUS	missense_variant	ENSP00000302625.5:p.Met189Leu	0.133	1-2	5e-07							
+37:17:63554871:G:C	AXIN2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.0001305							
+37:3:52436894:A:G	BAP1	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2								
+37:3:52437202:C:T	BAP1	LoF	VUS	synonymous_variant	ENSP00000417132.1:p.Gly614%3D		1-2	1.15e-05							
+37:3:52437824:T:C	BAP1	LoF	VUS	missense_variant	ENSP00000417132.1:p.Asn446Ser	0.114	1-2	0.000201							
+37:3:52438572:G:A	BAP1	LoF	VUS	missense_variant	ENSP00000417132.1:p.Arg383Cys	0.357	1-2	0.000104							
+37:3:52440487:C:T	BAP1	LoF	VUS	intron_variant			3-4	0.000249	0.757847669403874	False	True	True	True	3	3
+37:3:52442655:C:T	BAP1	LoF	VUS	intron_variant			1-2	6e-06							
+37:2:215593744:A:C	BARD1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			3-4	7e-06	0.00045883878250551783	True	False	True	False	2	1
+37:2:215595242:A:C	BARD1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	1.5e-06							
+37:2:215595244:A:C	BARD1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	5e-07							
+37:2:215617292:G:C	BARD1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	8e-06							
+37:2:215645939:A:G	BARD1	LoF	VUS	missense_variant	ENSP00000260947.4:p.Leu220Ser	0.142	1-2	0.0004385							
+37:2:215661840:T:C	BARD1	LoF	VUS	missense_variant&splice_region_variant	ENSP00000260947.4:p.Thr54Ala	0.216	1-2	0.0003475							
+37:2:215674197:C:G	BARD1	LoF	VUS	missense_variant	ENSP00000260947.4:p.Ala33Pro	0.19	1-2	7.55e-05							
+37:2:215674217:A:C	BARD1	LoF	VUS	missense_variant	ENSP00000260947.4:p.Met26Arg	0.51	1-2	9.5e-06							
+37:10:88683390:G:A	BMPR1A	LoF	VUS	missense_variant	ENSP00000361107.2:p.Ala505Thr	0.318	3-4	3.65e-05	0.007551761205300001	True	True	False	False	2	1
+37:17:41228657:CTACTT:C	BRCA1	LoF	VUS	intron_variant			1-2	1.15e-05							
+37:17:41243923:A:C	BRCA1	LoF	VUS	missense_variant	ENSP00000350283.3:p.Leu1209Val	0.581	1-2	0.0							
+37:17:41245776:A:G	BRCA1	LoF	VUS	missense_variant	ENSP00000350283.3:p.Ile591Thr	0.661	1-2	0.000173							
+37:17:41245813:C:G	BRCA1	LoF	VUS	missense_variant	ENSP00000350283.3:p.Ala579Pro	0.508	1-2								
+37:17:41246553:C:T	BRCA1	LoF	VUS	missense_variant	ENSP00000350283.3:p.Arg332Gln	0.111	1-2	0.0001115							
+37:17:41249276:T:G	BRCA1	LoF	VUS	missense_variant	ENSP00000350283.3:p.Lys193Thr	0.563	1-2								
+37:17:41267743:T:G	BRCA1	LoF	VUS	missense_variant&splice_region_variant	ENSP00000350283.3:p.Lys45Thr	0.631	1-2								
+37:17:41276053:T:C	BRCA1	LoF	VUS	missense_variant	ENSP00000350283.3:p.Ile21Val	0.611	1-2								
+37:13:32893426:C:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Pro94Ser	0.109	1-2	0.0003465							
+37:13:32899203:A:G	BRCA2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.00051							
+37:13:32900279:A:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Asp156Gly	0.237	1-2	0.0005395							
+37:13:32900363:C:CT	BRCA2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.000349							
+37:13:32907098:G:C	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ala495Pro	0.172	1-2								
+37:13:32907215:G:A	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Glu534Lys	0.207	1-2	7.55e-05							
+37:13:32907240:T:C	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ile542Thr	0.311	1-2	2.5e-05							
+37:13:32907408:C:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Thr598Ile	0.149	1-2	0.0001745							
+37:13:32910766:T:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ser758Arg	0.237	1-2	0.0002985							
+37:13:32911004:A:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Lys838Glu	0.09	1-2	1.85e-05							
+37:13:32911081:T:A	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Asn863Lys	0.05	1-2	0.000947							
+37:13:32911436:A:C	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ile982Leu	0.108	3-4	5.3e-05	0.09963424021591794	False	True	False	True	2	2
+37:13:32911943:A:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ile1151Phe	0.16	1-2								
+37:13:32912316:T:C	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ile1275Thr	0.198	1-2	1.65e-05							
+37:13:32912670:C:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ala1393Val	0.198	1-2	6.05e-05							
+37:13:32913039:T:A	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ile1516Asn	0.193	1-2								
+37:13:32914082:G:A	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Asp1864Asn	0.099	1-2	0.000101							
+37:13:32914229:T:C	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Cys1913Arg	0.287	1-2	3.3e-05							
+37:13:32914707:C:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ser2072Cys	0.532	1-2	4.75e-05							
+37:13:32920978:C:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Arg2318Gly	0.678	1-2	5e-06							
+37:13:32929216:C:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Pro2409Leu	0.666	1-2	5e-07							
+37:13:32930633:C:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Arg2502Cys	0.519	3-4	0.002867	1.0	False	True	True	False	2	2
+37:13:32930730:C:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ala2534Val	0.52	1-2	0.0004775							
+37:13:32931943:A:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Gln2561Arg	0.435	1-2	0.000179							
+37:13:32936674:C:T	BRCA2	LoF	VUS_PRI	missense_variant	ENSP00000369497.3:p.Thr2607Ile	0.581	1-2	5e-07							
+37:13:32936784:A:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Asn2644Asp	0.494	1-2	2.5e-06							
+37:13:32937452:A:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ser2705Gly	0.13	1-2	3.1e-05							
+37:13:32944624:C:T	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ser2806Leu	0.433	1-2	0.001936							
+37:13:32950906:C:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ala2911Gly	0.201	1-2								
+37:13:32953523:G:A	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Ala2942Thr	0.17	1-2	5e-07							
+37:13:32954244:A:G	BRCA2	LoF	VUS_PRI	missense_variant	ENSP00000369497.3:p.Asp3073Gly	0.875	1-2								
+37:13:32968840:G:A	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Val3091Ile	0.448	1-2	9.5e-06							
+37:13:32971149:C:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Gln3206Glu	0.201	1-2	9.35e-05							
+37:13:32972890:A:G	BRCA2	LoF	VUS	missense_variant	ENSP00000369497.3:p.Thr3414Ala	0.048	1-2	6e-06							
+37:13:32972892:T:TA	BRCA2	LoF	VUS	frameshift_variant	ENSP00000369497.3:p.Tyr3417IlefsTer21		1-2								
+37:17:59761132:G:A	BRIP1	LoF	VUS	missense_variant	ENSP00000259008.2:p.Pro1092Leu	0.163	1-2	2.95e-05							
+37:17:59763416:T:C	BRIP1	LoF	VUS	missense_variant	ENSP00000259008.2:p.Ile896Val	0.029	1-2	0.0002015							
+37:17:59793364:G:A	BRIP1	LoF	VUS	missense_variant	ENSP00000259008.2:p.Arg814Cys	0.644	5+	0.0034	1.0	False	False	True	True	2	2
+37:17:59821942:T:A	BRIP1	LoF	VUS	missense_variant	ENSP00000259008.2:p.Lys703Ile	0.754	1-2	3.75e-05							
+37:17:59821950:T:C	BRIP1	LoF	VUS	splice_region_variant&synonymous_variant	ENSP00000259008.2:p.Leu700%3D		1-2	5e-06							
+37:17:59878845:A:C	BRIP1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	2.5e-06							
+37:17:59934460:G:A	BRIP1	LoF	VUS	missense_variant	ENSP00000259008.2:p.Thr113Ile	0.067	1-2	5e-05							
+37:1:193121502:T:C	CDC73	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	4.15e-05							
+37:1:193181185:T:C	CDC73	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	5.5e-06							
+37:1:193202155:G:A	CDC73	LoF	VUS	missense_variant	ENSP00000356405.4:p.Gly396Asp	0.566	1-2								
+37:16:68845600:G:A	CDH1	LoF	VUS	missense_variant	ENSP00000261769.4:p.Met282Ile	0.377	1-2	0.000543							
+37:16:68857361:A:C	CDH1	LoF	VUS	missense_variant	ENSP00000261769.4:p.Asn666His	0.027	1-2	0.000388							
+37:16:68862176:A:G	CDH1	LoF	VUS_PRI	missense_variant	ENSP00000261769.4:p.Tyr755Cys	0.842	1-2	1.15e-05							
+37:16:68863624:C:T	CDH1	LoF	VUS	missense_variant	ENSP00000261769.4:p.Ala788Val	0.272	1-2	8.95e-05							
+37:16:68867382:G:A	CDH1	LoF	VUS	missense_variant	ENSP00000261769.4:p.Gly877Arg	0.591	1-2	2.95e-05							
+37:12:12870936:G:A	CDKN1B	LoF	VUS	missense_variant	ENSP00000228872.4:p.Ala55Thr	0.523	1-2	0.0002235							
+37:12:12871797:G:A	CDKN1B	LoF	VUS	missense_variant	ENSP00000228872.4:p.Glu172Lys	0.312	1-2	7e-06							
+37:9:21970940:T:G	CDKN2A	LoF	VUS	missense_variant	ENSP00000307101.5:p.Ser140Arg	0.31	1-2								
+37:9:21970943:C:G	CDKN2A	LoF	VUS	missense_variant	ENSP00000307101.5:p.Gly139Arg	0.375	1-2	2.3e-05							
+37:9:21971038:C:T	CDKN2A	LoF	VUS	missense_variant	ENSP00000307101.5:p.Arg107His	0.47	1-2	2.15e-05							
+37:9:21971105:C:A	CDKN2A	LoF	VUS_PRI	missense_variant	ENSP00000307101.5:p.Ala85Ser	0.796	1-2	5e-05							
+37:9:21994168:G:C	CDKN2A	LoF	VUS_PRI	missense_variant	ENSP00000462950.1:p.Leu55Val	0.096	1-2	2.95e-05							
+37:9:21994200:G:A	CDKN2A	LoF	VUS	missense_variant	ENSP00000462950.1:p.Ala44Val	0.166	1-2	2.5e-05							
+37:22:29083913:C:T	CHEK2	LoF	VUS	missense_variant	ENSP00000385747.1:p.Arg535His	0.046	1-2	0.001312							
+37:22:29091236:T:A	CHEK2	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	5e-07							
+37:22:29091753:C:T	CHEK2	LoF	VUS	missense_variant	ENSP00000385747.1:p.Ala402Thr	0.028	1-2	5e-07							
+37:22:29095917:C:G	CHEK2	LoF	VUS	missense_variant	ENSP00000385747.1:p.Gly306Ala	0.536	1-2	0.000173							
+37:22:29105989:C:T	CHEK2	LoF	VUS	splice_donor_5th_base_variant&intron_variant			1-2	1.2e-05							
+37:22:29130415:G:A	CHEK2	LoF	VUS	missense_variant	ENSP00000385747.1:p.Leu99Phe	0.496	1-2	0.000179							
+37:22:29130703:G:A	CHEK2	LoF	VUS	missense_variant	ENSP00000385747.1:p.Arg3Trp	0.326	1-2	0.0045145							
+37:5:138117681:T:A	CTNNA1	LoF	VUS	missense_variant	ENSP00000304669.7:p.Leu23Gln	0.337	1-2								
+37:5:138160349:A:C	CTNNA1	LoF	VUS	missense_variant	ENSP00000304669.7:p.Asn240Thr	0.55	1-2	5.95e-05							
+37:5:138223227:A:G	CTNNA1	LoF	VUS	missense_variant	ENSP00000304669.7:p.Asn398Asp	0.176	1-2	0.0001515							
+37:5:138260312:C:T	CTNNA1	LoF	VUS	missense_variant	ENSP00000304669.7:p.His554Tyr	0.314	1-2	2.5e-05							
+37:5:138264938:C:T	CTNNA1	LoF	VUS	missense_variant	ENSP00000304669.7:p.Pro635Ser	0.243	1-2	3.05e-05							
+37:5:138264977:T:G	CTNNA1	LoF	VUS	missense_variant	ENSP00000304669.7:p.Phe648Val	0.128	1-2	9e-06							
+37:16:50788135:T:C	CYLD	LoF	VUS	intron_variant			1-2	8.4e-05							
+37:16:50815308:G:A	CYLD	LoF	VUS	missense_variant	ENSP00000392025.3:p.Arg557His	0.446	1-2	1.15e-05							
+37:16:50816219:T:A	CYLD	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.002526							
+37:16:50818362:T:A	CYLD	LoF	VUS	missense_variant&splice_region_variant	ENSP00000392025.3:p.Ile650Lys	0.322	1-2	2.2e-05							
+37:16:50827442:C:T	CYLD	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			5+	0.001276	0.9994119162042916	False	False	True	True	2	2
+37:5:176939654:G:A	DDX41	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2								
+37:5:176940005:C:T	DDX41	LoF	VUS	splice_region_variant&intron_variant			1-2	6e-06							
+37:5:176942683:T:C	DDX41	LoF	VUS	splice_donor_region_variant&intron_variant			1-2	4.45e-05							
+37:5:176942994:AAG:A	DDX41	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	2.5e-06							
+37:5:176943002:G:A	DDX41	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.0002515							
+37:14:95562525:C:T	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Ala1578Thr	0.58	1-2								
+37:14:95562851:A:G	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Leu1469Pro	0.525	1-2	6.7e-05							
+37:14:95570267:A:C	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Leu1156Val	0.044	1-2	2.2e-05							
+37:14:95570275:C:T	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Cys1153Tyr	0.085	1-2								
+37:14:95570411:T:C	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Ile1108Val	0.048	1-2								
+37:14:95578562:C:T	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Arg688Gln	0.227	1-2	8.1e-05							
+37:14:95592990:G:A	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Ala277Val	0.198	1-2	2.2e-05							
+37:14:95595675:A:C	DICER1	LoF	VUS	intron_variant			1-2	5e-06							
+37:14:95599767:C:A	DICER1	LoF	VUS	missense_variant	ENSP00000343745.3:p.Ser10Ile	0.086	1-2	2.95e-05							
+37:7:55242422:G:T	EGFR	GoF	VUS_PRI	missense_variant	ENSP00000275493.2:p.Trp731Leu	0.817	1-2	1.75e-05							
+37:7:55249071:C:T	EGFR	GoF	VUS	missense_variant	ENSP00000275493.2:p.Thr790Met	0.529	3-4	2.95e-05	0.024359066718962628	False	False	True	True	2	2
+37:7:55268045:G:A	EGFR	GoF	VUS	missense_variant	ENSP00000275493.2:p.Arg962His	0.543	5+	0.0006375	0.9773938859219252	False	False	True	True	2	2
+37:12:12037437:C:G	ETV6	LoF	VUS	missense_variant	ENSP00000379658.3:p.Asn356Lys	0.175	1-2								
+37:12:12044169:C:T	ETV6	LoF	VUS	3_prime_UTR_variant			1-2	9.3e-05							
+37:11:44130752:G:A	EXT2	LoF	VUS	missense_variant	ENSP00000431173.2:p.Arg182Gln	0.462	1-2	0.0007555							
+37:11:44135848:C:A	EXT2	LoF	VUS	missense_variant	ENSP00000431173.2:p.Pro247Gln	0.63	1-2	3.2e-05							
+37:11:44146455:C:A	EXT2	LoF	VUS	missense_variant	ENSP00000431173.2:p.Thr287Asn	0.336	1-2	1.85e-05							
+37:11:44146501:G:C	EXT2	LoF	VUS	missense_variant	ENSP00000431173.2:p.Lys302Asn	0.192	1-2	4.45e-05							
+37:11:44148357:T:C	EXT2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	5.2e-05							
+37:11:44193147:T:A	EXT2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	1.7e-05							
+37:10:90768709:T:A	FAS	LoF	VUS	missense_variant	ENSP00000498466.1:p.Phe133Tyr	0.421	1-2	1.5e-06							
+37:1:241671958:A:T	FH	LoF	VUS_PRI	missense_variant	ENSP00000355518.4:p.Ile228Asn	0.957	1-2	5e-07							
+37:17:17116985:G:A	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Ser575Leu	0.182	1-2	5.95e-05							
+37:17:17118513:A:G	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Val473Ala	0.279	1-2	9.15e-05							
+37:17:17118544:A:G	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Tyr463His	0.278	1-2	0.0008665							
+37:17:17119720:T:C	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Gln425Arg	0.277	1-2	7.45e-05							
+37:17:17119727:G:A	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.His423Tyr	0.211	1-2	0.0001255							
+37:17:17119801:C:G	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Gly398Ala	0.64	1-2	0.000149							
+37:17:17120457:C:T	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Val368Ile	0.351	1-2	2.2e-05							
+37:17:17122436:C:T	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Arg320Gln	0.217	5+	0.001498	0.9630925030047001	False	True	False	True	2	2
+37:17:17125878:C:T	FLCN	LoF	VUS_PRI	missense_variant	ENSP00000285071.4:p.Arg239His	0.895	1-2	0.0002235							
+37:17:17129643:A:G	FLCN	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	5e-07							
+37:17:17129644:T:C	FLCN	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	2.95e-05							
+37:17:17131247:C:T	FLCN	LoF	VUS	missense_variant	ENSP00000285071.4:p.Val69Ile	0.112	1-2	0.0030025							
+37:1:168054991:G:C	GPR161	LoF	VUS	missense_variant	ENSP00000506967.1:p.His456Gln	0.379	3-4	3.1e-05	0.02763574720592284	False	True	True	False	2	2
+37:1:168055019:G:A	GPR161	LoF	VUS	missense_variant	ENSP00000506967.1:p.Ser447Leu	0.1	1-2	6.95e-05							
+37:4:55564575:C:T	KIT	GoF	VUS	missense_variant	ENSP00000288135.6:p.Pro155Ser	0.114	1-2	8.05e-05							
+37:4:55602953:G:A	KIT	GoF	VUS	missense_variant	ENSP00000288135.6:p.Arg888Gln	0.551	1-2	0.0001175							
+37:22:21341840:CCGT:C	LZTR1	LoF	VUS_PRI	inframe_deletion	ENSP00000496779.1:p.Val125del		1-2	2.95e-05							
+37:22:21342407:G:A	LZTR1	LoF	VUS	missense_variant&splice_region_variant	ENSP00000496779.1:p.Arg170Gln	0.694	1-2	2.5e-05							
+37:22:21348203:C:G	LZTR1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	2.85e-05							
+37:22:21348966:G:A	LZTR1	LoF	VUS	missense_variant	ENSP00000496779.1:p.Val579Met	0.73	1-2	4.45e-05							
+37:22:21349225:G:A	LZTR1	LoF	VUS	missense_variant	ENSP00000496779.1:p.Glu618Lys	0.593	1-2	8.95e-05							
+37:22:21350124:C:T	LZTR1	LoF	VUS	missense_variant	ENSP00000496779.1:p.Arg678Trp	0.363	1-2	1.4e-05							
+37:22:21350151:G:A	LZTR1	LoF	VUS_PRI	missense_variant	ENSP00000496779.1:p.Ala687Thr	0.774	1-2	1.15e-05							
+37:22:21350283:C:T	LZTR1	LoF	VUS	missense_variant	ENSP00000496779.1:p.Pro701Ser	0.462	1-2	4e-06							
+37:14:65543280:C:T	MAX	LoF	VUS	missense_variant	ENSP00000351490.4:p.Ala133Thr	0.492	1-2	6.1e-05							
+37:14:65544319:A:C	MAX	LoF	VUS	intron_variant		0.29	3-4	0.0005375	0.9989366591200731	False	True	True	False	2	2
+37:14:65568305:A:G	MAX	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.001178							
+37:3:129152812:C:T	MBD4	LoF	VUS	missense_variant	ENSP00000394080.2:p.Arg425Gln	0.537	1-2	0.0003825							
+37:3:129152934:A:G	MBD4	LoF	VUS	missense_variant	ENSP00000394080.2:p.Leu410Pro	0.162	1-2	0.0003965							
+37:3:129156669:T:C	MBD4	LoF	VUS	missense_variant	ENSP00000394080.2:p.Thr77Ala	0.196	1-2	6.7e-05							
+37:3:129156797:G:GA	MBD4	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2								
+37:11:64572000:C:CCGG	MEN1	LoF	VUS_PRI	inframe_insertion	ENSP00000394933.3:p.Pro546dup		1-2								
+37:11:64577326:T:C	MEN1	LoF	VUS	missense_variant	ENSP00000394933.3:p.Ile86Val	0.52	1-2	2.5e-05							
+37:7:116397567:A:G	MET	GoF	VUS	missense_variant	ENSP00000380860.3:p.Thr647Ala	0.097	1-2								
+37:7:116409792:T:A	MET	GoF	VUS	missense_variant	ENSP00000380860.3:p.Leu893Ile	0.234	1-2	0.000301							
+37:7:116436002:C:G	MET	GoF	VUS	missense_variant	ENSP00000380860.3:p.Leu1333Val	0.683	1-2	2.65e-05							
+37:3:37035051:G:A	MLH1	LoF	VUS_PRI	missense_variant	ENSP00000231790.3:p.Ala5Thr	0.567	1-2								
+37:3:37035310:C:T	MLH1	LoF	VUS	intron_variant			1-2	2.5e-06							
+37:3:37050299:G:A	MLH1	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	1.85e-05							
+37:3:37053485:T:A	MLH1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			3-4	1.85e-05	0.007098481960779606	True	True	False	True	3	2
+37:3:37061845:C:A	MLH1	LoF	VUS_PRI	missense_variant	ENSP00000231790.3:p.Thr310Lys	0.811	1-2								
+37:3:37070428:G:A	MLH1	LoF	VUS	splice_donor_5th_base_variant&intron_variant			5+	0.000403	0.8399285813859894	False	False	True	True	2	2
+37:3:37081760:T:C	MLH1	LoF	VUS_PRI	missense_variant	ENSP00000231790.3:p.Tyr548His	0.796	1-2	4e-06							
+37:3:37081785:G:C	MLH1	LoF	VUS_PRI	missense_variant&splice_region_variant	ENSP00000231790.3:p.Ser556Thr	0.44	1-2	2.3e-05							
+37:3:37083821:C:T	MLH1	LoF	VUS	missense_variant&splice_region_variant	ENSP00000231790.3:p.Ser577Leu	0.143	1-2	0.000252							
+37:3:37090456:A:G	MLH1	LoF	VUS_PRI	missense_variant	ENSP00000231790.3:p.Tyr684Cys	0.933	1-2	8.95e-05							
+37:3:37092009:G:T	MLH1	LoF	VUS	missense_variant	ENSP00000231790.3:p.Trp712Cys	0.576	1-2								
+37:3:37092010:A:T	MLH1	LoF	VUS_PRI	stop_gained	ENSP00000231790.3:p.Lys713Ter		1-2								
+37:2:47672726:C:T	MSH2	LoF	VUS_PRI	missense_variant	ENSP00000233146.2:p.Pro439Leu	0.853	1-2								
+37:2:47693833:G:T	MSH2	LoF	VUS	missense_variant	ENSP00000233146.2:p.Ser516Ile	0.589	1-2	8.5e-06							
+37:2:47698126:G:C	MSH2	LoF	VUS	missense_variant	ENSP00000233146.2:p.Glu562Gln	0.704	1-2	5e-07							
+37:2:47702193:G:A	MSH2	LoF	VUS	missense_variant	ENSP00000233146.2:p.Asp597Asn	0.457	1-2								
+37:2:48010406:C:A	MSH6	LoF	VUS	missense_variant	ENSP00000234420.5:p.Pro12Thr	0.392	1-2	3.5e-06							
+37:2:48010505:G:GGCGGGGATGCGGCCTGGA	MSH6	LoF	VUS_PRI	inframe_insertion	ENSP00000234420.5:p.Gly46_Ser51dup		1-2								
+37:2:48025871:T:C	MSH6	LoF	VUS	missense_variant	ENSP00000234420.5:p.Val250Ala	0.448	1-2	0.0002155							
+37:2:48026951:A:G	MSH6	LoF	VUS	missense_variant	ENSP00000234420.5:p.Lys610Arg	0.349	1-2								
+37:2:48027633:C:G	MSH6	LoF	VUS	missense_variant	ENSP00000234420.5:p.His837Gln	0.731	1-2	0.00018							
+37:2:48028028:A:T	MSH6	LoF	VUS_PRI	missense_variant	ENSP00000234420.5:p.Tyr969Phe	0.516	1-2	2.15e-05							
+37:2:48033438:C:T	MSH6	LoF	VUS_PRI	missense_variant	ENSP00000234420.5:p.His1248Tyr	0.97	1-2	0.000191							
+37:9:21837973:T:G	MTAP	LoF	VUS	missense_variant	ENSP00000494373.1:p.Ile138Met	0.187	1-2	2.15e-05							
+37:17:29527555:A:G	NF1	LoF	VUS_PRI	missense_variant	ENSP00000351015.4:p.Asn335Ser	0.1	1-2	0.000173							
+37:17:29546013:T:C	NF1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.000218							
+37:17:29546036:A:C	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Gln514Pro	0.229	1-2	0.0008075							
+37:17:29553484:C:T	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Pro678Leu	0.141	1-2	0.001972							
+37:17:29575998:G:A	NF1	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	0.000176							
+37:17:29576117:G:A	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Val1364Met	0.528	1-2								
+37:17:29576140:A:C	NF1	LoF	VUS	splice_donor_region_variant&intron_variant			1-2	5e-07							
+37:17:29585395:G:A	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Gly1403Ser	0.615	1-2	8.95e-05							
+37:17:29587426:T:A	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Asp1490Glu	0.43	1-2								
+37:17:29588878:A:G	NF1	LoF	VUS	splice_donor_region_variant&intron_variant			1-2	2.95e-05							
+37:17:29665099:G:A	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Cys2254Tyr	0.659	1-2								
+37:17:29676201:C:T	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Thr2418Ile	0.072	1-2	5e-07							
+37:17:29684348:C:G	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Ala2644Gly	0.342	1-2	1.5e-06							
+37:17:29701148:G:A	NF1	LoF	VUS	missense_variant	ENSP00000351015.4:p.Arg2832His	0.347	1-2	3.45e-05							
+37:22:30067833:G:A	NF2	LoF	VUS	missense_variant	ENSP00000344666.5:p.Ala340Thr	0.336	1-2	8.1e-05							
+37:22:30077412:A:G	NF2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	2.5e-06							
+37:16:23640607:A:G	PALB2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	1.5e-05							
+37:16:23641001:C:G	PALB2	LoF	VUS	missense_variant	ENSP00000261584.4:p.Arg825Thr	0.03	1-2	0.0007805							
+37:16:23641417:C:A	PALB2	LoF	VUS	missense_variant	ENSP00000261584.4:p.Arg686Ser	0.105	1-2	5e-05							
+37:16:23647038:C:T	PALB2	LoF	VUS	missense_variant	ENSP00000261584.4:p.Asp277Asn	0.006	1-2	2.95e-05							
+37:9:36966625:A:G	PAX5	LoF	VUS_PRI	missense_variant	ENSP00000350844.4:p.Leu234Pro	0.922	1-2	3.5e-06							
+37:4:55127469:A:C	PDGFRA	GoF	VUS	missense_variant	ENSP00000257290.5:p.Glu86Ala	0.144	1-2	4e-06							
+37:7:6018266:A:T	PMS2	LoF	VUS_PRI	missense_variant	ENSP00000265849.7:p.Phe746Ile	0.874	1-2								
+37:7:6029479:C:G	PMS2	LoF	VUS	missense_variant	ENSP00000265849.7:p.Asp366His	0.475	1-2	5e-05							
+37:7:6043671:T:C	PMS2	LoF	VUS	missense_variant	ENSP00000265849.7:p.Tyr61Cys	0.381	1-2	1.5e-06							
+37:7:124486989:G:C	POT1	LoF	VUS	splice_region_variant&intron_variant			1-2								
+37:7:124503690:T:C	POT1	LoF	VUS	missense_variant	ENSP00000350249.3:p.Gln87Arg	0.079	1-2								
+37:7:124511009:T:C	POT1	LoF	VUS	missense_variant	ENSP00000350249.3:p.Ile71Val	0.036	1-2	4.1e-05							
+37:7:124532320:C:A	POT1	LoF	VUS_PRI	missense_variant&splice_region_variant	ENSP00000350249.3:p.Asp42Tyr	0.721	1-2								
+37:17:66511626:C:T	PRKAR1A	LoF	VUS	missense_variant	ENSP00000464977.2:p.Ala29Val	0.215	1-2	2.95e-05							
+37:9:98209289:G:T	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.His1417Asn	0.238	1-2	2.2e-05							
+37:9:98209619:G:A	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.Pro1307Ser	0.168	5+	0.000302	0.29374940146009637	False	False	True	True	2	2
+37:9:98209625:C:T	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.Asp1305Asn	0.227	1-2	3.45e-05							
+37:9:98209723:G:C	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.Pro1272Arg	0.604	1-2								
+37:9:98211581:G:A	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.Arg1192Cys	0.623	1-2	3.5e-06							
+37:9:98231341:G:C	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.His648Asp	0.719	1-2	8.95e-05							
+37:9:98239144:A:G	PTCH1	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	2.5e-05							
+37:9:98240362:C:T	PTCH1	LoF	VUS_PRI	missense_variant	ENSP00000332353.6:p.Arg441His	0.786	1-2	6.7e-05							
+37:9:98248052:C:T	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.Ala167Thr	0.369	1-2	0.000388							
+37:9:98270538:T:G	PTCH1	LoF	VUS	missense_variant	ENSP00000332353.6:p.Thr36Pro	0.292	1-2	5e-07							
+37:10:89711995:A:G	PTEN	LoF	VUS_PRI	missense_variant	ENSP00000361021.3:p.Met205Val	0.542	1-2	3.75e-05							
+37:17:56787260:G:A	RAD51C	LoF	VUS	missense_variant	ENSP00000336701.4:p.Arg249His	0.438	1-2	0.000173							
+37:17:56787286:C:T	RAD51C	LoF	VUS_PRI	missense_variant	ENSP00000336701.4:p.Arg258Cys	0.532	1-2	2.2e-05							
+37:17:33428251:C:T	RAD51D	LoF	VUS	missense_variant	ENSP00000338790.6:p.Arg291His	0.223	1-2	3.75e-05							
+37:17:33434141:C:T	RAD51D	LoF	VUS	missense_variant&splice_region_variant	ENSP00000338790.6:p.Val116Ile	0.178	1-2	3.8e-05							
+37:17:33445581:C:T	RAD51D	LoF	VUS	missense_variant	ENSP00000338790.6:p.Gly68Ser	0.282	1-2	2.75e-05							
+37:17:33445598:G:A	RAD51D	LoF	VUS	missense_variant	ENSP00000338790.6:p.Ser62Leu	0.2	1-2	8.25e-05							
+37:13:48941631:T:A	RB1	LoF	VUS	missense_variant&splice_region_variant	ENSP00000267163.4:p.Val314Asp	0.695	1-2	1.25e-05							
+37:13:48941714:A:T	RB1	LoF	VUS	missense_variant	ENSP00000267163.4:p.Thr342Ser	0.294	1-2	3e-05							
+37:13:48947638:A:G	RB1	LoF	VUS	intron_variant			1-2	2.4e-05							
+37:13:48953718:G:GT	RB1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.000399							
+37:13:49039402:C:T	RB1	LoF	VUS	missense_variant	ENSP00000267163.4:p.Pro796Leu	0.75	1-2								
+37:13:49050833:G:T	RB1	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	2.2e-05							
+37:13:49054146:C:A	RB1	LoF	VUS	missense_variant	ENSP00000267163.4:p.Thr909Lys	0.5	1-2	1.4e-05							
+37:10:43606796:G:A	RET	GoF	VUS	missense_variant	ENSP00000347942.3:p.Asp469Asn	0.305	1-2								
+37:10:43615113:G:A	RET	GoF	VUS	missense_variant	ENSP00000347942.3:p.Glu843Lys	0.613	5+	2.3e-05	0.0001392434169788752	True	False	True	False	2	1
+37:10:43622165:T:C	RET	GoF	VUS_PRI	missense_variant	ENSP00000347942.3:p.Leu1061Pro	0.94	1-2	7e-06							
+37:17:56434943:G:A	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Arg732Cys	0.019	3-4	0.000173	0.48290626931928055	False	True	False	True	2	2
+37:17:56435257:A:C	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Val627Gly	0.045	1-2	0.0003525							
+37:17:56435477:G:A	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Arg554Trp	0.131	3-4	0.0035305	1.0	False	False	True	True	2	2
+37:17:56435495:C:T	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Val548Ile	0.036	1-2	2.95e-05							
+37:17:56435827:C:T	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Arg437Gln	0.098	1-2	8.95e-05							
+37:17:56436049:C:T	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Arg363Gln	0.035	1-2	5.6e-05							
+37:17:56439919:G:A	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Arg225Cys	0.111	1-2	7.6e-05							
+37:17:56440647:G:A	RNF43	LoF	VUS	missense_variant	ENSP00000385328.2:p.Pro191Ser	0.092	1-2	1.85e-05							
+37:17:56448398:CAGAG:C	RNF43	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	5e-07							
+37:21:36171666:G:A	RUNX1	LoF	VUS	missense_variant	ENSP00000501943.1:p.Thr300Met	0.423	1-2	2.2e-05							
+37:21:36231888:G:A	RUNX1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	1.15e-05							
+37:21:36259310:G:A	RUNX1	LoF	VUS	missense_variant	ENSP00000501943.1:p.Pro61Ser	0.379	1-2	1.5e-06							
+37:7:92731346:T:G	SAMD9	GoF	VUS	missense_variant	ENSP00000369292.2:p.Gln1355His	0.028	1-2	1.15e-05							
+37:7:92763124:A:C	SAMD9L	GoF	VUS	missense_variant	ENSP00000326247.4:p.Leu721Val	0.244	1-2	0.0001005							
+37:7:92765042:T:G	SAMD9L	GoF	VUS	missense_variant	ENSP00000326247.4:p.Glu81Asp	0.067	1-2								
+37:5:225592:A:G	SDHA	LoF	VUS_PRI	missense_variant	ENSP00000264932.6:p.Tyr124Cys	0.837	1-2	2.95e-05							
+37:5:235428:G:T	SDHA	LoF	VUS_PRI	missense_variant	ENSP00000264932.6:p.Gly412Cys	0.96	1-2	1.05e-05							
+37:1:17350572:G:A	SDHB	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	0.0009325							
+37:1:161326517:T:G	SDHC	LoF	VUS	missense_variant	ENSP00000356953.3:p.Ser98Ala	0.285	1-2	5.9e-05							
+37:1:161332203:A:G	SDHC	LoF	VUS	missense_variant	ENSP00000356953.3:p.Met164Val	0.238	1-2	0.0001275							
+37:11:111957666:G:A	SDHD	LoF	VUS	missense_variant	ENSP00000364699.3:p.Gly12Asp	0.443	1-2								
+37:11:111959638:A:G	SDHD	LoF	VUS_PRI	missense_variant	ENSP00000364699.3:p.Ser73Gly	0.85	1-2	5e-05							
+37:11:111965614:T:G	SDHD	LoF	VUS_PRI	missense_variant	ENSP00000364699.3:p.Leu134Val	0.371	1-2	0.0002415							
+37:12:111886092:T:C	SH2B3	LoF	VUS	missense_variant	ENSP00000345492.2:p.Tyr572His	0.453	1-2								
+37:18:48581231:A:G	SMAD4	LoF	VUS	missense_variant	ENSP00000341551.3:p.Ile179Val	0.127	1-2	1.5e-05							
+37:18:48581268:C:T	SMAD4	LoF	VUS	missense_variant	ENSP00000341551.3:p.Ser191Leu	0.165	1-2	2.95e-05							
+37:18:48584734:G:A	SMAD4	LoF	VUS	missense_variant	ENSP00000341551.3:p.Ser271Asn	0.216	1-2	2.3e-05							
+37:19:11097649:C:T	SMARCA4	LoF	VUS	missense_variant	ENSP00000343896.4:p.Pro277Ser	0.149	1-2	2.5e-06							
+37:19:11097684:G:A	SMARCA4	LoF	VUS	splice_donor_5th_base_variant&intron_variant			1-2	6.7e-05							
+37:19:11100025:A:T	SMARCA4	LoF	VUS	missense_variant	ENSP00000343896.4:p.Glu384Val	0.756	1-2								
+37:19:11113739:C:T	SMARCA4	LoF	VUS	missense_variant	ENSP00000343896.4:p.Pro616Leu	0.302	1-2	5.95e-05							
+37:19:11141465:G:C	SMARCA4	LoF	VUS	missense_variant	ENSP00000343896.4:p.Glu1148Gln	0.264	1-2								
+37:19:11169019:G:A	SMARCA4	LoF	VUS	missense_variant	ENSP00000343896.4:p.Val1505Met	0.226	3-4	4.3e-05	0.061653888253467924	False	True	True	False	2	2
+37:19:11172463:C:T	SMARCA4	LoF	VUS	missense_variant	ENSP00000343896.4:p.Arg1639Cys	0.449	1-2	3.4e-05							
+37:17:38787055:C:T	SMARCE1	LoF	VUS	missense_variant	ENSP00000323967.6:p.Arg313His	0.022	1-2	0.0011335							
+37:17:38787124:G:A	SMARCE1	LoF	VUS	missense_variant	ENSP00000323967.6:p.Ala290Val	0.323	1-2	1.5e-06							
+37:17:38787170:C:T	SMARCE1	LoF	VUS	missense_variant	ENSP00000323967.6:p.Gly275Ser	0.046	1-2	0.0001275							
+37:17:38792251:C:T	SMARCE1	LoF	VUS	missense_variant	ENSP00000323967.6:p.Arg158Gln	0.228	1-2	5e-07							
+37:17:38792269:G:A	SMARCE1	LoF	VUS	missense_variant	ENSP00000323967.6:p.Ala152Val	0.245	1-2	3.1e-05							
+37:19:1207109:T:C	STK11	LoF	VUS	missense_variant	ENSP00000324856.6:p.Val66Ala	0.351	1-2								
+37:19:1220367:C:T	STK11	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	6e-05							
+37:19:1220599:C:T	STK11	LoF	VUS	missense_variant	ENSP00000324856.6:p.Ala206Val	0.143	1-2	3e-05							
+37:19:1226495:G:T	STK11	LoF	VUS	missense_variant	ENSP00000324856.6:p.Arg384Leu	0.09	1-2								
+37:10:104309720:C:G	SUFU	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2	4e-05							
+37:10:104353459:C:G	SUFU	LoF	VUS	missense_variant	ENSP00000358918.4:p.Leu222Val	0.561	1-2	2.2e-05							
+37:10:104359180:G:A	SUFU	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	1.85e-05							
+37:10:104359271:G:A	SUFU	LoF	VUS	missense_variant	ENSP00000358918.4:p.Arg331Gln	0.303	3-4	0.000173	0.6956865491042713	False	True	True	False	2	2
+37:10:104359295:G:C	SUFU	LoF	VUS	missense_variant	ENSP00000358918.4:p.Arg339Pro	0.308	1-2	5e-07							
+37:10:104389844:A:G	SUFU	LoF	VUS	missense_variant	ENSP00000358918.4:p.Ser463Gly	0.151	1-2	5e-07							
+37:5:1293665:G:T	TERT	LoF	VUS	missense_variant	ENSP00000309572.5:p.Arg446Ser	0.221	1-2	0.002212							
+37:17:7573940:T:C	TP53	LoF	VUS	missense_variant	ENSP00000269305.4:p.Arg363Gly	0.328	1-2	3.5e-06							
+37:17:7574027:C:G	TP53	LoF	VUS_PRI	missense_variant	ENSP00000269305.4:p.Gly334Arg	0.957	1-2	7.65e-05							
+37:17:7574030:G:C	TP53	LoF	VUS_PRI	missense_variant	ENSP00000269305.4:p.Arg333Gly	0.855	1-2								
+37:17:7577108:C:A	TP53	LoF	VUS_PRI	missense_variant	ENSP00000269305.4:p.Cys277Phe	0.932	1-2	5e-07							
+37:17:7577138:C:T	TP53	LoF	VUS_PRI	missense_variant	ENSP00000269305.4:p.Arg267Gln	0.902	1-2	5e-06							
+37:17:7578371:C:T	TP53	LoF	VUS	missense_variant&splice_region_variant	ENSP00000269305.4:p.Gly187Ser	0.649	1-2								
+37:17:7579458:G:T	TP53	LoF	VUS	missense_variant	ENSP00000269305.4:p.Pro77Thr	0.305	1-2								
+37:17:7579595:A:C	TP53	LoF	VUS	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant			1-2								
+37:17:7579909:C:T	TP53	LoF	VUS	missense_variant	ENSP00000269305.4:p.Glu2Lys	0.547	1-2	2.5e-05							
+37:9:135771839:C:A	TSC1	LoF	VUS_PRI	missense_variant	ENSP00000298552.3:p.Arg1093Leu	0.797	1-2	1.85e-05							
+37:9:135771933:G:A	TSC1	LoF	VUS	missense_variant	ENSP00000298552.3:p.Arg1062Trp	0.681	3-4	0.0004245	0.9927489096608572	False	True	True	False	2	2
+37:9:135781251:A:G	TSC1	LoF	VUS	missense_variant	ENSP00000298552.3:p.Cys572Arg	0.181	1-2	3.45e-05							
+37:9:135782201:C:G	TSC1	LoF	VUS	missense_variant	ENSP00000298552.3:p.Gly452Ala	0.197	1-2	8e-06							
+37:9:135787699:T:C	TSC1	LoF	VUS	missense_variant	ENSP00000298552.3:p.Ser295Gly	0.396	1-2	0.0001255							
+37:9:135797301:G:A	TSC1	LoF	VUS_PRI	missense_variant	ENSP00000298552.3:p.Arg190Cys	0.779	1-2	9.35e-05							
+37:9:135797337:C:T	TSC1	LoF	VUS	missense_variant	ENSP00000298552.3:p.Val178Ile	0.365	1-2	0.0002055							
+37:9:135797345:A:G	TSC1	LoF	VUS	missense_variant	ENSP00000298552.3:p.Val175Ala	0.455	1-2	2.5e-05							
+37:9:135804196:G:A	TSC1	LoF	VUS	missense_variant	ENSP00000298552.3:p.Arg22Trp	0.471	1-2	0.000151							
+37:16:2098713:G:A	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Gly33Ser	0.151	1-2								
+37:16:2106709:T:C	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Leu238Pro	0.54	1-2	0.0							
+37:16:2108731:C:A	TSC2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	2.6e-05							
+37:16:2121586:C:T	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Arg639Trp	0.591	1-2	0.000306							
+37:16:2121868:C:T	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Pro677Leu	0.457	1-2	0.0001755							
+37:16:2122297:G:C	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Arg718Pro	0.767	3-4	0.0039405	1.0	False	False	True	True	2	2
+37:16:2122881:G:A	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Arg751Gln	0.456	1-2	4.45e-05							
+37:16:2122944:C:T	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Ala772Val	0.584	1-2	1.15e-05							
+37:16:2122970:G:A	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Asp781Asn	0.653	1-2								
+37:16:2124186:T:A	TSC2	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	0.0008945							
+37:16:2124217:G:T	TSC2	LoF	VUS_PRI	missense_variant	ENSP00000219476.3:p.Cys791Phe	0.893	1-2	0.0							
+37:16:2126161:T:G	TSC2	LoF	VUS_PRI	missense_variant	ENSP00000219476.3:p.Phe911Cys	0.603	1-2	4e-06							
+37:16:2129337:C:A	TSC2	LoF	VUS	missense_variant	ENSP00000219476.3:p.Asn1064Lys	0.666	1-2	8.95e-05							
+37:16:2136747:G:A	TSC2	LoF	VUS_PRI	missense_variant	ENSP00000219476.3:p.Ala1622Thr	0.87	1-2	7.55e-05							
+37:3:10188233:G:A	VHL	LoF	VUS_PRI	missense_variant	ENSP00000256474.3:p.Asp126Asn	0.716	1-2	4.45e-05							
+37:3:10191569:C:G	VHL	LoF	VUS_PRI	missense_variant	ENSP00000256474.3:p.Leu188Val	0.796	1-2	2.95e-05							
+37:11:32410747:A:G	WT1	LoF	VUS	intron_variant			1-2	5e-05							
+37:11:32450165:C:T	WT1	LoF	VUS	missense_variant&splice_region_variant	ENSP00000415516.5:p.Gly221Asp	0.705	1-2	1.15e-05							
+37:11:32450182:G:A	WT1	LoF	VUS	splice_polypyrimidine_tract_variant&intron_variant			1-2	3.2e-05							
+37:11:32456320:C:T	WT1	LoF	VUS	missense_variant	ENSP00000415516.5:p.Gly196Asp	0.574	1-2	4.45e-05							

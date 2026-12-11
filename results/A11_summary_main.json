@@ -1,0 +1,27 @@
+{
+  "pairs_2018_fdr_lt_0.05": 28,
+  "pairs_2018_fdr_lt_0.15": 45,
+  "2018_pairs_fdr_lt_0.05_tested_2026": 23,
+  "2018_pairs_fdr_lt_0.05_replicated_fdr_tcga_lt_0.05": 11,
+  "2018_pairs_fdr_lt_0.05_replicated_fdr_tcga_lt_0.15": 13,
+  "2018_pairs_fdr_lt_0.05_replicated_fdr_gnomad_lt_0.05": 17,
+  "2018_pairs_fdr_lt_0.05_replicated_fdr_gnomad_lt_0.15": 19,
+  "2018_pairs_fdr_lt_0.05_replicated_fdr_max_lt_0.05": 11,
+  "2018_pairs_fdr_lt_0.05_replicated_fdr_max_lt_0.15": 12,
+  "2018_pairs_fdr_lt_0.15_tested_2026": 30,
+  "2018_pairs_fdr_lt_0.15_replicated_fdr_tcga_lt_0.05": 11,
+  "2018_pairs_fdr_lt_0.15_replicated_fdr_tcga_lt_0.15": 13,
+  "2018_pairs_fdr_lt_0.15_replicated_fdr_gnomad_lt_0.05": 17,
+  "2018_pairs_fdr_lt_0.15_replicated_fdr_gnomad_lt_0.15": 19,
+  "2018_pairs_fdr_lt_0.15_replicated_fdr_max_lt_0.05": 11,
+  "2018_pairs_fdr_lt_0.15_replicated_fdr_max_lt_0.15": 12,
+  "2026_pairs_fdr_max_lt_0.05": 11,
+  "2026_pairs_fdr_max_lt_0.05_not_in_2018_table": 0,
+  "2026_pairs_fdr_gnomad_lt_0.05": 19,
+  "2026_gnomad_pairs_not_in_2018_table": [
+    "RAD51D-OV",
+    "CDKN2A-SKCM"
+  ],
+  "2026_new_pairs": [],
+  "carrier_freq_correlation_2018_2026": 0.9393153889877772
+}

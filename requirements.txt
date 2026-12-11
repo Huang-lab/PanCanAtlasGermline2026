@@ -1,0 +1,12 @@
+crossmap==0.7.4
+lifelines==0.30.0
+matplotlib==3.11.2
+numpy==2.5.5
+openpyxl==3.1.5
+pandas==3.1.1
+pyarrow==26.0.1
+pypdf==7.1.1
+scipy==1.18.1
+statsmodels==0.15.0
+pytest==9.2.0
+pyyaml==6.0.4

@@ -1,0 +1,46 @@
+{
+  "exome_genes_covered": 17402,
+  "cancers_covered": 33,
+  "exome_gene_cancer_rows": 551804,
+  "panel_genes_covered": 184,
+  "panel_wgd_rows": 17496,
+  "exome_loh_bin_distribution": {
+    "<10%": 250523,
+    "10-20%": 132249,
+    "20-40%": 113620,
+    "40-60%": 32634,
+    ">60%": 22778
+  },
+  "panel_loh_bin_distribution": {
+    "<10%": 2639,
+    "10-20%": 1446,
+    "20-40%": 1222,
+    "40-60%": 337,
+    ">60%": 256
+  },
+  "panel_frac_bg_lt20_segment_informative": 0.6923728813559322,
+  "panel_frac_bg_lt60_loss_of_wt_informative": 0.9566101694915254,
+  "panel_frac_bg_ge60_uninformative_even_with_loss_of_wt": 0.04338983050847458,
+  "bin_points_segment_loss_of_wt": {
+    "<10%": [
+      1,
+      1
+    ],
+    "10-20%": [
+      1,
+      1
+    ],
+    "20-40%": [
+      0,
+      1
+    ],
+    "40-60%": [
+      0,
+      1
+    ],
+    ">60%": [
+      0,
+      0
+    ]
+  }
+}

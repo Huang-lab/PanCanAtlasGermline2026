@@ -1,0 +1,42 @@
+gene	hgvsc	hgvsp	hgvsp_one_letter	consequence	allele_status	carriers	expected_gnomad	fold	p_excess	gnomad_ac	in_gnomad_table	gnomad_filter	in_2018_table	class_2018	tier_basis	fdr_excess
+BRCA1	c.5266dup	p.Gln1756ProfsTer74	p.Q1756Pfs*74	frameshift_variant	biallelic	14	1.0510467280735436	13.320054785442798	8.654351036636194e-12	101.0	True	PASS	True	Likely Pathogenic	clinvar+engine	6.437106301050001e-08
+BRCA1	c.68_69del	p.Glu23ValfsTer17	p.E23Vfs*17	frameshift_variant	biallelic	10	0.7830762366675789	12.770148718285098	1.1750509905594489e-08	169.0	True	PASS	True	Pathogenic	clinvar+engine	2.185007316945295e-05
+CHEK2	c.444+1G>A [multi-allelic]	multiallelic site (1 P/LP alleles) [multi-allelic]	p.?*	splice_donor_variant	multiallelic_site_pooled	10	1.766907477383136	5.65960590919589	1.658884676097282e-05	133.0	True	PASS	True	Likely Pathogenic	clinvar+engine	0.012084799567841885
+ATM	c.5932G>T	p.Glu1978Ter	p.E1978*	stop_gained	biallelic	8	0.34306402271297376	23.319262500146337	3.5099518224446232e-09	22.0	True	PASS	True	Pathogenic	clinvar+engine	1.3053510827671553e-05
+BRIP1	c.2392C>T	p.Arg798Ter	p.R798*	stop_gained	biallelic	8	6.519104769578796	1.2271623609014166	0.33003801547305134	433.0	True	PASS	True	Pathogenic	clinvar+engine	1.0
+PALB2	c.509_510del	p.Arg170IlefsTer14	p.R170Ifs*14	frameshift_variant	biallelic	6	0.434123599602219	13.82094870100983	6.417787654016844e-06	28.0	True	PASS	True	Pathogenic	clinvar+engine	0.005303944952286365
+POT1	c.1087C>T	p.Arg363Ter	p.R363*	stop_gained	biallelic	5	0.5898567569412642	8.47663426952636	0.0003652788020227089	41.0	True	PASS	True	Likely Pathogenic	clinvar+engine	0.15982021937911228
+SDHA	c.91C>T	p.Arg31Ter	p.R31*	stop_gained	biallelic	5	9.737883135246062	0.5134586162676985	0.9653803607883717	614.0	True	PASS	True	Pathogenic	clinvar+engine	1.0
+TP53	c.1010G>A	p.Arg337His	p.R337H	missense_variant	biallelic	4	0.020100484540540142	199.00017792767653	7.611809151401155e-09	3.0	True	PASS	True	Prioritized VUS	clinvar	1.8872212156040597e-05
+BRCA2	c.1813dup	p.Ile605AsnfsTer11	p.I605Nfs*11	frameshift_variant	biallelic	4	0.2701027862301396	14.80917711301142	0.00017885073033737514	18.0	True	PASS	False		clinvar+engine	0.09502083801781402
+PALB2	c.758dup	p.Ser254IlefsTer3	p.S254Ifs*3	frameshift_variant	biallelic	4	0.28849825723249456	13.864901779203768	0.00022941242606262032	18.0	True	PASS	True	Pathogenic	clinvar+engine	0.11375797500358466
+BRCA1	c.181T>G	p.Cys61Gly	p.C61G	missense_variant	biallelic	4	0.37389678864758236	10.698139490495098	0.0006049474249454487	25.0	True	PASS	True	Pathogenic	clinvar	0.2499777192635693
+BRCA2	c.658_659del	p.Val220IlefsTer4	p.V220Ifs*4	frameshift_variant	biallelic	4	0.4818330084333421	8.301631332825902	0.0015323248994060057	34.0	True	PASS	True	Likely Pathogenic	clinvar+engine	0.4955405479035596
+ATM	c.8147T>C	p.Val2716Ala	p.V2716A	missense_variant	biallelic	4	0.5783993431160173	6.9156371762989135	0.0029494810363475633	37.0	True	PASS	True	Pathogenic	clinvar	0.9140933311813823
+LZTR1	c.628C>T	p.Arg210Ter	p.R210*	stop_gained	biallelic	4	2.1204652244267326	1.8863784955876366	0.16524214298760215	135.0	True	PASS	False		clinvar+engine	1.0
+RET	c.2410G>A	p.Val804Met	p.V804M	missense_variant	biallelic	4	2.4956222871641605	1.6028066508996048	0.24148848474133106	181.0	True	PASS	True	Pathogenic	clinvar	1.0
+PMS2	c.137G>T	p.Ser46Ile	p.S46I	missense_variant	biallelic	4	6.436108217589416	0.6214935897237233	0.8836774757170921	429.0	True	PASS	False		clinvar	1.0
+BRCA1	c.2457del	p.Asp821IlefsTer25	p.D821Ifs*25	frameshift_variant	biallelic	3	0.0	inf	1.4681564775287137e-06	0.0	False	absent	True	Pathogenic	clinvar+engine	0.0013650184849823216
+RET	c.1852T>C [multi-allelic]	p.Cys618Arg [multi-allelic]	p.C618R*	missense_variant	multiallelic_site_pooled	3	0.01602976138200396	187.15188133542605	1.4681564775287137e-06	1.0	True	PASS	True	Pathogenic	clinvar	0.0013650184849823216
+MET	c.3281A>G	p.His1094Arg	p.H1094R	missense_variant	biallelic	3	0.016030158643096426	187.14724331764396	1.4681564775287137e-06	1.0	True	PASS	True	Pathogenic	clinvar	0.0013650184849823216
+VHL	c.292T>C	p.Tyr98His	p.Y98H	missense_variant	biallelic	3	0.01604613213445938	186.96094328909595	1.4681564775287137e-06	1.0	True	PASS	True	Pathogenic	clinvar+engine	0.0013650184849823216
+SDHB	c.418G>T	p.Val140Phe	p.V140F	missense_variant	biallelic	3	0.04808282457516588	62.39234126751902	1.7872115521142878e-05	3.0	True	PASS	False		clinvar	0.012084799567841885
+TP53	c.473G>A [multi-allelic]	p.Arg158His [multi-allelic]	p.R158H*	missense_variant	multiallelic_site_pooled	3	0.0982010552577679	30.549569881151495	0.00014665269111186136	7.0	True	PASS	True	Pathogenic	clinvar	0.09090022637416874
+DDX41	c.475C>T	p.Arg159Ter	p.R159*	stop_gained	biallelic	3	0.1015327548606576	29.54711515625835	0.00016168895060905805	8.0	True	PASS	False		clinvar+engine	0.09251095497155183
+FH	c.698G>A	p.Arg233His	p.R233H	missense_variant	biallelic	3	0.13102212659085177	22.896895952301435	0.0003398966229781991	10.0	True	PASS	False		clinvar	0.15800944260699032
+SDHB	c.380T>G	p.Ile127Ser	p.I127S	missense_variant	biallelic	3	0.1763043502732211	17.01602935690958	0.000800695564797937	11.0	True	PASS	False		clinvar	0.30489575569685073
+BRCA1	c.4035del	p.Glu1346LysfsTer20	p.E1346Kfs*20	frameshift_variant	biallelic	3	0.1777620858970974	16.876489634221745	0.0008198326316129356	12.0	True	PASS	True	Pathogenic	clinvar+engine	0.30489575569685073
+PMS2	c.2T>C [multi-allelic]	p.Met1? [multi-allelic]	p.M1?*	start_lost	multiallelic_site_pooled	3	0.21044731523309435	14.255349357520473	0.0013276900378785782	14.0	True	PASS	True	Pathogenic	clinvar	0.46098766588802564
+PALB2	c.2257C>T	p.Arg753Ter	p.R753*	stop_gained	biallelic	3	0.2124266600740119	14.122521151322369	0.0013635021039979246	15.0	True	PASS	True	Pathogenic	clinvar+engine	0.46098766588802564
+BRCA1	c.3756_3759del	p.Ser1253ArgfsTer10	p.S1253Rfs*10	frameshift_variant	biallelic	3	0.3219570696473464	9.318012501747612	0.004377576096280253	21.0	True	PASS	False		clinvar+engine	1.0
+RAD51D	c.556C>T	p.Arg186Ter	p.R186*	stop_gained	biallelic	3	0.6436212979869683	4.661126052514102	0.02764350258579985	46.0	True	PASS	False		clinvar+engine	1.0
+RAD51C	c.1026+5_1026+7del		p.?	splice_donor_5th_base_variant	biallelic	3	0.6632159686337757	4.523413400585027	0.029819767987080747	44.0	True	PASS	False		clinvar	1.0
+BRCA1	c.4065_4068del	p.Asn1355LysfsTer10	p.N1355Kfs*10	frameshift_variant	biallelic	3	0.7764072866310263	3.8639513714735347	0.044090606283842815	50.0	True	PASS	True	Pathogenic	clinvar+engine	1.0
+ATM	c.5623C>T	p.Arg1875Ter	p.R1875*	stop_gained	biallelic	3	0.9554223168898949	3.1399727083680076	0.07228723426003815	61.0	True	PASS	True	Pathogenic	clinvar+engine	1.0
+LZTR1	c.791+1G>A [multi-allelic]	multiallelic site (4 P/LP alleles) [multi-allelic]	p.?*	splice_donor_variant	multiallelic_site_pooled	3	0.9844049998917924	3.04752617096598	0.07745534036244982	74.0	True	PASS	False		clinvar+engine	1.0
+ATM	c.1564_1565del	p.Glu522IlefsTer43	p.E522Ifs*43	frameshift_variant	biallelic	3	1.2688151097023996	2.3644106828958313	0.13576729862204473	80.0	True	PASS	True	Pathogenic	clinvar+engine	1.0
+LZTR1	c.2387T>C	p.Ile796Thr	p.I796T	missense_variant	biallelic	3	1.379079091116047	2.1753647193448424	0.16146938458146828	88.0	True	PASS	False		clinvar	1.0
+ATM	c.7271T>G	p.Val2424Gly	p.V2424G	missense_variant	biallelic	3	1.483290095827864	2.022530864622014	0.18697045924871922	95.0	True	PASS	False		clinvar	1.0
+LZTR1	c.1084C>T	p.Arg362Ter	p.R362*	stop_gained	biallelic	3	1.6793033382162608	1.7864550922566318	0.2373235717135468	109.0	True	PASS	False		clinvar+engine	1.0
+DDX41	c.415_418dup	p.Asp140GlyfsTer2	p.D140Gfs*2	stop_gained	biallelic	3	4.929452431512568	0.6085868647036463	0.8692790206033296	314.0	True	PASS	False		clinvar	1.0
+CHEK2	c.1263del	p.Ser422ValfsTer15	p.S422Vfs*15	frameshift_variant	biallelic	3	5.760259968332317	0.5208098274197416	0.9264389137234803	346.0	False	AS_VQSR	True	Pathogenic	clinvar+engine	1.0

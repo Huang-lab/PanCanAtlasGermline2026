@@ -1,0 +1,15 @@
+group	finding	n	estimate	detail	p
+discovery_08	LOH at locus, dominant TSG P/LP carriers (observed/expected)	359	1.648019325693671	146 observed, 88.6 expected	1.0932167731126464e-15
+discovery_08	truncating TSG carriers in bottom expression quartile	274	0.5474452554744526	150 of 274	9.266646645718117e-26
+discovery_08	HRD score shift (SD), strong HR gene carriers	109	0.5903091342887743	se 0.099	2.920428690221526e-09
+discovery_08	mutation burden shift (SD), mismatch repair carriers	20	0.8516179289037276	se 0.217	8.98234696633967e-05
+discovery_08	likelihood ratio of two or more tumor evidence lines	321	5.8408529380169725	95% interval 4.3 to 8.0; 1195 benign-like	
+discovery_08	missense-matched likelihood ratio of two or more tumor evidence lines	59	5.238164815897136	95% interval 2.9 to 8.4; 1195 benign-like	
+discovery_08	within-gene likelihood ratio of two or more tumor evidence lines between missense variants	33	2.6855519649431443	95% interval 1.2 to 4.7; 335 shared benign-like in 15 genes	
+replication_09_10_other	LOH at locus, dominant TSG P/LP carriers (observed/expected)	317	1.5066717221752115	168 observed, 111.5 expected	1.2081363516452546e-15
+replication_09_10_other	truncating TSG carriers in bottom expression quartile	232	0.5905172413793104	137 of 232	4.63274733713548e-28
+replication_09_10_other	HRD score shift (SD), strong HR gene carriers	140	1.010064315457944	se 0.087	1.028978909891512e-30
+replication_09_10_other	mutation burden shift (SD), mismatch repair carriers	28	0.3498036060292427	se 0.189	0.0641426695884796
+replication_09_10_other	likelihood ratio of two or more tumor evidence lines	287	4.748475609756097	95% interval 3.6 to 6.5; 980 benign-like	
+replication_09_10_other	missense-matched likelihood ratio of two or more tumor evidence lines	44	3.1321022727272725	95% interval 1.3 to 5.4; 980 benign-like	
+replication_09_10_other	within-gene likelihood ratio of two or more tumor evidence lines between missense variants	29	4.507920990342009	95% interval 1.5 to 9.2; 292 shared benign-like in 14 genes	

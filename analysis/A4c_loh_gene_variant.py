@@ -251,6 +251,32 @@ def _summarize_group(df: pd.DataFrame, min_dual: int = 1) -> dict:
     }
 
 
+_VARIANT_FLOAT_EXPECT_COLS = (
+    "loh_expected",
+    "loh_baseline",
+    "loh_fold",
+    "loh_wgd_expected",
+    "loh_wgd_fold",
+    "biallelic_expected",
+    "biallelic_fold",
+    "del_expected",
+    "cn_expected",
+    "amp_expected",
+    "amp_wgd_expected",
+)
+
+
+def coarsen_suppressed_variant_expectations(st: dict, n_cancers: int, top_ca: str, digits: int = 2) -> dict:
+    """Round variant-level expected counts and folds when sub-3 cancer strata exist so full-precision floats cannot invert cancer types."""
+    out = dict(st)
+    if n_cancers > 1 or not top_ca:
+        for k in _VARIANT_FLOAT_EXPECT_COLS:
+            val = out.get(k)
+            if val is not None and pd.notna(val) and np.isfinite(float(val)):
+                out[k] = round(float(val), digits)
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="main")
@@ -402,7 +428,7 @@ def main() -> int:
                     "spliceai_max": r["spliceai_max"],
                     "n_cancers": int(ca_counts.size),
                     "top_cancer_ge3": top_ca,
-                    **st,
+                    **coarsen_suppressed_variant_expectations(st, int(ca_counts.size), top_ca),
                 }
             )
         vdf = pd.DataFrame(v_rows).sort_values("loh_p") if v_rows else pd.DataFrame()

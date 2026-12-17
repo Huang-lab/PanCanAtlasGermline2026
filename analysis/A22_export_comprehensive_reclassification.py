@@ -300,6 +300,16 @@ def input_files() -> dict[str, Path]:
     return {CANDIDATES.name: CANDIDATES, GNOMAD.name: GNOMAD}
 
 
+def build_gnomad_table(gnomad: pd.DataFrame) -> pd.DataFrame:
+    """Apply the same primary-set off-mechanism tier rule to gnomAD as build_tcga_table applies to the cohort."""
+    out = gnomad.copy()
+    if PRIMARY_SET != "v1" and {"tier", "gene", "consequence"} <= set(out.columns):
+        hgvsp = out["hgvsp"] if "hgvsp" in out.columns else None
+        off = (out["tier"] == "P/LP") & off_mechanism(out["gene"], out["consequence"], hgvsp)
+        out.loc[off, "tier"] = OFF_MECHANISM_TIER
+    return out
+
+
 def write_release(out_dir: Path, cand: pd.DataFrame, n_carriers: pd.Series, class_2018: pd.Series, panel: pd.DataFrame, gnomad: pd.DataFrame, *,
                   scope: str, inputs: dict[str, Path], git: dict, annotation: dict | None) -> dict:
     """Write the two tables, data_dictionary.tsv and provenance.json to `out_dir` from tables in memory; returns the provenance."""
@@ -312,8 +322,9 @@ def write_release(out_dir: Path, cand: pd.DataFrame, n_carriers: pd.Series, clas
     missing = undocumented_gnomad_columns(gnomad.columns)
     if missing:
         raise SystemExit(f"{GNOMAD.name} has columns that DICTIONARY does not describe: {missing}")
-    counts["gnomad_variants"] = int(len(gnomad))
-    write_table(gnomad, out_dir / GNOMAD_FILE)
+    gnomad_out = build_gnomad_table(gnomad)
+    counts["gnomad_variants"] = int(len(gnomad_out))
+    write_table(gnomad_out, out_dir / GNOMAD_FILE)
     files = [TCGA_FILE, GNOMAD_FILE]
     write_dictionary(out_dir / "data_dictionary.tsv", files)
     provenance = {

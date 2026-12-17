@@ -26,4 +26,19 @@ jobs:
       - name: Case-identifier guard over the whole tree (short-id layer inactive, as expected in CI)
         run: python -I scripts/check_no_case_identifiers.py --root . --no-cohort-list
       - name: Tests of the guard and of the hooks
-        run: python -m pytest -q tests/test_case_identifier_guard.py tests/test_release_hooks.py
+        run: python -m pytest -q tests/test_case_identifier_guard.py tests/test_release_hooks.py tests/test_public_release.py tests/test_zenodo_release.py
+
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned analysis dependencies and ruff
+        run: python -m pip install --disable-pip-version-check -r requirements.txt ruff==0.17.7
+      - name: Lint Python sources and tests
+        run: ruff check scripts analysis tests portal
+      - name: Run full non-controlled unit test suite
+        run: python -m pytest -q

@@ -92,7 +92,12 @@ VERSION_PATTERN = re.compile(r"[0-9]+\.[0-9]+\.[0-9]+")  # matched with fullmatc
 MIN_EXACT_COUNT = 3  # README.md: a table that lists variants may give an exact carrier count only from three carriers; below that it is a bin
 DOI_PATTERN = re.compile(r"10\.(5281|5072)/zenodo\.[0-9]+")  # a Zenodo DOI (matched with fullmatch); 10.5072 is the sandbox prefix
 STATE_NAMES = ("zenodo_state.json", "zenodo_state.sandbox.json")
-LOCAL_PATH = re.compile(r"/(?:Users|home)/[A-Za-z0-9_.-]+/")
+LOCAL_PATH = re.compile(
+    r"/(?:Users|home|sc/arion|hpc/users)/[A-Za-z0-9_.-]+/"
+    r"|[A-Za-z]:\\Users\\[A-Za-z0-9_.-]+\\"
+    r"|\b(?:wb|aou-rw|fc-secure)-[A-Za-z0-9_-]{4,}"
+    r"|\bgs://[A-Za-z0-9_.-]{3,}"
+)
 PLACEHOLDER = re.compile(r"TO COMPLETE|TODO|FIXME|CHANGEME", re.IGNORECASE)
 TOKEN_PATTERN = re.compile(r"[\x21-\x7e]+")  # printable ASCII without white space, matched with fullmatch: what an HTTP header value can hold
 REQUIRED_ANNOTATION_KEYS = ("date", "fastvep", "fastvep repo commit")  # provenance["stage3_annotation"]; the README names all three
@@ -400,7 +405,7 @@ EXEMPT_COLUMNS = (
     (r"(?:\w+_)?stars?(?:_\w+)?", "ClinVar review stars, 0 to 4"),
     (r"(?:\w+_)?(?:pts|points)(?:_\w+)?|svc_\w+|damaging|n_damaging", "points of ACMG/AMP criteria and predictors that call damaging: functions of public resources"),
     (r"(?:\w+_)?(?:p|pval|pvalue|q|qval|qvalue|fdr|padj|bonf|bonferroni)(?:_\w+)?", "p-values and q-values (a Bonferroni-adjusted p-value is capped at 1)"),
-    (r"in_panel|in_2018_catalog|in_rare_burden_set", "membership of the allele or its gene in a fixed set, written 0 and 1"),
+    (r"in_panel|in_2018_catalog|in_rare_burden_set|in_gnomad_table|in_2018_table", "membership of the allele or its gene in a fixed set, written 0 and 1"),
     (r"n_evidence(?:_\w+)?", "number of evidence lines, 0 to 4; analysis/A10 blanks it for alleles with fewer than 3 carriers, which this audit cannot check"),
     (r"year|\w+_year", "calendar year"),
 )
@@ -434,9 +439,21 @@ MAX_COLUMNS = 5000  # a table of variants has dozens of columns; a text with mor
 ROWS = 20_000  # rows of a table that are examined at a time
 
 
+_ENTRY_HGVS = re.compile(r"(?:^|[\s(/])(?:c|p)\.[0-9A-Za-z_*+>?-]{2,}")
+
+
 def lists_variants(columns) -> bool:
     keys = {guard.column_key(c) for c in columns}
     return any(VARIANT_KEY.fullmatch(k) for k in keys) or (any(CHROM_COLUMN.fullmatch(k) for k in keys) and any(POSITION_COLUMN.fullmatch(k) for k in keys))
+
+
+def has_variant_entries(columns, rows_df) -> bool:
+    """Detect mixed gene/variant tables whose 'entry' label column names specific HGVS coding or protein alleles."""
+    keys = [guard.column_key(c) for c in columns]
+    if "entry" not in keys or rows_df is None or len(rows_df) == 0:
+        return False
+    col = rows_df.iloc[:, keys.index("entry")].astype(str)
+    return bool(col.str.contains(_ENTRY_HGVS).any())
 
 
 def exempt_column(name: str, reference: bool) -> bool:
@@ -543,7 +560,7 @@ def _pandas_encoding(mode: str) -> str:
 def audit_frame(frame, name: str, *, reference: bool = False) -> list[str]:
     """Problems of one table that is already in memory (all text), as audit_release() would report them; for sheets and small tables."""
     columns = [str(c) for c in frame.columns]
-    if not lists_variants(columns):
+    if not (lists_variants(columns) or has_variant_entries(columns, frame)):
         return []
     audit = CountAudit(columns, reference=reference, table=name)
     audit.feed(frame)
@@ -663,7 +680,8 @@ class _AuditWalker(guard.Walker):
             if data_table:
                 self.refuse(shown, "is not a delimited table, so its counts cannot be audited")
             return
-        if variants or data_table:
+        entry_candidate = "entry" in {guard.column_key(c) for c in layout.header}
+        if variants or entry_candidate or data_table:
             self._read_table(shown, layout, mode, guard.Stream(first, reader), variants)
 
     def _read_table(self, shown: str, layout, mode: str, stream, variants: bool) -> None:
@@ -676,11 +694,17 @@ class _AuditWalker(guard.Walker):
             chunks = pd.read_csv(io.BufferedReader(stream, buffer_size=1 << 20), sep=sep, skiprows=layout.header_index, header=0, dtype=str, keep_default_na=False,
                                  na_filter=False, encoding=_pandas_encoding(mode), encoding_errors="replace", chunksize=ROWS, index_col=False,
                                  compression=None)
+            seen_chunks = []
             for chunk in chunks:
-                if audit is None and variants:
+                if audit is None and (variants or has_variant_entries(chunk.columns, chunk)):
                     audit = CountAudit(chunk.columns, reference=bool(REFERENCE_TABLE.search(shown)), table=shown)
+                    for prev in seen_chunks:
+                        audit.feed(prev)
+                    seen_chunks.clear()
                 if audit is not None:
                     audit.feed(chunk)
+                elif not variants:
+                    seen_chunks.append(chunk)
                 if hook is not None:
                     try:
                         hook(chunk, shown)
@@ -717,9 +741,11 @@ class _AuditWalker(guard.Walker):
 
         for rows in guard.sheet_rows(zf, max_rows=None):
             index = guard.header_row_index(rows)
-            if index is None or not lists_variants(rows[index]):
+            if index is None:
                 continue
             header = rows[index]
+            if not (lists_variants(header) or "entry" in {guard.column_key(c) for c in header}):
+                continue
             body = [r[:len(header)] + [""] * (len(header) - len(r)) for r in rows[index + 1:]]
             frame = pd.DataFrame(body, columns=[c or f"column_{k}" for k, c in enumerate(header)], dtype=str)
             self.problems += audit_frame(frame, guard.mask(shown, self.short), reference=bool(REFERENCE_TABLE.search(shown)))

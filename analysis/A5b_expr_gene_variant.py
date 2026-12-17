@@ -225,6 +225,14 @@ def _fit_carrier_models(
     return res
 
 
+def redact_variant_fit_n(fit: dict, n_cancers: int, top_ca: str) -> dict:
+    """Withhold the carrier-cancer background sum `n` when any carrier cancer type has fewer than 3 carriers."""
+    out = dict(fit)
+    if n_cancers > 1 or not top_ca:
+        out["n"] = np.nan
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="main")
@@ -556,7 +564,7 @@ def main() -> int:
                     "n_loh": int(g["loh"].fillna(False).sum()),
                     "median_pct": float(g["rna_pct"].median()),
                     "mean_z": float(g["rna_z"].mean()),
-                    **fit,
+                    **redact_variant_fit_n(fit, int(ca_counts.size), top_ca),
                 }
             )
         if v_rows:
@@ -741,7 +749,7 @@ def main() -> int:
                     "n_loh": int(g_ok["loh"].fillna(False).sum()),
                     "median_pct": float(np.median([r_pct.at[p, ab] for p in g_ok["patient"]])),
                     "mavedb_damage_z": mv_info.get("damage_z", np.nan),
-                    **fit,
+                    **redact_variant_fit_n(fit, int(ca_counts.size), top_ca),
                 }
             )
         if rv_rows:

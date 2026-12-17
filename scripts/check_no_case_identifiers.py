@@ -46,6 +46,7 @@ import gzip
 import html
 import io
 import lzma
+import os
 import re
 import subprocess
 import sys
@@ -121,6 +122,8 @@ CASE_COLUMN = re.compile(
 
 TABLE_SUFFIXES = (".tsv", ".csv", ".txt", ".tab", ".psv", ".dat", ".maf")  # after compression suffixes are dropped
 EXPLICIT_TABLE_SUFFIXES = (".tsv", ".csv", ".tab", ".psv")  # tables by name; .txt and .dat are tables only when they look like one
+JSON_SUFFIXES = (".json", ".jsonl", ".ndjson")
+_JSON_KEY = re.compile(r'"([^"\\\x00-\x1f]{1,128})"\s*:')
 MARKUP_SUFFIXES = (".xml", ".rels", ".html", ".htm", ".xhtml", ".svg", ".xsl", ".xslt", ".rdf", ".fodt", ".fods")
 DOCUMENT_SUFFIXES = (".xlsx", ".xlsm", ".xltx", ".xltm", ".docx", ".docm", ".dotx", ".pptx", ".ppsx", ".potx", ".odt", ".ods", ".odp")
 SPREADSHEET_SUFFIXES = (".xlsx", ".xlsm", ".xltx", ".xltm")
@@ -671,6 +674,8 @@ def sheet_rows(zf: zipfile.ZipFile, max_rows: int | None = 60) -> list[list[list
                         if c.get("t") == "s":
                             wanted.add(int(v.text))
                             cells.append((col, "s", int(v.text)))
+                        elif c.get("t") == "b":
+                            cells.append((col, "v", "TRUE" if v.text.strip().lower() in ("1", "true") else "FALSE"))
                         else:
                             cells.append((col, "v", v.text))
                 rows.append(cells)
@@ -776,13 +781,21 @@ class _Scanner(Walker):
 
     def _text(self, shown: str, low: str, chunks: Iterable[bytes], head: bytes, table: bool = False) -> None:
         main, alt, first = Window(self.short), Window(self.short), True
+        is_json = low.endswith(JSON_SUFFIXES)
+        json_case_keys: set[str] = set()
         for view, other in text_views(chunks, text_mode(head), alt=True):
             if first and table:
                 self._headers(shown, text_header_rows(low, view[:HEADER_CHARS], truncated=len(view) > HEADER_CHARS))
+            if is_json:
+                for m in _JSON_KEY.finditer(view):
+                    if is_case_column(m.group(1)):
+                        json_case_keys.add(column_key(m.group(1)))
             first = False
             main.feed(view)
             if other is not None:
                 alt.feed(other)
+        if json_case_keys:
+            self.add(shown, f"per-case identifier column ({len(json_case_keys)})", len(json_case_keys))
         self._report(shown, main, alt)
 
     def _text_of_bytes(self, shown: str, low: str, data: bytes) -> None:
@@ -922,7 +935,15 @@ def scan(root, cohort_list=None, staged: bool = False, *, limits: Limits = DEFAU
             problems += scan_blob(name, res.stdout, short, limits=limits)
         else:
             path = Path(root) / name
-            if not path.is_file():
+            if path.is_symlink():
+                try:
+                    problems += scan_blob(name, os.fsencode(os.readlink(path)), short, limits=limits)
+                except OSError as exc:
+                    problems.append((mask(name, short), f"cannot be scanned: cannot be read ({error_name(exc)})", 1))
+                    continue
+                if not path.is_file():
+                    continue
+            elif not path.is_file():
                 continue  # deleted in the working tree, or a submodule: nothing of it would be published from here
             try:
                 with open(path, "rb") as fh:

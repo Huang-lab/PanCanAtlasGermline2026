@@ -84,6 +84,26 @@ def tier_group(kind: str, primary: bool, moi_class: str) -> str:
     return "Tier2A_X_linked" if moi_class == "XL" else "Tier2A_nonGCEP_gene"
 
 
+def sanitize_public_tier2_row(row: dict, min_count: int = 3) -> dict:
+    """Apply the >= 3 public count policy to Tier 2 architecture rows (bin sub-3 carrier counts and blank sub-3 LOH sub-denominators)."""
+    out = dict(row)
+    c_obs = out.get("carriers_obs")
+    if isinstance(c_obs, (int, np.integer)) and 0 < int(c_obs) < min_count:
+        out["carriers_obs"] = "1-2"
+        out["obs_over_exp"] = np.nan
+    l_eval = out.get("loh_evaluable")
+    if l_eval is not None and pd.notna(l_eval) and 0 < int(l_eval) < min_count:
+        out["loh_obs"] = np.nan
+        out["loh_evaluable"] = np.nan
+        out["loh_fold"] = np.nan
+        out["p_loh"] = np.nan
+    else:
+        l_obs = out.get("loh_obs")
+        if isinstance(l_obs, (int, np.integer)) and 0 < int(l_obs) < min_count:
+            out["loh_obs"] = "1-2"
+    return out
+
+
 def main() -> int:
     samples = load_samples().set_index("patient")
     panel = load_panel()
@@ -279,7 +299,7 @@ def main() -> int:
                 exp_n = float(sum(cnt * float(aaf.at[g, grp] if grp in aaf.columns else aaf.at[g, "all"]) for grp, cnt in gc_sub.items()))
         p_burd = float(stats.poisson.sf(obs_n - 1, exp_n)) if (obs_n > 0 and np.isfinite(exp_n) and exp_n > 0) else (1.0 if np.isfinite(exp_n) else np.nan)
         o_l, n_l, f_l, p_l = _tumor_loh_stats(sub)
-        tier2_rows.append({
+        tier2_rows.append(sanitize_public_tier2_row({
             "tier_group": tier_grp,
             "entry": lbl,
             "gene": g,
@@ -293,7 +313,7 @@ def main() -> int:
             "loh_evaluable": n_l,
             "loh_fold": f_l,
             "p_loh": p_l,
-        })
+        }))
     tier2_df = pd.DataFrame(tier2_rows)
     tier2_df.to_csv(RESULTS / "A20b_tier2_architecture.tsv", sep="\t", index=False)
 

@@ -39,6 +39,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy import stats
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -146,17 +147,33 @@ def score_dataframe(df: pd.DataFrame, am_map: pd.Series, mave_nt: pd.DataFrame, 
     # Attach MAVE points (prefer nt match, then pro match, strictly for calibrated assays with ps3>=1 or bs3<=-1)
     out["nt_key"] = strip_prefix(out["hgvsc"].fillna(""))
     out["pro_key"] = strip_prefix(out["hgvsp"].fillna(""))
-    nt_lu = mave_nt.set_index(["gene", "key"])[["mave_call", "ps3_points", "bs3_points", "damage_z"]]
-    pro_lu = mave_pro.set_index(["gene", "key"])[["mave_call", "ps3_points", "bs3_points", "damage_z"]]
+    is_mis = out["consequence"].fillna("").str.contains("missense") & (~out["consequence"].fillna("").str.contains(LOF_PATTERN))
+    opt_cols = [c for c in ("ps3_points_missense", "bs3_points_missense", "urn", "key_type") if c in mave_nt.columns and c in mave_pro.columns]
+    lu_cols = ["mave_call", "ps3_points", "bs3_points", "damage_z", *opt_cols]
+    nt_lu = mave_nt.set_index(["gene", "key"])[lu_cols]
+    pro_lu = mave_pro.set_index(["gene", "key"])[lu_cols]
     idx_nt = pd.MultiIndex.from_arrays([out["gene"], out["nt_key"]])
     idx_pro = pd.MultiIndex.from_arrays([out["gene"], out["pro_key"]])
     m_nt = nt_lu.reindex(idx_nt).reset_index(drop=True)
     m_pro = pro_lu.reindex(idx_pro).reset_index(drop=True)
-    mave_call = m_nt["mave_call"].combine_first(m_pro["mave_call"])
-    ps3_p = m_nt["ps3_points"].combine_first(m_pro["ps3_points"]).fillna(0).astype(int)
-    bs3_p = m_nt["bs3_points"].combine_first(m_pro["bs3_points"]).fillna(0).astype(int)
+    has_nt = m_nt["mave_call"].notna()
+    mave_call = m_nt["mave_call"].where(has_nt, m_pro["mave_call"])
+    ps3_all = m_nt["ps3_points"].where(has_nt, m_pro["ps3_points"]).fillna(0).astype(int)
+    bs3_all = m_nt["bs3_points"].where(has_nt, m_pro["bs3_points"]).fillna(0).astype(int)
+    if "ps3_points_missense" in opt_cols and "bs3_points_missense" in opt_cols:
+        ps3_mis = m_nt["ps3_points_missense"].where(has_nt, m_pro["ps3_points_missense"]).fillna(0).astype(int)
+        bs3_mis = m_nt["bs3_points_missense"].where(has_nt, m_pro["bs3_points_missense"]).fillna(0).astype(int)
+        ps3_p = np.where(is_mis, ps3_mis, ps3_all)
+        bs3_p = np.where(is_mis, bs3_mis, bs3_all)
+    else:
+        ps3_p, bs3_p = ps3_all, bs3_all
     out["mave_pts"] = np.where(mave_call == "abnormal", ps3_p, np.where(mave_call == "normal", bs3_p, 0)).astype(int)
     out["mave_call"] = mave_call.fillna("")
+    out["mave_damage_z"] = m_nt["damage_z"].where(has_nt, m_pro["damage_z"]).to_numpy(float)
+    if "urn" in opt_cols:
+        out["mave_urn"] = m_nt["urn"].where(has_nt, m_pro["urn"]).fillna("")
+    if "key_type" in opt_cols:
+        out["mave_key_type"] = m_nt["key_type"].where(has_nt, m_pro["key_type"]).fillna("")
 
     # Compute baseline ACMG SVC v4.0 points from fastVEP criteria (full vs without PP3/BP4 vs without AF)
     crit = out["acmg_criteria"].fillna("")
@@ -166,7 +183,6 @@ def score_dataframe(df: pd.DataFrame, am_map: pd.Series, mave_nt: pd.DataFrame, 
     out["pts_no_ps1_pm5"] = [parse_acmg_points(s, {"PS1", "PM5"}) for s in crit]
 
     # Best computational PP3/BP4: for missense use AlphaMissense calibrated PP3/BP4 on non-splice missense variants
-    is_mis = out["consequence"].fillna("").str.contains("missense") & (~out["consequence"].fillna("").str.contains(LOF_PATTERN))
     spl_hi = out["consequence"].fillna("").str.contains("splice")  # the gnomAD panel table holds no SpliceAI score, so neither side uses one
     base_comp_pts = out["pts_base"] - out["pts_no_comp"]
     # Track 2: replace REVEL PP3/BP4 with AlphaMissense PP3/BP4 on non-splice missense variants where AM is available
@@ -220,6 +236,75 @@ def score_dataframe(df: pd.DataFrame, am_map: pd.Series, mave_nt: pd.DataFrame, 
     return out
 
 
+def assign_stratified_group_folds(
+    groups: np.ndarray, labels: np.ndarray, n_splits: int, rng: np.random.Generator,
+) -> np.ndarray:
+    """Assign stratified K-fold indices while keeping all rows sharing a group key (e.g. amino-acid substitution) in one fold."""
+    uniq_g, inv = np.unique(groups.astype(str), return_inverse=True)
+    grp_pos = np.bincount(inv, weights=labels.astype(int), minlength=len(uniq_g)) > 0
+    pos_g = rng.permutation(np.where(grp_pos)[0])
+    neg_g = rng.permutation(np.where(~grp_pos)[0])
+    grp_fold = np.zeros(len(uniq_g), dtype=int)
+    for f in range(n_splits):
+        grp_fold[pos_g[f::n_splits]] = f
+        grp_fold[neg_g[f::n_splits]] = f
+    return grp_fold[inv]
+
+
+def compute_oof_mave_points(
+    gn_prim: pd.DataFrame, n_splits: int = 5, seed: int = 20261202, min_mis_auc: float = 0.60,
+) -> np.ndarray:
+    """Compute 5-fold out-of-fold Brnich OddsPath PS3/BS3 points strictly per assay URN and grouped by protein substitution for DMS."""
+    rng = np.random.default_rng(seed)
+    oof_mave_pts = gn_prim["mave_pts"].to_numpy(int).copy()
+    is_cv2_ref = (
+        (gn_prim["stars"] >= 2)
+        & gn_prim["cv"].isin(["P", "LP", "B", "LB"])
+        & gn_prim["mave_damage_z"].notna()
+    ).to_numpy()
+    urn_arr = (
+        gn_prim["mave_urn"].fillna("").astype(str).to_numpy()
+        if "mave_urn" in gn_prim.columns
+        else gn_prim["gene"].fillna("").astype(str).to_numpy()
+    )
+    oof_mave_pts[is_cv2_ref & (urn_arr == "")] = 0
+    has_mis_col = "missense" in gn_prim.columns
+    for urn in sorted(set(urn_arr[is_cv2_ref]) - {""}):
+        idx_u = np.where((urn_arr == urn) & is_cv2_ref)[0]
+        y_u = gn_prim["cv"].iloc[idx_u].isin(["P", "LP"]).to_numpy()
+        is_pro = "mave_key_type" in gn_prim.columns and (gn_prim["mave_key_type"].iloc[idx_u] == "pro").any()
+        key_col = "pro_key" if is_pro else "nt_key"
+        raw_keys = gn_prim[key_col].iloc[idx_u].fillna("").astype(str).to_numpy() if key_col in gn_prim.columns else np.array([""] * len(idx_u))
+        groups = np.array([k if k else f"__row_{i}" for i, k in enumerate(raw_keys)], dtype=object)
+        uniq_g, inv_g = np.unique(groups.astype(str), return_inverse=True)
+        grp_pos = np.bincount(inv_g, weights=y_u.astype(int), minlength=len(uniq_g)) > 0
+        # Require >=5 positive and >=13 negative distinct groups so every 4/5 training fold has >=4 P and >=10 B controls
+        if int(grp_pos.sum()) < 5 or int((~grp_pos).sum()) < 13:
+            oof_mave_pts[idx_u] = 0
+            continue
+        folds = assign_stratified_group_folds(groups, y_u, n_splits=n_splits, rng=rng)
+        z_u = gn_prim["mave_damage_z"].iloc[idx_u].to_numpy(float)
+        mis_u = gn_prim["missense"].iloc[idx_u].astype(bool).to_numpy() if has_mis_col else np.zeros(len(idx_u), dtype=bool)
+        for fold in range(n_splits):
+            val_mask = folds == fold
+            if not val_mask.any():
+                continue
+            tr_mask = ~val_mask
+            cal = oddspath_calibration(z_u[tr_mask & y_u], z_u[tr_mask & (~y_u)])
+            ps3, bs3 = oddspath_strength(cal["op_abn"])[1], oddspath_strength(cal["op_nrm"])[1]
+            val_z = z_u[val_mask]
+            pts_fold = np.where(val_z >= cal["thr_abn"], ps3, np.where(val_z <= cal["thr_nrm"], bs3, 0)).astype(int)
+            if has_mis_col:
+                pos_tr_mis = z_u[tr_mask & y_u & mis_u]
+                neg_tr_mis = z_u[tr_mask & (~y_u) & mis_u]
+                if len(pos_tr_mis) >= 2 and len(neg_tr_mis) >= 2:
+                    auc_tr_mis = float(stats.mannwhitneyu(pos_tr_mis, neg_tr_mis).statistic / (len(pos_tr_mis) * len(neg_tr_mis)))
+                    if not np.isfinite(auc_tr_mis) or auc_tr_mis < min_mis_auc:
+                        pts_fold = np.where(mis_u[val_mask], 0, pts_fold)
+            oof_mave_pts[idx_u[val_mask]] = pts_fold
+    return oof_mave_pts
+
+
 def main() -> int:
     panel = load_panel().set_index("gene")
     nmd_rules = load_nmd_rules()
@@ -255,45 +340,14 @@ def main() -> int:
 
     # Benchmark tracks 1-4 against ClinVar >=2* and >=3* expert-panel ground truth on primary dominant set.
     # CRITICAL ANTI-LEAKAGE: For T4/T4b benchmarking against ClinVar >=2* / >=3*, recompute per-assay MAVE abnormal/normal
-    # thresholds and Brnich OddsPath (PS3/BS3, capped at +/-4) strictly OUT-OF-FOLD via 5-fold stratified CV per gene
-    # so no variant's own ClinVar label is ever used to select the threshold or OddsPath that scores it!
+    # thresholds and Brnich OddsPath (PS3/BS3, capped at +/-4) strictly OUT-OF-FOLD via 5-fold stratified group CV per assay
+    # so no variant's own ClinVar label (or multi-codon duplicate) is ever used to select the threshold or OddsPath that scores it!
     gn["cv"] = gn["clinvar_sig"].fillna("").map(clinvar_class)
     gn["stars"] = gn["clinvar_review"].fillna("").map(review_stars)
     gn["lof"] = gn["consequence"].fillna("").str.contains(LOF_PATTERN)
     gn["missense"] = gn["consequence"].fillna("").str.contains("missense") & ~gn["lof"]
     gn_prim = gn[gn["primary"] & (~gn["off_mech"])].copy()
-
-    # Attach raw continuous damage_z (uncalibrated) to gn_prim for strict 5-fold OOF Brnich OddsPath calibration
-    nt_z = mave_nt.set_index(["gene", "key"])["damage_z"]
-    pro_z = mave_pro.set_index(["gene", "key"])["damage_z"]
-    dz_nt = nt_z.reindex(pd.MultiIndex.from_arrays([gn_prim["gene"], gn_prim["nt_key"]])).reset_index(drop=True)
-    dz_pro = pro_z.reindex(pd.MultiIndex.from_arrays([gn_prim["gene"], gn_prim["pro_key"]])).reset_index(drop=True)
-    gn_prim["mave_damage_z"] = dz_nt.combine_first(dz_pro).to_numpy(float)
-
-    def _oof_mave_points(pos_z: np.ndarray, neg_z: np.ndarray, val_z: np.ndarray) -> np.ndarray:
-        """PS3/BS3 points of held-out variants from thresholds and OddsPath fitted on the training variants only."""
-        cal = oddspath_calibration(pos_z, neg_z)
-        ps3, bs3 = oddspath_strength(cal["op_abn"])[1], oddspath_strength(cal["op_nrm"])[1]
-        return np.where(val_z >= cal["thr_abn"], ps3, np.where(val_z <= cal["thr_nrm"], bs3, 0)).astype(int)
-
-    rng = np.random.default_rng(20261202)
-    oof_mave_pts = gn_prim["mave_pts"].to_numpy(int).copy()
-    is_cv2_ref = (gn_prim["stars"] >= 2) & gn_prim["cv"].isin(["P", "LP", "B", "LB"]) & gn_prim["mave_damage_z"].notna()
-    for g in sorted(set(prim_mave["gene"]) & set(gn_prim["gene"])):
-        idx_g = np.where((gn_prim["gene"].to_numpy() == g) & is_cv2_ref.to_numpy())[0]
-        if len(idx_g) < 15:
-            oof_mave_pts[idx_g] = 0  # too few reference variants to cross-fit: no out-of-fold calibration, so no MAVE points
-            continue
-        y_g = gn_prim["cv"].iloc[idx_g].isin(["P", "LP"]).to_numpy()
-        z_g = gn_prim["mave_damage_z"].iloc[idx_g].to_numpy(float)
-        pos_i = rng.permutation(np.where(y_g)[0])
-        neg_i = rng.permutation(np.where(~y_g)[0])
-        for fold in range(5):
-            val_local = np.concatenate([pos_i[fold::5], neg_i[fold::5]])
-            tr_mask = np.ones(len(idx_g), dtype=bool)
-            tr_mask[val_local] = False
-            oof_pts = _oof_mave_points(z_g[tr_mask & y_g], z_g[tr_mask & (~y_g)], z_g[val_local])
-            oof_mave_pts[idx_g[val_local]] = oof_pts
+    oof_mave_pts = compute_oof_mave_points(gn_prim)
     # Recompute T4 and T4b benchmark calls strictly from out-of-fold MAVE points!
     gn_prim["pts_t4_oof"] = gn_prim["pts_track4_vcep_am_mave"] - gn_prim["mave_pts"] + oof_mave_pts
     gn_prim["pts_t4b_oof"] = gn_prim["pts_track4_zero_clinvar"] - gn_prim["mave_pts"] + oof_mave_pts

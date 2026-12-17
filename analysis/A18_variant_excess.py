@@ -97,6 +97,21 @@ def expected_carriers(row: pd.Series, groups: pd.Series) -> float:
     return total
 
 
+def format_variant_labels(hgvsc_raw, hgvsp_raw, is_multi: bool, alt_tag: str = "multiallelic site") -> tuple[str, str, str]:
+    """Format short coding HGVS, 3-letter protein HGVS, and 1-letter protein HGVS without appending spurious stop-codon '*'."""
+    hc = short_hgvs(hgvsc_raw)
+    hp = short_hgvs(hgvsp_raw)
+    if is_multi:
+        hgvsc_s = f"{hc} [multi-allelic]" if hc else "[multi-allelic]"
+        hgvsp_s = f"{hp or alt_tag} [multi-allelic]"
+        hgvsp_1 = one_letter(hp) if hp else "p.?"
+    else:
+        hgvsc_s = hc
+        hgvsp_s = hp
+        hgvsp_1 = one_letter(hp)
+    return hgvsc_s, hgvsp_s, hgvsp_1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--min-carriers", type=int, default=3)
@@ -162,9 +177,7 @@ def main() -> int:
             c2018 = old_site_class.get(skey, "")
             # Annotate pooled multi-allelic site cleanly (listing distinct sibling alleles present in gnomAD/TCGA)
             alt_tag = f"multiallelic site ({len(sibs)} P/LP alleles)" if (site38 and site38 in gn_by_site.groups) else "multiallelic site"
-            hgvsc_s = short_hgvs(r["hgvsc"]) + " [multi-allelic]"
-            hgvsp_s = (short_hgvs(r["hgvsp"]) or alt_tag) + " [multi-allelic]"
-            hgvsp_1 = (one_letter(short_hgvs(r["hgvsp"])) if short_hgvs(r["hgvsp"]) else "p.?") + "*"
+            hgvsc_s, hgvsp_s, hgvsp_1 = format_variant_labels(r["hgvsc"], r["hgvsp"], is_multi=True, alt_tag=alt_tag)
             status_out = "multiallelic_site_pooled"
         else:
             vid = ukey
@@ -186,9 +199,7 @@ def main() -> int:
                 e, g_ac = 0.0, 0.0
             in_2018 = vid in old_class.index
             c2018 = old_class.get(vid, "")
-            hgvsc_s = short_hgvs(r["hgvsc"])
-            hgvsp_s = short_hgvs(r["hgvsp"])
-            hgvsp_1 = one_letter(short_hgvs(r["hgvsp"]))
+            hgvsc_s, hgvsp_s, hgvsp_1 = format_variant_labels(r["hgvsc"], r["hgvsp"], is_multi=False)
             status_out = "biallelic"
 
         rows.append({"gene": r["gene"], "hgvsc": hgvsc_s, "hgvsp": hgvsp_s, "hgvsp_one_letter": hgvsp_1,

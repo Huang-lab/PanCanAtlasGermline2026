@@ -125,9 +125,11 @@ def compute_atlas(loci: pd.DataFrame, seg: pd.DataFrame, samples: pd.DataFrame, 
     s_valid = samples[samples["cancer"].notna()].copy()
     pat_can = s_valid["cancer"].map(can_to_i).to_dict()
     pat_wgd = (s_valid["abs_wgd"].fillna(0) >= 1).astype(int).to_dict()
+    pat_idx = {p: i for i, p in enumerate(s_valid.index)}
 
     # Keep segments belonging to analyzed cohort with valid allele-specific state
     seg_v = seg[seg["patient"].isin(pat_can) & seg["is_loh"].notna()].copy()
+    seg_v["pi"] = seg_v["patient"].map(pat_idx).astype(np.int32)
     seg_v["ci"] = seg_v["patient"].map(pat_can).astype(np.int32)
     seg_v["wgd"] = seg_v["patient"].map(pat_wgd).astype(np.int8)
     # Encode state: 0=none, 1=del_loh, 2=cn_loh, 3=amp_loh, 4=homdel
@@ -147,13 +149,17 @@ def compute_atlas(loci: pd.DataFrame, seg: pd.DataFrame, samples: pd.DataFrame, 
         # Sort segments by start; use numpy arrays for vectorized midpoint containment per gene
         starts = sc["start"].to_numpy(np.int64)
         ends = sc["end"].to_numpy(np.int64)
+        pis = sc["pi"].to_numpy(np.int32)
         cis = sc["ci"].to_numpy(np.int32)
         wgds = sc["wgd"].to_numpy(np.int8)
         codes = sc["st_code"].to_numpy(np.int8)
         tcn = sc["total_cn"].to_numpy(np.float32)
 
         order = np.argsort(starts, kind="mergesort")
-        starts, ends, cis, wgds, codes, tcn = starts[order], ends[order], cis[order], wgds[order], codes[order], tcn[order]
+        starts, ends, pis, cis, wgds, codes, tcn = (
+            starts[order], ends[order], pis[order], cis[order], wgds[order], codes[order], tcn[order]
+        )
+        spans = ends - starts
         # Prefix max of ends allows bounding search cleanly
         for r in gloc.itertuples():
             pos = int(r.mid37)
@@ -164,10 +170,19 @@ def compute_atlas(loci: pd.DataFrame, seg: pd.DataFrame, samples: pd.DataFrame, 
             hit = ends[:hi] >= pos
             if not hit.any():
                 continue
+            h_pi = pis[:hi][hit]
             h_ci = cis[:hi][hit]
             h_co = codes[:hi][hit]
             h_cn = tcn[:hi][hit]
             h_w = wgds[:hi][hit]
+            # Deduplicate overlapping segments per patient identically to seg_lib (longest covering segment, then earliest start)
+            if len(np.unique(h_pi)) < len(h_pi):
+                h_start = starts[:hi][hit]
+                h_span = spans[:hi][hit]
+                tie_order = np.lexsort((h_start, -h_span))
+                _, first_idx = np.unique(h_pi[tie_order], return_index=True)
+                keep = tie_order[first_idx]
+                h_ci, h_co, h_cn, h_w = h_ci[keep], h_co[keep], h_cn[keep], h_w[keep]
 
             if not by_wgd:
                 n_t = np.bincount(h_ci, minlength=n_can)

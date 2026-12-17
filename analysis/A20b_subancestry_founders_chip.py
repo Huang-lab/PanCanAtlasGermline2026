@@ -45,10 +45,26 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "analysis"))
 from common import RARE_AF, RESULTS, carrier_matrix, gnomad_aaf, load_carriers, load_panel, load_samples, write_json  # noqa: E402
 from seg_lib import baseline_loh, load_segments, state_at  # noqa: E402
-from stats_lib import poisson_binomial_sf  # noqa: E402
+from stats_lib import CONTROL_FLOOR, poisson_binomial_sf  # noqa: E402
 
 GN_VCF_DIR = ROOT / "data/public/reference/gnomad_v4.1_panel/vcf"
 CAND = ROOT / "data/controlled_derived/stage4/candidates.tsv.gz"
+
+
+def expected_gene_carriers(gene: str, moi_class: str, aaf: pd.DataFrame, s_sub: pd.DataFrame) -> float:
+    """Ancestry-matched expected carriers for one gene (sex-aware hemizygous q = 1 - sqrt(1 - p) in males for XL genes; 0.0 when absent)."""
+    if len(s_sub) == 0 or gene not in aaf.index:
+        return 0.0
+    p_case = pd.Series(0.0, index=s_sub.index, dtype=float)
+    for grp, idx in s_sub.groupby("gnomad_group").groups.items():
+        col = grp if grp in aaf.columns else "all"
+        p_case.loc[idx] = float(aaf.at[gene, col])
+    if moi_class == "XL" and "gender" in s_sub.columns:
+        males = s_sub["gender"].astype(str).str.upper() == "MALE"
+        if males.any():
+            p_dip = p_case.loc[males].to_numpy(float)
+            p_case.loc[males] = 1.0 - np.sqrt(np.clip(1.0 - p_dip, 0.0, 1.0))
+    return float(p_case.sum())
 
 
 def _gnomad_site_afs(chrom: str, pos: int, ref: str, alt: str) -> dict[str, float]:
@@ -294,10 +310,8 @@ def main() -> int:
                 exp_n_asj4 = np.nan
         else:
             exp_n_asj4 = np.nan
-            if g in aaf.index:
-                gc_sub = s_sub["gnomad_group"].value_counts().to_dict()
-                exp_n = float(sum(cnt * float(aaf.at[g, grp] if grp in aaf.columns else aaf.at[g, "all"]) for grp, cnt in gc_sub.items()))
-        p_burd = float(stats.poisson.sf(obs_n - 1, exp_n)) if (obs_n > 0 and np.isfinite(exp_n) and exp_n > 0) else (1.0 if np.isfinite(exp_n) else np.nan)
+            exp_n = expected_gene_carriers(g, str(moi_of[g]), aaf, s_sub)
+        p_burd = float(stats.poisson.sf(obs_n - 1, max(exp_n, CONTROL_FLOOR * len(s_sub)))) if (obs_n > 0 and np.isfinite(exp_n)) else (1.0 if np.isfinite(exp_n) else np.nan)
         o_l, n_l, f_l, p_l = _tumor_loh_stats(sub)
         tier2_rows.append(sanitize_public_tier2_row({
             "tier_group": tier_grp,

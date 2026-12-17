@@ -104,6 +104,50 @@ def load_one_assay(urn: str, gene: str, key: str, score_col: str, higher_is_dama
     return d[["urn", "gene", "key", "key_type", "raw_score", "damage_z"]]
 
 
+def gate_missense_assay_points(
+    ps3_pts: int, bs3_pts: int, auc_mis: float, n_mis_pos: int, n_mis_neg: int, min_auc: float = 0.60,
+) -> tuple[int, int]:
+    """Zero PS3/BS3 points for missense variants when an assay has >=2 pos and >=2 neg missense controls and chance-level missense AUC."""
+    if n_mis_pos >= 2 and n_mis_neg >= 2 and (not np.isfinite(auc_mis) or auc_mis < min_auc):
+        return 0, 0
+    return int(ps3_pts), int(bs3_pts)
+
+
+def filter_qualifying_vus_carriers(carriers: pd.DataFrame, panel: pd.DataFrame, sample_ids) -> pd.DataFrame:
+    """Filter TCGA rare QC-pass primary-gene VUS carriers symmetrically with gnomAD VUS (excluding ambiguous and off-mechanism calls)."""
+    panel_idx = panel.set_index("gene") if "gene" in panel.columns else panel
+    rare = carriers["gnomad_max_af"].isna() | (carriers["gnomad_max_af"] <= RARE_AF)
+    mask = (
+        carriers["qc_pass"].astype(bool)
+        & rare
+        & carriers["tier"].isin(["VUS", "VUS_PRI"])
+        & carriers["patient"].isin(sample_ids)
+    )
+    if "allele_status" in carriers.columns:
+        mask = mask & (carriers["allele_status"] != "ambiguous")
+    if "consequence" in carriers.columns:
+        mask = mask & (~off_mechanism(carriers["gene"], carriers["consequence"], carriers.get("hgvsp")))
+    out = carriers[mask].copy()
+    out["primary"] = out["gene"].map(panel_idx["primary"]).fillna(False).astype(bool)
+    return out[out["primary"]].copy()
+
+
+def expected_multigene_vus_carriers(sub_g: pd.DataFrame, gcounts: dict[str, int]) -> float:
+    """Ancestry-matched expected carriers across independent genes: sum_grp N_grp * [1 - prod_gene (1 - min(q_{gene,grp}, 0.5))^2]."""
+    if sub_g.empty:
+        return 0.0
+    exp_c = 0.0
+    for grp, n_g in gcounts.items():
+        af_col = f"af_{grp}" if f"af_{grp}" in sub_g.columns else "af_all"
+        q_by_gene = np.array(
+            [min(float(s.fillna(0.0).sum()), 0.5) for _, s in sub_g.groupby("gene", sort=False)[af_col]],
+            dtype=float,
+        )
+        p_any = 1.0 - float(np.prod((1.0 - q_by_gene) ** 2))
+        exp_c += float(n_g) * p_any
+    return exp_c
+
+
 def main() -> int:
     panel = load_panel().set_index("gene")
     # Load gnomAD v4.1 panel variants to calibrate every MAVE assay empirically against ClinVar >=2* truth
@@ -161,6 +205,7 @@ def main() -> int:
         thr_abn, thr_nrm, op_abn, op_nrm, tp, fp = cal["thr_abn"], cal["thr_nrm"], cal["op_abn"], cal["op_nrm"], cal["tp"], cal["fp"]
         ps3_code, ps3_pts = oddspath_strength(op_abn)
         bs3_code, bs3_pts = oddspath_strength(op_nrm)
+        ps3_mis, bs3_mis = gate_missense_assay_points(ps3_pts, bs3_pts, auc_mis, len(pos_m), len(neg_m))
         assay_rows.append({
             "urn": urn,
             "gene": gene,
@@ -179,15 +224,19 @@ def main() -> int:
             "oddspath_pathogenic": op_abn,
             "ps3_code": ps3_code,
             "ps3_points": ps3_pts,
+            "ps3_points_missense": ps3_mis,
             "oddspath_benign": op_nrm,
             "bs3_code": bs3_code,
             "bs3_points": bs3_pts,
+            "bs3_points_missense": bs3_mis,
         })
         adf["role"] = role
         adf["abn_z_threshold"] = thr_abn
         adf["nrm_z_threshold"] = thr_nrm
         adf["ps3_points"] = ps3_pts
         adf["bs3_points"] = bs3_pts
+        adf["ps3_points_missense"] = ps3_mis
+        adf["bs3_points_missense"] = bs3_mis
         adf["mave_call"] = np.where(adf["damage_z"] >= thr_abn, "abnormal", np.where(adf["damage_z"] <= thr_nrm, "normal", "indeterminate"))
         calibrated_tables.append(adf)
 
@@ -267,11 +316,11 @@ def main() -> int:
     samples = load_samples().set_index("patient")
     carriers = load_carriers()
     rare = carriers["gnomad_max_af"].isna() | (carriers["gnomad_max_af"] <= RARE_AF)
-    c_vus = carriers[carriers["qc_pass"].astype(bool) & rare & carriers["tier"].isin(["VUS", "VUS_PRI"]) & carriers["patient"].isin(samples.index)].copy()
+    c_vus = filter_qualifying_vus_carriers(carriers, panel, samples.index)
     c_vus["pro_key"] = strip_prefix(c_vus["hgvsp"].fillna(""))
     c_vus["nt_key"] = strip_prefix(c_vus["hgvsc"].fillna(""))
-    c_vus["primary"] = c_vus["gene"].map(panel["primary"]).fillna(False).astype(bool)
-    c_vus = c_vus[c_vus["primary"]].copy()
+    c_vus["lof"] = c_vus["consequence"].fillna("").str.contains(LOF_PATTERN)
+    c_vus["missense"] = c_vus["consequence"].fillna("").str.contains("missense") & ~c_vus["lof"]
 
     # Match TCGA VUS carriers and gnomAD VUS variants identically to primary MAVE assays with PS3 >= Supporting (ps3_points >= 1)
     good_mave = prim_mave[prim_mave["ps3_points"] >= 1].copy()
@@ -284,6 +333,8 @@ def main() -> int:
         m_gn_parts.append(gn_vus.merge(sub_m, left_on=["gene", col], right_on=["gene", "key"], how="inner"))
     tcga_mave_vus = pd.concat(m_tcga_parts, ignore_index=True).sort_values("prio").drop_duplicates(["patient", "id"])
     gn_mave_vus = pd.concat(m_gn_parts, ignore_index=True).sort_values("prio").drop_duplicates("id")
+    tcga_mave_vus = tcga_mave_vus[~(tcga_mave_vus["missense"] & (tcga_mave_vus["ps3_points_missense"] < 1))].copy()
+    gn_mave_vus = gn_mave_vus[~(gn_mave_vus["missense"] & (gn_mave_vus["ps3_points_missense"] < 1))].copy()
 
     # Join TCGA VUS LOH from A4_second_hits_main.tsv
     sh = pd.read_csv(RESULTS / "A4_second_hits_main.tsv", sep="\t")[["patient", "id", "has_seg", "loh", "baseline_loh", "somatic_hit"]].drop_duplicates(["patient", "id"])
@@ -294,12 +345,8 @@ def main() -> int:
     for call_cls in ("abnormal", "indeterminate", "normal"):
         sub_t = tcga_mave_vus[tcga_mave_vus["mave_call"] == call_cls].drop_duplicates(["patient", "gene"])
         sub_g = gn_mave_vus[gn_mave_vus["mave_call"] == call_cls]
-        # Compute ancestry-matched expected carriers of VUS in this MAVE class
-        exp_c = 0.0
-        for grp, n_g in gcounts.items():
-            af_col = f"af_{grp}" if f"af_{grp}" in sub_g.columns else "af_all"
-            q = float(sub_g[af_col].fillna(0.0).sum())
-            exp_c += n_g * (1.0 - (1.0 - min(q, 0.5)) ** 2)
+        # Compute ancestry-matched expected carriers of VUS in this MAVE class across independent genes
+        exp_c = expected_multigene_vus_carriers(sub_g, gcounts)
         obs_c = int(sub_t["patient"].nunique())
         p_burd = float(stats.poisson.sf(obs_c - 1, exp_c)) if (obs_c > 0 and exp_c > 0) else 1.0
         ev_loh = sub_t[sub_t["has_seg"].fillna(False).astype(bool) & sub_t["baseline_loh"].notna()]
